@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-27T20:51:09.730Z",
+  "fetchedAt": "2026-11-28T19:42:36.199Z",
   "items": [
+    {
+      "id": "yt-MkdI765Od-k",
+      "source": {
+        "platform": "youtube",
+        "videoId": "MkdI765Od-k",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "[LIVE] Finale | DAY6(데이식스) 5TH FANMEETING ＜EVERY DAY6, EVERY My Day＞",
+      "description": "[LIVE] Finale | DAY6(데이식스) 5TH FANMEETING ＜EVERY DAY6, EVERY My Day＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http",
+      "thumbnail": "https://i.ytimg.com/vi/MkdI765Od-k/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/MkdI765Od-k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/MkdI765Od-k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/MkdI765Od-k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/MkdI765Od-k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/MkdI765Od-k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-28T10:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=MkdI765Od-k",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "type": "other",
+      "category": "fan",
+      "subcategory": "fan-content",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.86,
+        "ruleId": "fan-message"
+      }
+    },
     {
       "id": "yt-witc1TwgxxM",
       "source": {
@@ -847,9 +908,9 @@
       ],
       "publishedAt": "2026-10-29T09:00:13.000Z",
       "url": "https://www.youtube.com/watch?v=zIoF4uWNeI4",
-      "fetchedAt": "2026-11-13T19:22:41.860Z",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-13T19:22:41.860Z",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2968,67 +3029,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-j6nPs2n4KWg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "j6nPs2n4KWg",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[DAY6 무리회] EP1. 이 구역 춤 짱",
-      "description": "[DAY6 무리회] EP1. 이 구역 춤 짱\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6Official\nDAY6 FANS Ap",
-      "thumbnail": "https://i.ytimg.com/vi/j6nPs2n4KWg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/j6nPs2n4KWg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/j6nPs2n4KWg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/j6nPs2n4KWg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/j6nPs2n4KWg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/j6nPs2n4KWg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-09-25T09:00:03.000Z",
-      "url": "https://www.youtube.com/watch?v=j6nPs2n4KWg",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

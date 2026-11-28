@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-28T06:55:59.005Z",
+  "fetchedAt": "2026-11-28T19:42:36.199Z",
   "items": [
+    {
+      "id": "yt-3WljcEit6iA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "3WljcEit6iA",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "2026 NEXZ 마지막 생일 주인공",
+      "description": "2026 NEXZ 마지막 생일 주인공\n\n#NEXZ #SEITA\n#Happy_SEITA_Day\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Offici",
+      "thumbnail": "https://i.ytimg.com/vi/3WljcEit6iA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/3WljcEit6iA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/3WljcEit6iA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/3WljcEit6iA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/3WljcEit6iA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/3WljcEit6iA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-28T13:59:42.000Z",
+      "url": "https://www.youtube.com/watch?v=3WljcEit6iA",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-cCjfsaTtk04",
+      "source": {
+        "platform": "youtube",
+        "videoId": "cCjfsaTtk04",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "2026 NEXZ 마지막 생일 주인공",
+      "description": "2026 NEXZ 마지막 생일 주인공\n\n#NEXZ #SEITA\n#Happy_SEITA_Day\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Offici",
+      "thumbnail": "https://i.ytimg.com/vi/cCjfsaTtk04/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-28T12:28:46.000Z",
+      "url": "https://www.youtube.com/watch?v=cCjfsaTtk04",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-LIwcfBuwpWg",
       "source": {
@@ -1923,9 +2043,9 @@
       ],
       "publishedAt": "2026-11-13T11:00:25.000Z",
       "url": "https://www.youtube.com/watch?v=V46UyVDoBvI",
-      "fetchedAt": "2026-11-13T19:22:41.860Z",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-13T19:22:41.860Z",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1983,9 +2103,9 @@
       ],
       "publishedAt": "2026-11-13T09:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=KBN-SLB_TEk",
-      "fetchedAt": "2026-11-13T19:22:41.860Z",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-13T19:22:41.860Z",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2044,9 +2164,9 @@
       ],
       "publishedAt": "2026-11-13T08:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=BvHfSG23HEA",
-      "fetchedAt": "2026-11-13T19:22:41.860Z",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-13T19:22:41.860Z",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2892,126 +3012,6 @@
       "fetchedAt": "2026-11-24T22:04:29.375Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-24T22:04:29.375Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ykkIXBdQbW0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ykkIXBdQbW0",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "KGMA🏆🏆 NEX2Y❤️",
-      "description": "KGMA🏆🏆 NEX2Y❤️\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagram: https://www.instagram",
-      "thumbnail": "https://i.ytimg.com/vi/ykkIXBdQbW0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ykkIXBdQbW0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ykkIXBdQbW0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ykkIXBdQbW0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ykkIXBdQbW0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ykkIXBdQbW0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-08T14:14:59.000Z",
-      "url": "https://www.youtube.com/watch?v=ykkIXBdQbW0",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-02pf6meS_gs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "02pf6meS_gs",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "一番かわいい🦌 | #SEITA",
-      "description": "#NEXZ #SEITA\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/02pf6meS_gs/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/02pf6meS_gs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/02pf6meS_gs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/02pf6meS_gs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/02pf6meS_gs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/02pf6meS_gs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-08T06:00:17.000Z",
-      "url": "https://www.youtube.com/watch?v=02pf6meS_gs",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
       "type": "other",
       "category": "other",
       "classification": {

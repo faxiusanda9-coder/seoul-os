@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-27T20:51:09.730Z",
+  "fetchedAt": "2026-11-28T19:42:36.199Z",
   "items": [
+    {
+      "id": "yt-7S5GkNVqSHI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "7S5GkNVqSHI",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "Can We ride this trend?",
+      "description": "#KickFlip #킥플립\n#Donghwa #Juwang",
+      "thumbnail": "https://i.ytimg.com/vi/7S5GkNVqSHI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/7S5GkNVqSHI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/7S5GkNVqSHI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/7S5GkNVqSHI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/7S5GkNVqSHI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/7S5GkNVqSHI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-28T11:00:31.000Z",
+      "url": "https://www.youtube.com/watch?v=7S5GkNVqSHI",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-vpxbZH2v-0g",
       "source": {
@@ -1896,9 +1956,9 @@
       ],
       "publishedAt": "2026-11-13T11:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=43VinajgX8Y",
-      "fetchedAt": "2026-11-13T19:22:41.860Z",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-13T19:22:41.860Z",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1956,9 +2016,9 @@
       ],
       "publishedAt": "2026-11-13T11:00:07.000Z",
       "url": "https://www.youtube.com/watch?v=ITm-auLr1UQ",
-      "fetchedAt": "2026-11-13T19:22:41.860Z",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-13T19:22:41.860Z",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2016,9 +2076,9 @@
       ],
       "publishedAt": "2026-11-13T10:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=9QsrCHDlh-Y",
-      "fetchedAt": "2026-11-13T19:22:41.860Z",
+      "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-13T19:22:41.860Z",
+      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2988,66 +3048,6 @@
         "method": "rule",
         "confidence": 0.95,
         "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-P6kFqg9GP6w",
-      "source": {
-        "platform": "youtube",
-        "videoId": "P6kFqg9GP6w",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "🍭🍬💥",
-      "description": "#KickFlip #킥플립\n#Juwang #Minje",
-      "thumbnail": "https://i.ytimg.com/vi/P6kFqg9GP6w/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/P6kFqg9GP6w/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/P6kFqg9GP6w/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/P6kFqg9GP6w/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/P6kFqg9GP6w/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/P6kFqg9GP6w/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-08T09:00:38.000Z",
-      "url": "https://www.youtube.com/watch?v=P6kFqg9GP6w",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]
