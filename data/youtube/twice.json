@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-28T06:55:59.005Z",
+  "fetchedAt": "2026-11-29T06:21:45.897Z",
   "items": [
+    {
+      "id": "yt-gDsJBLRiNoQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "gDsJBLRiNoQ",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Silhouette Tight #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
+      "description": "Silhouette Tight \n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
+      "thumbnail": "https://i.ytimg.com/vi/gDsJBLRiNoQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/gDsJBLRiNoQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/gDsJBLRiNoQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/gDsJBLRiNoQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/gDsJBLRiNoQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/gDsJBLRiNoQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-29T05:00:10.000Z",
+      "url": "https://www.youtube.com/watch?v=gDsJBLRiNoQ",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-MF54zGKLkdo",
       "source": {
@@ -2948,66 +3008,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-mH4xcn1K_iE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "mH4xcn1K_iE",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "HAPPY ONCE, HAPPY TWICE #ONCE #원스 #TWICE #트와이스#HappyONCEday",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/mH4xcn1K_iE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/mH4xcn1K_iE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/mH4xcn1K_iE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/mH4xcn1K_iE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/mH4xcn1K_iE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/mH4xcn1K_iE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-03T04:00:14.000Z",
-      "url": "https://www.youtube.com/watch?v=mH4xcn1K_iE",
-      "fetchedAt": "2026-11-18T06:32:59.314Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T06:32:59.314Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

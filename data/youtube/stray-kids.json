@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-28T06:55:59.005Z",
+  "fetchedAt": "2026-11-29T06:21:45.897Z",
   "items": [
+    {
+      "id": "yt-X04C_4GGErk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "X04C_4GGErk",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "냥생 노쪽이 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay",
+      "description": "냥생 노쪽이 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️",
+      "thumbnail": "https://i.ytimg.com/vi/X04C_4GGErk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/X04C_4GGErk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/X04C_4GGErk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/X04C_4GGErk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/X04C_4GGErk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/X04C_4GGErk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-29T05:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=X04C_4GGErk",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-vQ2JjevigHs",
       "source": {
@@ -1141,9 +1201,9 @@
       ],
       "publishedAt": "2026-11-14T03:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=I2qDH2-uNEM",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2587,9 +2647,9 @@
       ],
       "publishedAt": "2026-10-14T10:59:57.000Z",
       "url": "https://www.youtube.com/watch?v=T3CHJEMwkF0",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2654,9 +2714,9 @@
       ],
       "publishedAt": "2026-10-12T11:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=WpTB5HHeUnQ",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2715,9 +2775,9 @@
       ],
       "publishedAt": "2026-10-11T08:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=dSk9ARd1DcI",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2775,9 +2835,9 @@
       ],
       "publishedAt": "2026-10-10T03:00:31.000Z",
       "url": "https://www.youtube.com/watch?v=ncOuMdEll1o",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2836,9 +2896,9 @@
       ],
       "publishedAt": "2026-10-07T10:59:54.000Z",
       "url": "https://www.youtube.com/watch?v=3Ur5X2pDwxs",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2897,9 +2957,9 @@
       ],
       "publishedAt": "2026-10-05T11:00:11.000Z",
       "url": "https://www.youtube.com/watch?v=55SGehW68yU",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "performance",
       "category": "stage",
       "subcategory": "live-stage",
@@ -2958,9 +3018,9 @@
       ],
       "publishedAt": "2026-10-05T11:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=afNxnQ-MBQc",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
+      "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
+      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
       "type": "performance",
       "category": "stage",
       "subcategory": "live-stage",
@@ -2968,66 +3028,6 @@
         "method": "rule",
         "confidence": 0.94,
         "ruleId": "stage"
-      }
-    },
-    {
-      "id": "yt-FqXhR2res8U",
-      "source": {
-        "platform": "youtube",
-        "videoId": "FqXhR2res8U",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "🐺🕺 #StrayKids #스트레이키즈 #방찬 #BangChan #YouMakeStrayKidsStay",
-      "description": "🐺🕺 #StrayKids #스트레이키즈 #방찬 #BangChan #YouMakeStrayKidsStay\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.ln",
-      "thumbnail": "https://i.ytimg.com/vi/FqXhR2res8U/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/FqXhR2res8U/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/FqXhR2res8U/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/FqXhR2res8U/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/FqXhR2res8U/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/FqXhR2res8U/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-05T09:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=FqXhR2res8U",
-      "fetchedAt": "2026-11-14T05:33:34.635Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T05:33:34.635Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]
