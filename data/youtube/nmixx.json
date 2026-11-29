@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-28T19:42:36.199Z",
+  "fetchedAt": "2026-11-29T20:07:36.101Z",
   "items": [
+    {
+      "id": "yt-lcM2Qye-b6A",
+      "source": {
+        "platform": "youtube",
+        "videoId": "lcM2Qye-b6A",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "NMIXX 1ST WORLD TOUR EPISODE 1: ZERO FRONTIER FINALE IN INCHEON Recap #NMIXX #ZEROFRONTIER",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/lcM2Qye-b6A/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/lcM2Qye-b6A/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/lcM2Qye-b6A/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/lcM2Qye-b6A/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/lcM2Qye-b6A/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/lcM2Qye-b6A/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-29T11:40:25.000Z",
+      "url": "https://www.youtube.com/watch?v=lcM2Qye-b6A",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt--DShVKBbXZk",
       "source": {
@@ -2152,9 +2213,9 @@
       ],
       "publishedAt": "2026-10-30T09:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=FhZ4f7vkqtw",
-      "fetchedAt": "2026-11-14T17:46:40.398Z",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T17:46:40.398Z",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -3012,72 +3073,6 @@
       "fetchedAt": "2026-11-21T06:12:25.451Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-21T06:12:25.451Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-xvdWI6Ts9Lc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "xvdWI6Ts9Lc",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "긴 소원 (Birthday Wish) (Vocal ver.) #NMIXX #SULLYOON #긴소원 #BirthdayWish #HANRORO #한로로",
-      "description": "긴 소원 (Birthday Wish) (Vocal ver.) #NMIXX #SULLYOON #긴소원 #BirthdayWish #HANRORO #한로로\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ htt",
-      "thumbnail": "https://i.ytimg.com/vi/xvdWI6Ts9Lc/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/xvdWI6Ts9Lc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/xvdWI6Ts9Lc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/xvdWI6Ts9Lc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/xvdWI6Ts9Lc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/xvdWI6Ts9Lc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/xvdWI6Ts9Lc/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-10-26T13:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=xvdWI6Ts9Lc",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
       "type": "other",
       "category": "other",
       "classification": {

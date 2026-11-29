@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-29T06:21:45.897Z",
+  "fetchedAt": "2026-11-29T20:07:36.101Z",
   "items": [
+    {
+      "id": "yt-6Zc4QOe6kyo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "6Zc4QOe6kyo",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "🐿️: 형 고양이 연기 배웠다구? #StrayKids #스트레이키즈 #리노 #LeeKnow #한 #HAN #YouMakeStrayKidsStay",
+      "description": "🐿️: 형 고양이 연기 배웠다구? #StrayKids #스트레이키즈 #리노 #LeeKnow #한 #HAN #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡",
+      "thumbnail": "https://i.ytimg.com/vi/6Zc4QOe6kyo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/6Zc4QOe6kyo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/6Zc4QOe6kyo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/6Zc4QOe6kyo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/6Zc4QOe6kyo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/6Zc4QOe6kyo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-29T10:59:25.000Z",
+      "url": "https://www.youtube.com/watch?v=6Zc4QOe6kyo",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-X04C_4GGErk",
       "source": {
@@ -2587,9 +2647,9 @@
       ],
       "publishedAt": "2026-10-15T10:41:20.000Z",
       "url": "https://www.youtube.com/watch?v=BDY7GUM-4TE",
-      "fetchedAt": "2026-11-14T17:46:40.398Z",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T17:46:40.398Z",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2957,67 +3017,6 @@
       ],
       "publishedAt": "2026-10-05T11:00:11.000Z",
       "url": "https://www.youtube.com/watch?v=55SGehW68yU",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "performance",
-      "category": "stage",
-      "subcategory": "live-stage",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.94,
-        "ruleId": "stage"
-      }
-    },
-    {
-      "id": "yt-afNxnQ-MBQc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "afNxnQ-MBQc",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "Stray Kids World Tour ＜RUN IT SEOUL＞ \"RUN IT\" Stage Video",
-      "description": "Stray Kids(스트레이 키즈) World Tour ＜RUN IT SEOUL＞ \"RUN IT\" Stage Video\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-",
-      "thumbnail": "https://i.ytimg.com/vi/afNxnQ-MBQc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/afNxnQ-MBQc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/afNxnQ-MBQc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/afNxnQ-MBQc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/afNxnQ-MBQc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/afNxnQ-MBQc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-05T11:00:03.000Z",
-      "url": "https://www.youtube.com/watch?v=afNxnQ-MBQc",
       "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-29T06:21:45.897Z",

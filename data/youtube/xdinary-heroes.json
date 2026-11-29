@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-29T06:21:45.897Z",
+  "fetchedAt": "2026-11-29T20:07:36.101Z",
   "items": [
+    {
+      "id": "yt-s2BLu29uMdo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "s2BLu29uMdo",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "흥칫뿡😠💨",
+      "description": "흥칫뿡😠💨\n\n#XdinaryHeroes #엑스디너리히어로즈\n#WE_ARE_ALL_HEROES",
+      "thumbnail": "https://i.ytimg.com/vi/s2BLu29uMdo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/s2BLu29uMdo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/s2BLu29uMdo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/s2BLu29uMdo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/s2BLu29uMdo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/s2BLu29uMdo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-29T10:50:35.000Z",
+      "url": "https://www.youtube.com/watch?v=s2BLu29uMdo",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-6DokoXw3X9w",
       "source": {
@@ -1683,9 +1743,9 @@
       ],
       "publishedAt": "2026-10-30T09:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=FhI5nmxBHUM",
-      "fetchedAt": "2026-11-14T17:46:40.398Z",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T17:46:40.398Z",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -1744,9 +1804,9 @@
       ],
       "publishedAt": "2026-10-30T08:00:30.000Z",
       "url": "https://www.youtube.com/watch?v=9L5J3prlw-E",
-      "fetchedAt": "2026-11-14T17:46:40.398Z",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T17:46:40.398Z",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1804,9 +1864,9 @@
       ],
       "publishedAt": "2026-10-30T05:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=WZQH6SbYVTM",
-      "fetchedAt": "2026-11-14T17:46:40.398Z",
+      "fetchedAt": "2026-11-29T20:07:36.101Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-14T17:46:40.398Z",
+      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2956,67 +3016,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Oh2lUfZLhYM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Oh2lUfZLhYM",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "Xdinary Heroes' Self-Produced M/V Reality Show 〈READY, XH〉 EP. 2",
-      "description": "Xdinary Heroes' Self-Produced M/V Reality Show 〈READY, XH〉 EP. 2\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.fac",
-      "thumbnail": "https://i.ytimg.com/vi/Oh2lUfZLhYM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Oh2lUfZLhYM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Oh2lUfZLhYM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Oh2lUfZLhYM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Oh2lUfZLhYM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Oh2lUfZLhYM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-24T03:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=Oh2lUfZLhYM",
-      "fetchedAt": "2026-11-23T06:31:43.347Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T06:31:43.347Z",
-      "type": "music-video",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]
