@@ -4,8 +4,135 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-29T06:21:45.897Z",
+  "fetchedAt": "2026-11-30T07:01:19.812Z",
   "items": [
+    {
+      "id": "yt-XDytP-FWWQ4",
+      "source": {
+        "platform": "youtube",
+        "videoId": "XDytP-FWWQ4",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "SHiVER ❄️🥶 #TWICE #트와이스 #NAYEON #나연 #NA_sty #SHiVER",
+      "description": "SHiVER ❄️🥶\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #SHiVER",
+      "thumbnail": "https://i.ytimg.com/vi/XDytP-FWWQ4/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/XDytP-FWWQ4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/XDytP-FWWQ4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/XDytP-FWWQ4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/XDytP-FWWQ4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/XDytP-FWWQ4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T04:30:12.000Z",
+      "url": "https://www.youtube.com/watch?v=XDytP-FWWQ4",
+      "fetchedAt": "2026-11-30T07:01:19.812Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-30T07:01:19.812Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-0kodoz6rR4Q",
+      "source": {
+        "platform": "youtube",
+        "videoId": "0kodoz6rR4Q",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "NAYEON “BABY ANGEL” Choreography Video (Fix ver.)",
+      "description": "NAYEON “BABY ANGEL” Choreography Video (Fix ver.)",
+      "thumbnail": "https://i.ytimg.com/vi/0kodoz6rR4Q/uhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "uhd",
+          "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/uhddefault.jpg",
+          "width": 3840,
+          "height": 2160
+        }
+      ],
+      "publishedAt": "2026-11-30T04:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=0kodoz6rR4Q",
+      "fetchedAt": "2026-11-30T07:01:19.812Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-11-30T07:01:19.812Z",
+      "type": "performance",
+      "category": "music",
+      "subcategory": "performance-video",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.91,
+        "ruleId": "music-performance"
+      }
+    },
     {
       "id": "yt-gDsJBLRiNoQ",
       "source": {
@@ -2879,128 +3006,6 @@
       "fetchedAt": "2026-11-18T20:10:40.080Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-18T20:10:40.080Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-kss7EqN58Dg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "kss7EqN58Dg",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "트둥의 숲 TDOONG's crossing EP.03 Highlight #1 #TWICE #트와이스#TWICEREALITY #TIMETOTWICE #TTT",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/kss7EqN58Dg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/kss7EqN58Dg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/kss7EqN58Dg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/kss7EqN58Dg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/kss7EqN58Dg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/kss7EqN58Dg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-03T09:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=kss7EqN58Dg",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-7R2QUwCk-Js",
-      "source": {
-        "platform": "youtube",
-        "videoId": "7R2QUwCk-Js",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "[TIME TO TWICE] 트둥의 숲 TDOONG's Crossing EP.03",
-      "description": "[TIME TO TWICE] 트둥의 숲 TDOONG's Crossing EP.03\n\n🖥️[NA-sty] Pre-save🖥️\nhttp://nayeon.lnk.to/NAsty\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twi",
-      "thumbnail": "https://i.ytimg.com/vi/7R2QUwCk-Js/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/7R2QUwCk-Js/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/7R2QUwCk-Js/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/7R2QUwCk-Js/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/7R2QUwCk-Js/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/7R2QUwCk-Js/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-03T09:00:07.000Z",
-      "url": "https://www.youtube.com/watch?v=7R2QUwCk-Js",
-      "fetchedAt": "2026-11-28T06:55:59.005Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-28T06:55:59.005Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
