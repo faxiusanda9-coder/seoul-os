@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-29T20:07:36.101Z",
+  "fetchedAt": "2026-12-01T01:26:49.898Z",
   "items": [
+    {
+      "id": "yt-cOlJF2Y_xmc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "cOlJF2Y_xmc",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "[NEX.Zip] #64 2026 KGMA 비하인드",
+      "description": "[NEX.Zip] #64 2026 KGMA 비하인드\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagram: https://w",
+      "thumbnail": "https://i.ytimg.com/vi/cOlJF2Y_xmc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/cOlJF2Y_xmc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/cOlJF2Y_xmc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/cOlJF2Y_xmc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/cOlJF2Y_xmc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/cOlJF2Y_xmc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T11:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=cOlJF2Y_xmc",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-bK0zD35h6Qk",
       "source": {
@@ -2957,67 +3018,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Sm0ojasJkZg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Sm0ojasJkZg",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "[NEX.Zip] #61 Rock in Rio 2026 비하인드",
-      "description": "[NEX.Zip] #61 Rock in Rio 2026 비하인드\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagram: ht",
-      "thumbnail": "https://i.ytimg.com/vi/Sm0ojasJkZg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Sm0ojasJkZg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Sm0ojasJkZg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Sm0ojasJkZg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Sm0ojasJkZg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Sm0ojasJkZg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-09T11:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=Sm0ojasJkZg",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
       }
     }
   ]

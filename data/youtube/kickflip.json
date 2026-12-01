@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-30T07:01:19.812Z",
+  "fetchedAt": "2026-12-01T01:26:49.898Z",
   "items": [
+    {
+      "id": "yt-8Yep0Tz3G6g",
+      "source": {
+        "platform": "youtube",
+        "videoId": "8Yep0Tz3G6g",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "행복!",
+      "description": "#KickFlip #킥플립\n#동화 #Donghwa",
+      "thumbnail": "https://i.ytimg.com/vi/8Yep0Tz3G6g/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/8Yep0Tz3G6g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/8Yep0Tz3G6g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/8Yep0Tz3G6g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/8Yep0Tz3G6g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/8Yep0Tz3G6g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T10:00:39.000Z",
+      "url": "https://www.youtube.com/watch?v=8Yep0Tz3G6g",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-9KXppl1XC-I",
+      "source": {
+        "platform": "youtube",
+        "videoId": "9KXppl1XC-I",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "홍콩에서 기다릴게",
+      "description": "#KickFlip #킥플립\n#Juwang #Minje",
+      "thumbnail": "https://i.ytimg.com/vi/9KXppl1XC-I/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/9KXppl1XC-I/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/9KXppl1XC-I/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/9KXppl1XC-I/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/9KXppl1XC-I/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/9KXppl1XC-I/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T09:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=9KXppl1XC-I",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-HRMQwxpnyg0",
       "source": {
@@ -2278,9 +2398,9 @@
       ],
       "publishedAt": "2026-11-15T11:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=dbVKIZnZyxA",
-      "fetchedAt": "2026-11-15T18:37:32.878Z",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-15T18:37:32.878Z",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
       "type": "performance",
       "category": "behind",
       "subcategory": "making",
@@ -2946,126 +3066,6 @@
       ],
       "publishedAt": "2026-11-10T12:00:18.000Z",
       "url": "https://www.youtube.com/watch?v=8gWAg9AYxBw",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-qk7GUxpIFIw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "qk7GUxpIFIw",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "다 같이 기본기 3세트 Let's go 🏃‍♂️🔥",
-      "description": "#KickFlip #킥플립 \n#KickOffTheWall #MidnightDriftRemix",
-      "thumbnail": "https://i.ytimg.com/vi/qk7GUxpIFIw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/qk7GUxpIFIw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/qk7GUxpIFIw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/qk7GUxpIFIw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/qk7GUxpIFIw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/qk7GUxpIFIw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-10T11:00:32.000Z",
-      "url": "https://www.youtube.com/watch?v=qk7GUxpIFIw",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ADv-UCEw_9A",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ADv-UCEw_9A",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "Midnight Drift Remix 🌙✨",
-      "description": "#KickFlip #킥플립 \n#KickOffTheWall #MidnightDriftRemix",
-      "thumbnail": "https://i.ytimg.com/vi/ADv-UCEw_9A/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ADv-UCEw_9A/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ADv-UCEw_9A/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ADv-UCEw_9A/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ADv-UCEw_9A/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ADv-UCEw_9A/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-10T10:00:19.000Z",
-      "url": "https://www.youtube.com/watch?v=ADv-UCEw_9A",
       "fetchedAt": "2026-11-25T21:20:26.149Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-25T21:20:26.149Z",

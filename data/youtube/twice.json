@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-30T07:01:19.812Z",
+  "fetchedAt": "2026-12-01T01:26:49.898Z",
   "items": [
+    {
+      "id": "yt-qnec25dmIf4",
+      "source": {
+        "platform": "youtube",
+        "videoId": "qnec25dmIf4",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "「NEW LOOK」 with #GirlsGeneration_HRS 선배님💕#TWICE #트와이스 #MISAMO #미사모 #소녀시대_효리수",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/qnec25dmIf4/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/qnec25dmIf4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/qnec25dmIf4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/qnec25dmIf4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/qnec25dmIf4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/qnec25dmIf4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T11:01:33.000Z",
+      "url": "https://www.youtube.com/watch?v=qnec25dmIf4",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-nkZYnPZXy8E",
+      "source": {
+        "platform": "youtube",
+        "videoId": "nkZYnPZXy8E",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Yes, I am MOMO.",
+      "description": "Yes, I am MOMO.\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter): http://www.twitter.com/JYPETWICE \nTWICE Official TikTok : https://www.tikto",
+      "thumbnail": "https://i.ytimg.com/vi/nkZYnPZXy8E/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/nkZYnPZXy8E/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/nkZYnPZXy8E/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/nkZYnPZXy8E/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/nkZYnPZXy8E/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/nkZYnPZXy8E/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T09:00:12.000Z",
+      "url": "https://www.youtube.com/watch?v=nkZYnPZXy8E",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-XDytP-FWWQ4",
       "source": {
@@ -80,7 +200,7 @@
       },
       "title": "NAYEON “BABY ANGEL” Choreography Video (Fix ver.)",
       "description": "NAYEON “BABY ANGEL” Choreography Video (Fix ver.)",
-      "thumbnail": "https://i.ytimg.com/vi/0kodoz6rR4Q/uhddefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/0kodoz6rR4Q/maxresdefault.jpg",
       "thumbnails": [
         {
           "quality": "default",
@@ -111,19 +231,13 @@
           "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/maxresdefault.jpg",
           "width": 1280,
           "height": 720
-        },
-        {
-          "quality": "uhd",
-          "url": "https://i.ytimg.com/vi/0kodoz6rR4Q/uhddefault.jpg",
-          "width": 3840,
-          "height": 2160
         }
       ],
       "publishedAt": "2026-11-30T04:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=0kodoz6rR4Q",
-      "fetchedAt": "2026-11-30T07:01:19.812Z",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-30T07:01:19.812Z",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
       "type": "performance",
       "category": "music",
       "subcategory": "performance-video",
@@ -2892,127 +3006,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-E0JUBvAzOVk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "E0JUBvAzOVk",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "✌️She's BACK ✌️#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/E0JUBvAzOVk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/E0JUBvAzOVk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/E0JUBvAzOVk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/E0JUBvAzOVk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/E0JUBvAzOVk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/E0JUBvAzOVk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-11T05:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=E0JUBvAzOVk",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-zMPXdQkzEcY",
-      "source": {
-        "platform": "youtube",
-        "videoId": "zMPXdQkzEcY",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "트둥의 숲 TDOONG's crossing EP.03 Highlight #2 #TWICE #트와이스#TWICEREALITY #TIMETOTWICE #TTT",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/zMPXdQkzEcY/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/zMPXdQkzEcY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/zMPXdQkzEcY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/zMPXdQkzEcY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/zMPXdQkzEcY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/zMPXdQkzEcY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-03T09:31:38.000Z",
-      "url": "https://www.youtube.com/watch?v=zMPXdQkzEcY",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

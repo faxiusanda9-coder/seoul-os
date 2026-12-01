@@ -4,8 +4,195 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-30T07:01:19.812Z",
+  "fetchedAt": "2026-12-01T01:26:49.898Z",
   "items": [
+    {
+      "id": "yt-k6dPWQ_DC7g",
+      "source": {
+        "platform": "youtube",
+        "videoId": "k6dPWQ_DC7g",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "NiziU 6IX UP! EP.3",
+      "description": "NiziU 6IX UP! EP.3\n\nNiziU Official Homepage: https://niziu.com/\nNiziU Official YouTube: https://www.youtube.com/@NiziUOfficial\nNiziU Official Facebook: https://www.facebook.com/NiziUinfoofficial/\nNiziU Official X(Twitter): https://twitter.com/NiziU__official\nNiziU Official Instag",
+      "thumbnail": "https://i.ytimg.com/vi/k6dPWQ_DC7g/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/k6dPWQ_DC7g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/k6dPWQ_DC7g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/k6dPWQ_DC7g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/k6dPWQ_DC7g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/k6dPWQ_DC7g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/k6dPWQ_DC7g/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-11-30T11:00:39.000Z",
+      "url": "https://www.youtube.com/watch?v=k6dPWQ_DC7g",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
+    {
+      "id": "yt-zO86Hb1UH9k",
+      "source": {
+        "platform": "youtube",
+        "videoId": "zO86Hb1UH9k",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "something's about to happen at the cinema...ﾐ☆#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/zO86Hb1UH9k/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/zO86Hb1UH9k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/zO86Hb1UH9k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/zO86Hb1UH9k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/zO86Hb1UH9k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/zO86Hb1UH9k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T10:00:16.000Z",
+      "url": "https://www.youtube.com/watch?v=zO86Hb1UH9k",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-5e6uFpyFBCM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "5e6uFpyFBCM",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "‘Jolly Jolly’ CONCEPT PHOTO BTS🧣#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/5e6uFpyFBCM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/5e6uFpyFBCM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/5e6uFpyFBCM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/5e6uFpyFBCM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/5e6uFpyFBCM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/5e6uFpyFBCM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-30T09:00:10.000Z",
+      "url": "https://www.youtube.com/watch?v=5e6uFpyFBCM",
+      "fetchedAt": "2026-12-01T01:26:49.898Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-0JBVbcWx7-o",
       "source": {
@@ -2848,186 +3035,6 @@
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-18T06:32:59.314Z",
       "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Te8JZv_ePv8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Te8JZv_ePv8",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "NiziU「I AM」from NiziU Live with U 2026 “NEW EvoNUtion”#NiziU #니쥬 #NEW_EvoNUtion #Who_U_NiziU_Fes",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/Te8JZv_ePv8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Te8JZv_ePv8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Te8JZv_ePv8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Te8JZv_ePv8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Te8JZv_ePv8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Te8JZv_ePv8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T05:00:16.000Z",
-      "url": "https://www.youtube.com/watch?v=Te8JZv_ePv8",
-      "fetchedAt": "2026-11-18T06:32:59.314Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T06:32:59.314Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-2gbb4f7mo0o",
-      "source": {
-        "platform": "youtube",
-        "videoId": "2gbb4f7mo0o",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.” Official Merch Teaser #1",
-      "description": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.” Official Merch Teaser #1\n\n通信販売サイト\nJYP JAPAN ONLINE STORE : https://jypj-store.com/collections/niziu-official-goods\nSony Music Shop :  https://www.sonymusicshop.jp/goods/niziu/\n\nNiziU Official Homepage: https://niziu.com/\nNiziU Offi",
-      "thumbnail": "https://i.ytimg.com/vi/2gbb4f7mo0o/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/2gbb4f7mo0o/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/2gbb4f7mo0o/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/2gbb4f7mo0o/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/2gbb4f7mo0o/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/2gbb4f7mo0o/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T02:08:51.000Z",
-      "url": "https://www.youtube.com/watch?v=2gbb4f7mo0o",
-      "fetchedAt": "2026-11-18T06:32:59.314Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T06:32:59.314Z",
-      "type": "teaser",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ruDo4Q0fULE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ruDo4Q0fULE",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.” Official Merch Teaser #2",
-      "description": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.” Official Merch Teaser #2\n\n通信販売サイト\nJYP JAPAN ONLINE STORE : https://jypj-store.com/collections/niziu-official-goods\nSony Music Shop :  https://www.sonymusicshop.jp/goods/niziu/\n\nNiziU Official Homepage: https://niziu.com/\nNiziU Offi",
-      "thumbnail": "https://i.ytimg.com/vi/ruDo4Q0fULE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ruDo4Q0fULE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ruDo4Q0fULE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ruDo4Q0fULE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ruDo4Q0fULE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ruDo4Q0fULE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T02:00:24.000Z",
-      "url": "https://www.youtube.com/watch?v=ruDo4Q0fULE",
-      "fetchedAt": "2026-11-18T06:32:59.314Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T06:32:59.314Z",
-      "type": "teaser",
       "category": "other",
       "classification": {
         "method": "fallback",
