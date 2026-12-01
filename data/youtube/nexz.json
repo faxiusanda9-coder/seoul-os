@@ -4,8 +4,188 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T01:26:49.898Z",
+  "fetchedAt": "2026-12-01T22:21:32.073Z",
   "items": [
+    {
+      "id": "yt-z4cIjsO34jg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "z4cIjsO34jg",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEXZ Archive 2026 Teaser | Sean Lew Choreography | CHINEKE - Tobe Nwigwe, Busta Rhymes",
+      "description": "NEXZ Archive 2026 Teaser | Sean Lew Choreography | CHINEKE - Tobe Nwigwe, Busta Rhymes \n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://t",
+      "thumbnail": "https://i.ytimg.com/vi/z4cIjsO34jg/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/z4cIjsO34jg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/z4cIjsO34jg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/z4cIjsO34jg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/z4cIjsO34jg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/z4cIjsO34jg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-01T13:00:02.000Z",
+      "url": "https://www.youtube.com/watch?v=z4cIjsO34jg",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "type": "performance",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-RKHpEjx3Qdc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "RKHpEjx3Qdc",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "I have a good news for NEX2Y💌 | #NEXZ",
+      "description": "#NEXZ\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/RKHpEjx3Qdc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/RKHpEjx3Qdc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/RKHpEjx3Qdc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/RKHpEjx3Qdc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/RKHpEjx3Qdc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/RKHpEjx3Qdc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-01T12:00:31.000Z",
+      "url": "https://www.youtube.com/watch?v=RKHpEjx3Qdc",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-spyrUWu7zkE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "spyrUWu7zkE",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "HAPPY DECEMBER🤍 |#TOMOYA #YU#SEITA #HYUI",
+      "description": "#NEXZ #TOMOYA #YU\n#SEITA #HYUI\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/spyrUWu7zkE/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/spyrUWu7zkE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/spyrUWu7zkE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/spyrUWu7zkE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/spyrUWu7zkE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/spyrUWu7zkE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-01T09:00:08.000Z",
+      "url": "https://www.youtube.com/watch?v=spyrUWu7zkE",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-cOlJF2Y_xmc",
       "source": {
@@ -1803,9 +1983,9 @@
       ],
       "publishedAt": "2026-11-16T13:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=gCO3pF9p4Hk",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1863,9 +2043,9 @@
       ],
       "publishedAt": "2026-11-16T12:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=1G7xJyZZix8",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1923,9 +2103,9 @@
       ],
       "publishedAt": "2026-11-16T11:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=R3SNfTq5TNc",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -1984,9 +2164,9 @@
       ],
       "publishedAt": "2026-11-16T09:00:29.000Z",
       "url": "https://www.youtube.com/watch?v=CYeuVD6X16I",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2044,9 +2224,9 @@
       ],
       "publishedAt": "2026-11-16T08:00:29.000Z",
       "url": "https://www.youtube.com/watch?v=3AVzn3ySTmw",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2832,186 +3012,6 @@
       "fetchedAt": "2026-11-25T21:20:26.149Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-7k2Dmm6NCGw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "7k2Dmm6NCGw",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "paw paw ₊˚⊹ᰔ | #YUKI",
-      "description": "#NEXZ #YUKI\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/7k2Dmm6NCGw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/7k2Dmm6NCGw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/7k2Dmm6NCGw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/7k2Dmm6NCGw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/7k2Dmm6NCGw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/7k2Dmm6NCGw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-10T11:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=7k2Dmm6NCGw",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-J-6ejQAc2Bw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "J-6ejQAc2Bw",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "🖤Brrrrr🖤 | #TOMOYA #HARU #HYUI",
-      "description": "#NEXZ #TOMOYA #HARU #HYUI \n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/J-6ejQAc2Bw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/J-6ejQAc2Bw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/J-6ejQAc2Bw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/J-6ejQAc2Bw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/J-6ejQAc2Bw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/J-6ejQAc2Bw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-10T09:00:15.000Z",
-      "url": "https://www.youtube.com/watch?v=J-6ejQAc2Bw",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-o7dSsgnySks",
-      "source": {
-        "platform": "youtube",
-        "videoId": "o7dSsgnySks",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "🦦 키요미 케요미 🐱 | #YUKI",
-      "description": "#NEXZ #YUKI\n#KickFlip #Keiju\n@kickflip_jype \n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/o7dSsgnySks/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/o7dSsgnySks/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/o7dSsgnySks/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/o7dSsgnySks/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/o7dSsgnySks/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/o7dSsgnySks/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-09T13:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=o7dSsgnySks",
-      "fetchedAt": "2026-11-25T07:39:19.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T07:39:19.562Z",
       "type": "other",
       "category": "other",
       "classification": {

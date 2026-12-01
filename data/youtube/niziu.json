@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T01:26:49.898Z",
+  "fetchedAt": "2026-12-01T22:21:32.073Z",
   "items": [
+    {
+      "id": "yt-9280DrCwOJo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "9280DrCwOJo",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "🍽️ 𝑺𝑬𝑬 𝑼 𝑻𝑶𝑴𝑶𝑹𝑹𝑶𝑾 🧁#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/9280DrCwOJo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/9280DrCwOJo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/9280DrCwOJo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/9280DrCwOJo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/9280DrCwOJo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/9280DrCwOJo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-01T10:00:25.000Z",
+      "url": "https://www.youtube.com/watch?v=9280DrCwOJo",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-qzw6hDXXAqU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "qzw6hDXXAqU",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "𝑑𝑒𝑐𝑜𝑟𝑎𝑡𝑒 𝑡ℎ𝑒 𝑡𝑟𝑒𝑒 🎄🪄#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/qzw6hDXXAqU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/qzw6hDXXAqU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/qzw6hDXXAqU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/qzw6hDXXAqU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/qzw6hDXXAqU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/qzw6hDXXAqU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-01T09:00:37.000Z",
+      "url": "https://www.youtube.com/watch?v=qzw6hDXXAqU",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-k6dPWQ_DC7g",
       "source": {
@@ -2914,126 +3034,6 @@
       "fetchedAt": "2026-11-18T20:10:40.080Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-18T20:10:40.080Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-K86TOLcdQvE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "K86TOLcdQvE",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "NiziU 「VILLAIN」 from NiziU Live with U 2026 “NEW EvoNUtion”",
-      "description": "NiziU「VILLAIN」from NiziU Live with U 2026 “NEW EvoNUtion”\n\n🎫“Who? U! NiziU Fes.”チケット購入はコチラ\nhttps://t.pia.jp/pia/event/event.do?eventBundleCd=b2671626\n\nNiziU Official Homepage: https://niziu.com/\nNiziU Official YouTube: https://www.youtube.com/@NiziUOfficial\nNiziU Official Facebo",
-      "thumbnail": "https://i.ytimg.com/vi/K86TOLcdQvE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/K86TOLcdQvE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/K86TOLcdQvE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/K86TOLcdQvE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/K86TOLcdQvE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/K86TOLcdQvE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T07:00:04.000Z",
-      "url": "https://www.youtube.com/watch?v=K86TOLcdQvE",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Pck0V5VXyw4",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Pck0V5VXyw4",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "NiziU「I AM」from NiziU Live with U 2026 “NEW EvoNUtion” #NiziU #니쥬#NEW_EvoNUtion #Who_U_NiziU_Fes",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/Pck0V5VXyw4/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Pck0V5VXyw4/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Pck0V5VXyw4/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Pck0V5VXyw4/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Pck0V5VXyw4/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Pck0V5VXyw4/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T05:01:08.000Z",
-      "url": "https://www.youtube.com/watch?v=Pck0V5VXyw4",
-      "fetchedAt": "2026-11-18T06:32:59.314Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T06:32:59.314Z",
       "type": "other",
       "category": "other",
       "classification": {

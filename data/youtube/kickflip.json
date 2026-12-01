@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T01:26:49.898Z",
+  "fetchedAt": "2026-12-01T22:21:32.073Z",
   "items": [
+    {
+      "id": "yt-DkkXh9A86uM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "DkkXh9A86uM",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "𝗕𝗼𝘆𝘀 𝗶𝗻 𝘁𝗵𝗲 𝘆𝗮𝗿𝗱",
+      "description": "#KickFlip #킥플립\n#Kyehoon #Keiju",
+      "thumbnail": "https://i.ytimg.com/vi/DkkXh9A86uM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/DkkXh9A86uM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/DkkXh9A86uM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/DkkXh9A86uM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/DkkXh9A86uM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/DkkXh9A86uM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-01T10:00:20.000Z",
+      "url": "https://www.youtube.com/watch?v=DkkXh9A86uM",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-8Yep0Tz3G6g",
       "source": {
@@ -2212,9 +2272,9 @@
       ],
       "publishedAt": "2026-11-16T14:00:30.000Z",
       "url": "https://www.youtube.com/watch?v=9MZnkgkmHZk",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2272,9 +2332,9 @@
       ],
       "publishedAt": "2026-11-16T11:00:42.000Z",
       "url": "https://www.youtube.com/watch?v=h_ymlAJAirA",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2332,9 +2392,9 @@
       ],
       "publishedAt": "2026-11-16T10:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=49QHvy6lYHQ",
-      "fetchedAt": "2026-11-16T21:46:03.973Z",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-16T21:46:03.973Z",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3009,66 +3069,6 @@
       "fetchedAt": "2026-11-26T07:28:35.103Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-26T07:28:35.103Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-8gWAg9AYxBw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "8gWAg9AYxBw",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "위플립 지키러 출동 🚨",
-      "description": "#KickFlip #킥플립 \n#KickOffTheWall #MidnightDriftRemix",
-      "thumbnail": "https://i.ytimg.com/vi/8gWAg9AYxBw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/8gWAg9AYxBw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/8gWAg9AYxBw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/8gWAg9AYxBw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/8gWAg9AYxBw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/8gWAg9AYxBw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-10T12:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=8gWAg9AYxBw",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
       "type": "other",
       "category": "other",
       "classification": {

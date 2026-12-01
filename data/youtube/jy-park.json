@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUJzd6hPg7Iz35SkBNzAjjWQ",
   "artistId": "jy-park",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-29T06:21:45.897Z",
+  "fetchedAt": "2026-12-01T22:21:32.073Z",
   "items": [
+    {
+      "id": "yt-BVf769qS_-s",
+      "source": {
+        "platform": "youtube",
+        "videoId": "BVf769qS_-s",
+        "channelId": "UCJzd6hPg7Iz35SkBNzAjjWQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "jy-park",
+        "name": "J.Y. Park"
+      },
+      "title": "UPSIDE DOWN❤️‍🔥 FOR WET CONCERT",
+      "description": "2026 박진영 콘서트 〈WET〉에서 만나요!\nSee you at 2026 J.Y. PARK CONCERT 〈WET〉!\n\n- NOL: https://bit.ly/3VoMU53\n- NOL World: https://bit.ly/4tt9mqi\n- YES24: https://bit.ly/3X75GyA\n- YES24 Global: https://bit.ly/4tu7HB1\n- 네이버 예약: https://bit.ly/4jm3VFc\n\n📍 올림픽공원 올림픽홀\n📆 12.24 (THU) 8PM\n📆 12.25",
+      "thumbnail": "https://i.ytimg.com/vi/BVf769qS_-s/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/BVf769qS_-s/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/BVf769qS_-s/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/BVf769qS_-s/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/BVf769qS_-s/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/BVf769qS_-s/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-01T09:00:32.000Z",
+      "url": "https://www.youtube.com/watch?v=BVf769qS_-s",
+      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-6bS9U1Lvnwk",
       "source": {
@@ -2980,67 +3040,6 @@
         "method": "rule",
         "confidence": 0.97,
         "ruleId": "official-mv"
-      }
-    },
-    {
-      "id": "yt-oA6xOOP81dg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "oA6xOOP81dg",
-        "channelId": "UCJzd6hPg7Iz35SkBNzAjjWQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "jy-park",
-        "name": "J.Y. Park"
-      },
-      "title": "박진영 (J.Y. Park) \"Easy Lover (아니라고 말해줘)\" Song Challenge by WENDY",
-      "description": "박진영 (J.Y. Park) \"Easy Lover (아니라고 말해줘)\" Song Challenge by WENDY\n\n#JYPark #박진영\n#RedVelvet #레드벨벳 #WENDY #웬디\n#EasyLover #아니라고말해줘\n\nJ.Y. Park Official YouTube : www.youtube.com/c/JYPark\nJ.Y. Park Official Instagram : http://www.instagram.com/asiansoul_jyp/\nJ.Y. Park Official X(Twitter",
-      "thumbnail": "https://i.ytimg.com/vi/oA6xOOP81dg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/oA6xOOP81dg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/oA6xOOP81dg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/oA6xOOP81dg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/oA6xOOP81dg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/oA6xOOP81dg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2024-11-07T12:00:58.000Z",
-      "url": "https://www.youtube.com/watch?v=oA6xOOP81dg",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]
