@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T22:21:32.073Z",
+  "fetchedAt": "2026-12-02T20:43:45.604Z",
   "items": [
+    {
+      "id": "yt-wSFbwMrtvYI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "wSFbwMrtvYI",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "花花送给你，抱抱可以给我吗？🌷",
+      "description": "#KickFlip #킥플립\n#동화 #Donghwa",
+      "thumbnail": "https://i.ytimg.com/vi/wSFbwMrtvYI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/wSFbwMrtvYI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/wSFbwMrtvYI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/wSFbwMrtvYI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/wSFbwMrtvYI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/wSFbwMrtvYI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-02T10:00:13.000Z",
+      "url": "https://www.youtube.com/watch?v=wSFbwMrtvYI",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-DkkXh9A86uM",
       "source": {
@@ -2152,9 +2212,9 @@
       ],
       "publishedAt": "2026-11-17T10:30:30.000Z",
       "url": "https://www.youtube.com/watch?v=MXZQBm47-BE",
-      "fetchedAt": "2026-11-17T20:37:40.249Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T20:37:40.249Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2212,9 +2272,9 @@
       ],
       "publishedAt": "2026-11-17T09:00:28.000Z",
       "url": "https://www.youtube.com/watch?v=pWRYusEThGk",
-      "fetchedAt": "2026-11-17T20:37:40.249Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T20:37:40.249Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3009,66 +3069,6 @@
       "fetchedAt": "2026-11-26T21:07:30.028Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-26T21:07:30.028Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-b3qY38OuFEE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "b3qY38OuFEE",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "기본기 유산소 부작용",
-      "description": "#KickFlip #킥플립 \n#KickOffTheWall #MidnightDriftRemix",
-      "thumbnail": "https://i.ytimg.com/vi/b3qY38OuFEE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/b3qY38OuFEE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/b3qY38OuFEE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/b3qY38OuFEE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/b3qY38OuFEE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/b3qY38OuFEE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-10T13:00:36.000Z",
-      "url": "https://www.youtube.com/watch?v=b3qY38OuFEE",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
       "type": "other",
       "category": "other",
       "classification": {

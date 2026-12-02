@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUBpzJvEhkemwMOkYLq9yUsA",
   "artistId": "2pm",
   "syncStatus": "ok",
-  "fetchedAt": "2026-11-29T06:21:45.897Z",
+  "fetchedAt": "2026-12-02T20:43:45.604Z",
   "items": [
+    {
+      "id": "yt-C3mk3HMpqC8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "C3mk3HMpqC8",
+        "channelId": "UCBpzJvEhkemwMOkYLq9yUsA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "2pm",
+        "name": "2PM"
+      },
+      "title": "2PM 2027 Season's Greetings[오후셋이 제과점] 🥐 #2PM #2027SEASONSGREETINGS #오후셋이_제과점",
+      "description": "2PM 2027 Season's Greetings\n[오후셋이 제과점] 🥐\n\n#2PM\n#2027SEASONSGREETINGS\n#오후셋이_제과점",
+      "thumbnail": "https://i.ytimg.com/vi/C3mk3HMpqC8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/C3mk3HMpqC8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/C3mk3HMpqC8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/C3mk3HMpqC8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/C3mk3HMpqC8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/C3mk3HMpqC8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-02T05:00:17.000Z",
+      "url": "https://www.youtube.com/watch?v=C3mk3HMpqC8",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "other",
+      "category": "fan",
+      "subcategory": "fan-content",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.86,
+        "ruleId": "fan-message"
+      }
+    },
     {
       "id": "yt--2A2tDKqBxc",
       "source": {
@@ -55,9 +116,9 @@
       ],
       "publishedAt": "2026-11-17T07:30:39.000Z",
       "url": "https://www.youtube.com/watch?v=-2A2tDKqBxc",
-      "fetchedAt": "2026-11-17T20:37:40.249Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T20:37:40.249Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2983,66 +3044,6 @@
       ],
       "publishedAt": "2025-12-31T09:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=_6i0fgUfMes",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-JoLOiwRw3Nk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "JoLOiwRw3Nk",
-        "channelId": "UCBpzJvEhkemwMOkYLq9yUsA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "2pm",
-        "name": "2PM"
-      },
-      "title": "JYP 출근 4일차 VS 6320일차 | #NICHKHUN #닉쿤 #쿤이의세포들",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/JoLOiwRw3Nk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/JoLOiwRw3Nk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/JoLOiwRw3Nk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/JoLOiwRw3Nk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/JoLOiwRw3Nk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/JoLOiwRw3Nk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2025-12-24T09:30:38.000Z",
-      "url": "https://www.youtube.com/watch?v=JoLOiwRw3Nk",
       "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-29T06:21:45.897Z",

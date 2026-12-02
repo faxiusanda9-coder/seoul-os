@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T22:21:32.073Z",
+  "fetchedAt": "2026-12-02T20:43:45.604Z",
   "items": [
+    {
+      "id": "yt-HrR_sxpEsdo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "HrR_sxpEsdo",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "Young K Solo Tour ＜YOUNGEST＞ in TAIPEI🚪 Recap Shorts📱",
+      "description": "Young K Solo Tour ＜YOUNGEST＞ in TAIPEI🚪 Recap Shorts📱\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitte",
+      "thumbnail": "https://i.ytimg.com/vi/HrR_sxpEsdo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/HrR_sxpEsdo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/HrR_sxpEsdo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/HrR_sxpEsdo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/HrR_sxpEsdo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/HrR_sxpEsdo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-02T06:00:02.000Z",
+      "url": "https://www.youtube.com/watch?v=HrR_sxpEsdo",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-MkdI765Od-k",
       "source": {
@@ -2960,66 +3020,6 @@
       ],
       "publishedAt": "2026-09-28T10:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=osXbq8zESW0",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-XhXDyz_X70c",
-      "source": {
-        "platform": "youtube",
-        "videoId": "XhXDyz_X70c",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[LIVE] Marionette｜Young K Solo Tour ＜YOUNGEST＞",
-      "description": "[LIVE] Marionette｜Young K Solo Tour ＜YOUNGEST＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY",
-      "thumbnail": "https://i.ytimg.com/vi/XhXDyz_X70c/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/XhXDyz_X70c/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/XhXDyz_X70c/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/XhXDyz_X70c/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/XhXDyz_X70c/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/XhXDyz_X70c/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-09-28T10:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=XhXDyz_X70c",
       "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-29T06:21:45.897Z",

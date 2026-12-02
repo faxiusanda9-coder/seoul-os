@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T22:21:32.073Z",
+  "fetchedAt": "2026-12-02T20:43:45.604Z",
   "items": [
+    {
+      "id": "yt-4hEPNQi95rk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "4hEPNQi95rk",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "𝑳𝒐𝒗𝒆 𝑳𝑶𝒗𝒆 𝑳𝑶𝑽𝒆 𝑳𝑶𝑽𝑬 #StrayKids #스트레이키즈 #필릭스 #Felix #승민 #Seungmin #YouMakeStrayKidsStay",
+      "description": "𝑳𝒐𝒗𝒆 𝑳𝑶𝒗𝒆 𝑳𝑶𝑽𝒆 𝑳𝑶𝑽𝑬 #StrayKids #스트레이키즈 #필릭스 #Felix #승민 #Seungmin #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That",
+      "thumbnail": "https://i.ytimg.com/vi/4hEPNQi95rk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/4hEPNQi95rk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/4hEPNQi95rk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/4hEPNQi95rk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/4hEPNQi95rk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/4hEPNQi95rk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-02T10:59:58.000Z",
+      "url": "https://www.youtube.com/watch?v=4hEPNQi95rk",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-5q0sOviea9Y",
       "source": {
@@ -863,7 +923,7 @@
         "name": "Stray Kids"
       },
       "title": "I.N \"NO RETURN\" MAKING FILM",
-      "description": "I.N(아이엔) \"NO RETURN\" MAKING FILM \n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to",
+      "description": "아이엔(I.N) \"NO RETURN\" MAKING FILM \n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to",
       "thumbnail": "https://i.ytimg.com/vi/EK7sbGeBmJM/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -899,9 +959,9 @@
       ],
       "publishedAt": "2026-11-19T11:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=EK7sbGeBmJM",
-      "fetchedAt": "2026-11-19T20:12:36.009Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-19T20:12:36.009Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -1081,9 +1141,9 @@
       ],
       "publishedAt": "2026-11-17T09:31:11.000Z",
       "url": "https://www.youtube.com/watch?v=bpTbA5-A3a8",
-      "fetchedAt": "2026-11-17T20:37:40.249Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T20:37:40.249Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1141,9 +1201,9 @@
       ],
       "publishedAt": "2026-11-17T09:29:55.000Z",
       "url": "https://www.youtube.com/watch?v=GYmV7Kj6030",
-      "fetchedAt": "2026-11-17T20:37:40.249Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T20:37:40.249Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1201,9 +1261,9 @@
       ],
       "publishedAt": "2026-11-17T09:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=masFBnN7jsA",
-      "fetchedAt": "2026-11-17T20:37:40.249Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T20:37:40.249Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2964,66 +3024,6 @@
         "method": "rule",
         "confidence": 0.95,
         "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-dSk9ARd1DcI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "dSk9ARd1DcI",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "스키즈라는 게 숨긴다고 숨겨지는 것도 아니고 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay",
-      "description": "스키즈라는 게 숨긴다고 숨겨지는 것도 아니고 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (Th",
-      "thumbnail": "https://i.ytimg.com/vi/dSk9ARd1DcI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/dSk9ARd1DcI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/dSk9ARd1DcI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/dSk9ARd1DcI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/dSk9ARd1DcI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/dSk9ARd1DcI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-11T08:00:10.000Z",
-      "url": "https://www.youtube.com/watch?v=dSk9ARd1DcI",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

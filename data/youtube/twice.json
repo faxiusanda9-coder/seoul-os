@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T22:21:32.073Z",
+  "fetchedAt": "2026-12-02T20:43:45.604Z",
   "items": [
+    {
+      "id": "yt-DbAC3jxQx-c",
+      "source": {
+        "platform": "youtube",
+        "videoId": "DbAC3jxQx-c",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Just One 10 MINUTES #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+      "description": "Just One 10 MINUTES\n\nYes, I am MOMO.\n1st photobook\n\nONLINE PRE-ORDER\n26.12.4 FRI 14:00 (KST) ~\n\n#TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+      "thumbnail": "https://i.ytimg.com/vi/DbAC3jxQx-c/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/DbAC3jxQx-c/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/DbAC3jxQx-c/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/DbAC3jxQx-c/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/DbAC3jxQx-c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/DbAC3jxQx-c/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-02T09:30:24.000Z",
+      "url": "https://www.youtube.com/watch?v=DbAC3jxQx-c",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-ricJ4x-bxNQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ricJ4x-bxNQ",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Yes, I am MOMO.",
+      "description": "Yes, I am MOMO.\n\nONLINE PRE-ORDER\n26.12.4 FRI 14:00 (KST) ~\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter): http://www.twitter.com/JYPETWIC",
+      "thumbnail": "https://i.ytimg.com/vi/ricJ4x-bxNQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ricJ4x-bxNQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ricJ4x-bxNQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ricJ4x-bxNQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ricJ4x-bxNQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ricJ4x-bxNQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-02T09:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=ricJ4x-bxNQ",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-FTFfloxP3IE",
       "source": {
@@ -2877,129 +2997,9 @@
       ],
       "publishedAt": "2026-11-17T14:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=y5e15Gjb6eY",
-      "fetchedAt": "2026-11-17T20:37:40.249Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T20:37:40.249Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-l0IOElkRH6I",
-      "source": {
-        "platform": "youtube",
-        "videoId": "l0IOElkRH6I",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "WHERE IS NY? #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/l0IOElkRH6I/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/l0IOElkRH6I/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/l0IOElkRH6I/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/l0IOElkRH6I/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/l0IOElkRH6I/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/l0IOElkRH6I/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-12T06:30:20.000Z",
-      "url": "https://www.youtube.com/watch?v=l0IOElkRH6I",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-9kmlL58l4QM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9kmlL58l4QM",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "OH NO! Where did she go? #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/9kmlL58l4QM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9kmlL58l4QM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9kmlL58l4QM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9kmlL58l4QM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9kmlL58l4QM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9kmlL58l4QM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-12T06:00:09.000Z",
-      "url": "https://www.youtube.com/watch?v=9kmlL58l4QM",
-      "fetchedAt": "2026-11-27T07:25:42.436Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T07:25:42.436Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {

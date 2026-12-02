@@ -4,8 +4,136 @@
   "uploadsPlaylistId": "UUSskmnvIhEy3nSZxxVKTeIg",
   "artistId": "girlset",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-01T22:21:32.073Z",
+  "fetchedAt": "2026-12-02T20:43:45.604Z",
   "items": [
+    {
+      "id": "yt-wfJGZO3t9GA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "wfJGZO3t9GA",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "“young & dumb” music video behind the scenes out now #GIRLSET #younganddumb",
+      "description": "Listen to “young & dumb”: https://girlset.lnk.to/YoungAndDumb\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.co",
+      "thumbnail": "https://i.ytimg.com/vi/wfJGZO3t9GA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/wfJGZO3t9GA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/wfJGZO3t9GA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/wfJGZO3t9GA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/wfJGZO3t9GA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/wfJGZO3t9GA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-02T17:13:24.000Z",
+      "url": "https://www.youtube.com/watch?v=wfJGZO3t9GA",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "music-video",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
+    {
+      "id": "yt-NQ4lmaETKYo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "NQ4lmaETKYo",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "GIRLSET \"young & dumb\" Music Video Behind the Scenes",
+      "description": "GIRLSET \"young & dumb\" Music Video Behind the Scenes\n\nListen to \"young & dumb\" on Spotify: https://girlset.lnk.to/younganddumb/spotify\n\nGIRLSET Official Website: https://girlset.com\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://www.twitter",
+      "thumbnail": "https://i.ytimg.com/vi/NQ4lmaETKYo/uhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/NQ4lmaETKYo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/NQ4lmaETKYo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/NQ4lmaETKYo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/NQ4lmaETKYo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/NQ4lmaETKYo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "uhd",
+          "url": "https://i.ytimg.com/vi/NQ4lmaETKYo/uhddefault.jpg",
+          "width": 3840,
+          "height": 2160
+        }
+      ],
+      "publishedAt": "2026-12-02T17:02:52.000Z",
+      "url": "https://www.youtube.com/watch?v=NQ4lmaETKYo",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "type": "music-video",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-X-caXXayCrY",
       "source": {
@@ -497,9 +625,9 @@
       ],
       "publishedAt": "2026-11-17T02:08:44.000Z",
       "url": "https://www.youtube.com/watch?v=nuqiQ6ex8nQ",
-      "fetchedAt": "2026-11-17T07:08:42.426Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T07:08:42.426Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "performance",
       "category": "other",
       "classification": {
@@ -563,9 +691,9 @@
       ],
       "publishedAt": "2026-11-17T02:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=DELjD41TZqA",
-      "fetchedAt": "2026-11-17T07:08:42.426Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T07:08:42.426Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "performance",
       "category": "other",
       "classification": {
@@ -1657,9 +1785,9 @@
       ],
       "publishedAt": "2026-11-01T19:55:26.000Z",
       "url": "https://www.youtube.com/watch?v=DII6EiAxeIA",
-      "fetchedAt": "2026-11-17T07:08:42.426Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T07:08:42.426Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1717,9 +1845,9 @@
       ],
       "publishedAt": "2026-11-01T17:13:23.000Z",
       "url": "https://www.youtube.com/watch?v=QPhkdHBURYk",
-      "fetchedAt": "2026-11-17T07:08:42.426Z",
+      "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-17T07:08:42.426Z",
+      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2955,126 +3083,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-mP1nfeDPgew",
-      "source": {
-        "platform": "youtube",
-        "videoId": "mP1nfeDPgew",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "go play #GIRLSET #Lexi",
-      "description": "Listen to “CHAT”: https://girlset.lnk.to/CHAT/Spotify\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.com/@GIRLS",
-      "thumbnail": "https://i.ytimg.com/vi/mP1nfeDPgew/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/mP1nfeDPgew/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/mP1nfeDPgew/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/mP1nfeDPgew/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/mP1nfeDPgew/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/mP1nfeDPgew/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-12T16:04:04.000Z",
-      "url": "https://www.youtube.com/watch?v=mP1nfeDPgew",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-JJ-np8FZ8X0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "JJ-np8FZ8X0",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "“CHAT” asks us anything out now #GIRLSET #CHAT",
-      "description": "Listen to “CHAT”: https://girlset.lnk.to/CHAT/Spotify\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.com/@GIRLS",
-      "thumbnail": "https://i.ytimg.com/vi/JJ-np8FZ8X0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/JJ-np8FZ8X0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/JJ-np8FZ8X0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/JJ-np8FZ8X0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/JJ-np8FZ8X0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/JJ-np8FZ8X0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-06T16:08:53.000Z",
-      "url": "https://www.youtube.com/watch?v=JJ-np8FZ8X0",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]
