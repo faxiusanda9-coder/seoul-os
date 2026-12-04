@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-04T00:21:15.055Z",
+  "fetchedAt": "2026-12-04T13:51:49.974Z",
   "items": [
+    {
+      "id": "yt-qAfgq2eavrI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "qAfgq2eavrI",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "NMIXX(엔믹스) “Hot ’n Unbothered & 휙 (WHIP)” Recording Behind | Recording MIXX",
+      "description": "NMIXX(엔믹스) “Hot ’n Unbothered & 휙 (WHIP)” Recording Behind | Recording MIXX\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www",
+      "thumbnail": "https://i.ytimg.com/vi/qAfgq2eavrI/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/qAfgq2eavrI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/qAfgq2eavrI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/qAfgq2eavrI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/qAfgq2eavrI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/qAfgq2eavrI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/qAfgq2eavrI/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-04T09:00:18.000Z",
+      "url": "https://www.youtube.com/watch?v=qAfgq2eavrI",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-qtDXKGz92uw",
       "source": {
@@ -19,7 +86,7 @@
         "name": "NMIXX"
       },
       "title": "𝑰 𝒇𝒆𝒆𝒍 𝒍𝒊𝒌𝒆 𝑵𝒊𝒄𝒐𝒍𝒆 🔥 #NMIXX #엔믹스 #배이 #BAE",
-      "description": "",
+      "description": "𝑰 𝒇𝒆𝒆𝒍 𝒍𝒊𝒌𝒆 𝑵𝒊𝒄𝒐𝒍𝒆 🔥 #NMIXX #엔믹스 #배이 #BAE \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmi",
       "thumbnail": "https://i.ytimg.com/vi/qtDXKGz92uw/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -55,9 +122,9 @@
       ],
       "publishedAt": "2026-12-03T11:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=qtDXKGz92uw",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -139,7 +206,7 @@
         "name": "NMIXX"
       },
       "title": "NMIXX 1ST WORLD TOUR EPISODE 1: ZERO FRONTIER FINALE IN INCHEON Recap #NMIXX #ZEROFRONTIER",
-      "description": "",
+      "description": "NMIXX 1ST WORLD TOUR EPISODE 1: ZERO FRONTIER FINALE IN INCHEON Recap #NMIXX #ZEROFRONTIER \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagra",
       "thumbnail": "https://i.ytimg.com/vi/lcM2Qye-b6A/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -175,9 +242,9 @@
       ],
       "publishedAt": "2026-11-29T11:40:25.000Z",
       "url": "https://www.youtube.com/watch?v=lcM2Qye-b6A",
-      "fetchedAt": "2026-11-29T20:07:36.101Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -200,7 +267,7 @@
         "name": "NMIXX"
       },
       "title": "엔써 브이로그 by 쮸멍이 🐬 #NMIXX #엔믹스 #ZEROFRONTIER #NMIXX_ZEROFRONTIER #NMIXX_ZEROFRONTIER_FINALE",
-      "description": "",
+      "description": "엔써 브이로그 by 쮸멍이 🐬 #NMIXX #엔믹스 #ZEROFRONTIER #NMIXX_ZEROFRONTIER #NMIXX_ZEROFRONTIER_FINALE \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagra",
       "thumbnail": "https://i.ytimg.com/vi/-DShVKBbXZk/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -236,9 +303,9 @@
       ],
       "publishedAt": "2026-11-28T06:00:35.000Z",
       "url": "https://www.youtube.com/watch?v=-DShVKBbXZk",
-      "fetchedAt": "2026-11-28T06:55:59.005Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-28T06:55:59.005Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -388,7 +455,7 @@
         "name": "NMIXX"
       },
       "title": "POV : 이 나이에 NMIXX 콘서트 간다고 했을 때 #NMIXX #엔믹스 #NMIXX_ZEROFRONTIER #NMIXX_ZEROFRONTIER_FINALE",
-      "description": "",
+      "description": "POV : 이 나이에 NMIXX 콘서트 간다고 했을 때 #NMIXX #엔믹스 #NMIXX_ZEROFRONTIER #NMIXX_ZEROFRONTIER_FINALE \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram",
       "thumbnail": "https://i.ytimg.com/vi/ReSZ6J2oIeU/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -424,9 +491,9 @@
       ],
       "publishedAt": "2026-11-23T11:00:33.000Z",
       "url": "https://www.youtube.com/watch?v=ReSZ6J2oIeU",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -648,7 +715,7 @@
         "name": "NMIXX"
       },
       "title": "Once bitten . . . ♡ #NMIXX #HAEWON #SULLYOON",
-      "description": "",
+      "description": "Once bitten . . . ♡ #NMIXX #HAEWON #SULLYOON \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_official/\n",
       "thumbnail": "https://i.ytimg.com/vi/_ubTXjJVA6g/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -684,9 +751,9 @@
       ],
       "publishedAt": "2026-11-17T11:00:26.000Z",
       "url": "https://www.youtube.com/watch?v=_ubTXjJVA6g",
-      "fetchedAt": "2026-12-02T20:43:45.604Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -768,7 +835,7 @@
         "name": "NMIXX"
       },
       "title": "너 책임ℎ𝑎𝑝𝑝𝑦하는 거 도덕적ℎ𝑒𝑦라고 생각해 #NMIXX #엔믹스 #릴리 #LILY",
-      "description": "",
+      "description": "너 책임ℎ𝑎𝑝𝑝𝑦하는 거 도덕적ℎ𝑒𝑦라고 생각해 #NMIXX #엔믹스 #릴리 #LILY \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_",
       "thumbnail": "https://i.ytimg.com/vi/rBJkaUoTT1k/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -804,9 +871,9 @@
       ],
       "publishedAt": "2026-11-16T11:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=rBJkaUoTT1k",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -888,7 +955,7 @@
         "name": "NMIXX"
       },
       "title": "˚.✦🐶 ⵢ₊˚. #NMIXX #엔믹스 #지우 #JIWOO",
-      "description": "",
+      "description": "˚.✦🐶 ⵢ₊˚. #NMIXX #엔믹스 #지우 #JIWOO \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_official/\nNMIXX Offic",
       "thumbnail": "https://i.ytimg.com/vi/S0rbwhCQUZ0/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -924,9 +991,9 @@
       ],
       "publishedAt": "2026-11-13T11:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=S0rbwhCQUZ0",
-      "fetchedAt": "2026-11-28T19:42:36.199Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1014,7 +1081,7 @@
         "name": "NMIXX"
       },
       "title": "𝒄𝒐𝒎𝒆 𝒃𝒂𝒄𝒌 𝒂𝒏𝒅 𝒃𝒂𝒄𝒌 #다함께따따따 #NMIXX #HAEWON #KYUJIN",
-      "description": "",
+      "description": "𝒄𝒐𝒎𝒆 𝒃𝒂𝒄𝒌 𝒂𝒏𝒅 𝒃𝒂𝒄𝒌 #다함께따따따 #NMIXX #HAEWON #KYUJIN \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.",
       "thumbnail": "https://i.ytimg.com/vi/8wIIfJx_y2w/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -1050,9 +1117,9 @@
       ],
       "publishedAt": "2026-11-12T11:00:37.000Z",
       "url": "https://www.youtube.com/watch?v=8wIIfJx_y2w",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1135,7 +1202,7 @@
         "name": "NMIXX"
       },
       "title": "저희 친해요 #NMIXX #SULLYOON #BAE",
-      "description": "",
+      "description": "저희 친해요 #NMIXX #SULLYOON #BAE \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_official/\nNMIXX Official F",
       "thumbnail": "https://i.ytimg.com/vi/HAdh8UcPkcQ/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -1171,9 +1238,9 @@
       ],
       "publishedAt": "2026-11-10T11:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=HAdh8UcPkcQ",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1195,7 +1262,7 @@
         "name": "NMIXX"
       },
       "title": "미안 이제 곶감 🙏🏻 #NMIXX #LILY #JIWOO",
-      "description": "",
+      "description": "미안 이제 곶감 🙏🏻 #NMIXX #LILY #JIWOO\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_official/\nNMIXX Offici",
       "thumbnail": "https://i.ytimg.com/vi/wk_KNLjprSg/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -1231,9 +1298,9 @@
       ],
       "publishedAt": "2026-11-09T11:00:20.000Z",
       "url": "https://www.youtube.com/watch?v=wk_KNLjprSg",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1321,7 +1388,7 @@
         "name": "NMIXX"
       },
       "title": "#긴소원 (Vocal Challenge ver.) with #임한별 🎂 #NMIXX #LILY #긴소원_BirthdayWish",
-      "description": "",
+      "description": "#긴소원 (Vocal Challenge ver.) with #임한별 🎂 #NMIXX #LILY #긴소원_BirthdayWish\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.inst",
       "thumbnail": "https://i.ytimg.com/vi/reFxUDxubFE/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -1357,9 +1424,9 @@
       ],
       "publishedAt": "2026-11-06T11:00:28.000Z",
       "url": "https://www.youtube.com/watch?v=reFxUDxubFE",
-      "fetchedAt": "2026-11-21T18:51:34.464Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T18:51:34.464Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -3019,66 +3086,6 @@
         "method": "rule",
         "confidence": 0.97,
         "ruleId": "official-mv"
-      }
-    },
-    {
-      "id": "yt-e1tGA5FEY4Q",
-      "source": {
-        "platform": "youtube",
-        "videoId": "e1tGA5FEY4Q",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#IVE #LEESEO 위한 긴 소원을 빌게 🐱🐯⊹˚ෆ₊ #NMIXX #KYUJIN #긴소원_BirthdayWish",
-      "description": "#IVE #LEESEO 위한 긴 소원을 빌게 🐱🐯⊹˚ෆ₊ #NMIXX #KYUJIN #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagra",
-      "thumbnail": "https://i.ytimg.com/vi/e1tGA5FEY4Q/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/e1tGA5FEY4Q/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/e1tGA5FEY4Q/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/e1tGA5FEY4Q/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/e1tGA5FEY4Q/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/e1tGA5FEY4Q/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-27T07:00:10.000Z",
-      "url": "https://www.youtube.com/watch?v=e1tGA5FEY4Q",
-      "fetchedAt": "2026-11-21T06:12:25.451Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T06:12:25.451Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

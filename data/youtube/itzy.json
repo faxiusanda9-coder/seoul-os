@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-04T00:21:15.055Z",
+  "fetchedAt": "2026-12-04T13:51:49.974Z",
   "items": [
+    {
+      "id": "yt-9L-GWtbmt9g",
+      "source": {
+        "platform": "youtube",
+        "videoId": "9L-GWtbmt9g",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "럽식 3일 l CHAERYEONG \"Lovesick\" BEHIND #2",
+      "description": "럽식 3일 l CHAERYEONG \"Lovesick\" BEHIND #2 \n\nCHAERYEONG 'Lovesick'\nhttp://CHAERYEONG.lnk.to/Lovesick\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www",
+      "thumbnail": "https://i.ytimg.com/vi/9L-GWtbmt9g/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/9L-GWtbmt9g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/9L-GWtbmt9g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/9L-GWtbmt9g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/9L-GWtbmt9g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/9L-GWtbmt9g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/9L-GWtbmt9g/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-04T10:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=9L-GWtbmt9g",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-i3MnAdudhxM",
       "source": {
@@ -2512,9 +2579,9 @@
       ],
       "publishedAt": "2026-11-19T05:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=A3Mn9-xhi4o",
-      "fetchedAt": "2026-11-19T06:34:50.378Z",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-19T06:34:50.378Z",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3021,66 +3088,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-9ySmT2wjkHY",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9ySmT2wjkHY",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "#성한빈 님과의 #LovesickChallenge 가 피어올라 ฅ^•ﻌ•^ฅ🔥 #ITZY #CHAERYEONG #SUNGHANBIN #Shorts @sunghanbin",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/9ySmT2wjkHY/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9ySmT2wjkHY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9ySmT2wjkHY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9ySmT2wjkHY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9ySmT2wjkHY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9ySmT2wjkHY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-17T10:00:14.000Z",
-      "url": "https://www.youtube.com/watch?v=9ySmT2wjkHY",
-      "fetchedAt": "2026-12-02T20:43:45.604Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

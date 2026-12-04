@@ -4,8 +4,195 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-04T00:21:15.055Z",
+  "fetchedAt": "2026-12-04T13:51:49.974Z",
   "items": [
+    {
+      "id": "yt-dlXzHBPQf28",
+      "source": {
+        "platform": "youtube",
+        "videoId": "dlXzHBPQf28",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "계주왕은 위플립꺼😘",
+      "description": "#KickFlip #킥플립\n#Kyehoon #Juwang",
+      "thumbnail": "https://i.ytimg.com/vi/dlXzHBPQf28/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-04T12:00:02.000Z",
+      "url": "https://www.youtube.com/watch?v=dlXzHBPQf28",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-idE-Tau_12Q",
+      "source": {
+        "platform": "youtube",
+        "videoId": "idE-Tau_12Q",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "김치가 원래 이렇게 맵나⁉️🥬 | 김장&사보타지 게임 | 별봤다 EP13",
+      "description": "#KickFlip #킥플립\n#별봤다 #별안간_게임을_해봤다",
+      "thumbnail": "https://i.ytimg.com/vi/idE-Tau_12Q/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/idE-Tau_12Q/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/idE-Tau_12Q/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/idE-Tau_12Q/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/idE-Tau_12Q/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/idE-Tau_12Q/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/idE-Tau_12Q/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-04T11:00:29.000Z",
+      "url": "https://www.youtube.com/watch?v=idE-Tau_12Q",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
+    {
+      "id": "yt-Lsvc9dw0T44",
+      "source": {
+        "platform": "youtube",
+        "videoId": "Lsvc9dw0T44",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "이리 와",
+      "description": "#KickFlip #킥플립\n#Kyehoon #Donghyeon\n#我往这你不炸了吗对口型挑战",
+      "thumbnail": "https://i.ytimg.com/vi/Lsvc9dw0T44/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/Lsvc9dw0T44/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/Lsvc9dw0T44/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/Lsvc9dw0T44/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/Lsvc9dw0T44/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/Lsvc9dw0T44/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-04T10:00:22.000Z",
+      "url": "https://www.youtube.com/watch?v=Lsvc9dw0T44",
+      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-GBblvoKrMMs",
       "source": {
@@ -2894,186 +3081,6 @@
       "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-28T19:42:36.199Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-9QsrCHDlh-Y",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9QsrCHDlh-Y",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "爱过，痛过，Fantastic 过",
-      "description": "#KickFlip #킥플립\n#Donghwa #Juwang #后会友期",
-      "thumbnail": "https://i.ytimg.com/vi/9QsrCHDlh-Y/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9QsrCHDlh-Y/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9QsrCHDlh-Y/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9QsrCHDlh-Y/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9QsrCHDlh-Y/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9QsrCHDlh-Y/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-13T10:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=9QsrCHDlh-Y",
-      "fetchedAt": "2026-11-28T19:42:36.199Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-7sIS8B71EXc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "7sIS8B71EXc",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "💖💓💞💘💝",
-      "description": "#ITZY #YUNA \n#KickFlip #킥플립 #Donghwa",
-      "thumbnail": "https://i.ytimg.com/vi/7sIS8B71EXc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/7sIS8B71EXc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/7sIS8B71EXc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/7sIS8B71EXc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/7sIS8B71EXc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/7sIS8B71EXc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-12T12:30:30.000Z",
-      "url": "https://www.youtube.com/watch?v=7sIS8B71EXc",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-iyRxJbdbWPc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "iyRxJbdbWPc",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "how to do venice beach🌊",
-      "description": "#KickFlip #킥플립\n#KICKOFFTHELA",
-      "thumbnail": "https://i.ytimg.com/vi/iyRxJbdbWPc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/iyRxJbdbWPc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/iyRxJbdbWPc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/iyRxJbdbWPc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/iyRxJbdbWPc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/iyRxJbdbWPc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-12T11:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=iyRxJbdbWPc",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
       "type": "other",
       "category": "other",
       "classification": {
