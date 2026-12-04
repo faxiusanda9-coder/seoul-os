@@ -4,8 +4,129 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-02T20:43:45.604Z",
+  "fetchedAt": "2026-12-04T00:21:15.055Z",
   "items": [
+    {
+      "id": "yt-dp5ZMiKfsno",
+      "source": {
+        "platform": "youtube",
+        "videoId": "dp5ZMiKfsno",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEXZ(넥스지) 1ST ASIA TOUR “SAUCIN’ THE WORLD” Dance Practice Behind The Scenes",
+      "description": "NEXZ(넥스지) 1ST ASIA TOUR “SAUCIN’ THE WORLD” Dance Practice Behind The Scenes\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/",
+      "thumbnail": "https://i.ytimg.com/vi/dp5ZMiKfsno/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/dp5ZMiKfsno/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/dp5ZMiKfsno/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/dp5ZMiKfsno/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/dp5ZMiKfsno/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/dp5ZMiKfsno/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-03T11:00:50.000Z",
+      "url": "https://www.youtube.com/watch?v=dp5ZMiKfsno",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "type": "performance",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
+    {
+      "id": "yt-4r9KNsbWftM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "4r9KNsbWftM",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "#NEXZArchive2026 | CHINEKE w/ Sean Lew | #NEXZ #SeanLew",
+      "description": "#NEXZ\n#SeanLew @SeanLew\n#NEXZArchive #넥스지아카이브\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/4r9KNsbWftM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/4r9KNsbWftM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/4r9KNsbWftM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/4r9KNsbWftM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/4r9KNsbWftM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/4r9KNsbWftM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-03T09:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=4r9KNsbWftM",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-Xy74Z4H3d-Y",
       "source": {
@@ -1861,9 +1982,9 @@
       ],
       "publishedAt": "2026-11-18T14:00:14.000Z",
       "url": "https://www.youtube.com/watch?v=cFp5HdxFgtE",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1921,9 +2042,9 @@
       ],
       "publishedAt": "2026-11-18T13:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=rkOe2-zKRSs",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1981,9 +2102,9 @@
       ],
       "publishedAt": "2026-11-18T12:30:23.000Z",
       "url": "https://www.youtube.com/watch?v=RzpIPVBmLd8",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2042,9 +2163,9 @@
       ],
       "publishedAt": "2026-11-18T12:30:11.000Z",
       "url": "https://www.youtube.com/watch?v=9-6F0v-audM",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2103,9 +2224,9 @@
       ],
       "publishedAt": "2026-11-18T12:00:37.000Z",
       "url": "https://www.youtube.com/watch?v=R2gnoGC4NEw",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2164,9 +2285,9 @@
       ],
       "publishedAt": "2026-11-18T10:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=E6A4NIrS2_E",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2224,9 +2345,9 @@
       ],
       "publishedAt": "2026-11-18T09:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=iS-PmY6baqQ",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2284,9 +2405,9 @@
       ],
       "publishedAt": "2026-11-18T08:20:03.000Z",
       "url": "https://www.youtube.com/watch?v=KpjDJ2F8tEk",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "fan",
       "subcategory": "fan-content",
@@ -2890,127 +3011,6 @@
       "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-28T19:42:36.199Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-GeYiGRLAfX8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "GeYiGRLAfX8",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "[NEX.Zip] #62 STRAYCITY BUENOS AIRES 비하인드",
-      "description": "[NEX.Zip] #62 STRAYCITY BUENOS AIRES 비하인드\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagr",
-      "thumbnail": "https://i.ytimg.com/vi/GeYiGRLAfX8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/GeYiGRLAfX8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/GeYiGRLAfX8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/GeYiGRLAfX8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/GeYiGRLAfX8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/GeYiGRLAfX8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-12T11:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=GeYiGRLAfX8",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-maWAZyRBljQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "maWAZyRBljQ",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "🥊🥊🥊🥊🥊 | #TOMOYA #YU #HARU #SOGEON #YUKI",
-      "description": "#NEXZ #TOMOYA #YU\n#HARU #SOGEON #YUKI\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/maWAZyRBljQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/maWAZyRBljQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/maWAZyRBljQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/maWAZyRBljQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/maWAZyRBljQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/maWAZyRBljQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-11T12:30:25.000Z",
-      "url": "https://www.youtube.com/watch?v=maWAZyRBljQ",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
       "type": "other",
       "category": "other",
       "classification": {

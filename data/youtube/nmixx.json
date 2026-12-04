@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-02T20:43:45.604Z",
+  "fetchedAt": "2026-12-04T00:21:15.055Z",
   "items": [
+    {
+      "id": "yt-qtDXKGz92uw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "qtDXKGz92uw",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "𝑰 𝒇𝒆𝒆𝒍 𝒍𝒊𝒌𝒆 𝑵𝒊𝒄𝒐𝒍𝒆 🔥 #NMIXX #엔믹스 #배이 #BAE",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/qtDXKGz92uw/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/qtDXKGz92uw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/qtDXKGz92uw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/qtDXKGz92uw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/qtDXKGz92uw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/qtDXKGz92uw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-03T11:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=qtDXKGz92uw",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-byMvPslDt6U",
       "source": {
@@ -497,9 +557,9 @@
       ],
       "publishedAt": "2026-11-18T09:00:29.000Z",
       "url": "https://www.youtube.com/watch?v=9FoJ_cr0750",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -564,9 +624,9 @@
       ],
       "publishedAt": "2026-11-18T03:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=FyaqX9yN5Ls",
-      "fetchedAt": "2026-11-18T06:32:59.314Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T06:32:59.314Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3013,66 +3073,6 @@
       "fetchedAt": "2026-11-21T06:12:25.451Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-21T06:12:25.451Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt--1lw4E1EEEQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "-1lw4E1EEEQ",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "신기한거 했어 오늘! 🫨 (Leisure With Lily #22)",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/-1lw4E1EEEQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/-1lw4E1EEEQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/-1lw4E1EEEQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/-1lw4E1EEEQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/-1lw4E1EEEQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/-1lw4E1EEEQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-27T06:56:21.000Z",
-      "url": "https://www.youtube.com/watch?v=-1lw4E1EEEQ",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-02T20:43:45.604Z",
+  "fetchedAt": "2026-12-04T00:21:15.055Z",
   "items": [
+    {
+      "id": "yt-XWWEhtiEdco",
+      "source": {
+        "platform": "youtube",
+        "videoId": "XWWEhtiEdco",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "👰‍♀️🖤  #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+      "description": "👰‍♀️🖤\n\nYes, I am MOMO.\n1st photobook\n\nONLINE PRE-ORDER\n26.12.4 FRI 14:00 (KST) ~\n\n#TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+      "thumbnail": "https://i.ytimg.com/vi/XWWEhtiEdco/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/XWWEhtiEdco/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/XWWEhtiEdco/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/XWWEhtiEdco/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/XWWEhtiEdco/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/XWWEhtiEdco/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-03T05:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=XWWEhtiEdco",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-DbAC3jxQx-c",
       "source": {
@@ -2940,66 +3000,6 @@
       "fetchedAt": "2026-11-20T06:22:05.379Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-20T06:22:05.379Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-y5e15Gjb6eY",
-      "source": {
-        "platform": "youtube",
-        "videoId": "y5e15Gjb6eY",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "Your BABY ANGEL🪽#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/y5e15Gjb6eY/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/y5e15Gjb6eY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/y5e15Gjb6eY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/y5e15Gjb6eY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/y5e15Gjb6eY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/y5e15Gjb6eY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-17T14:00:06.000Z",
-      "url": "https://www.youtube.com/watch?v=y5e15Gjb6eY",
-      "fetchedAt": "2026-12-02T20:43:45.604Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,130 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-02T20:43:45.604Z",
+  "fetchedAt": "2026-12-04T00:21:15.055Z",
   "items": [
+    {
+      "id": "yt-cWvjLjC_F1A",
+      "source": {
+        "platform": "youtube",
+        "videoId": "cWvjLjC_F1A",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #YouMakeStrayKidsStay",
+      "description": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #youmakestraykidsstay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Str",
+      "thumbnail": "https://i.ytimg.com/vi/cWvjLjC_F1A/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-03T11:30:54.000Z",
+      "url": "https://www.youtube.com/watch?v=cWvjLjC_F1A",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
+    {
+      "id": "yt-m92-Fly4vMU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "m92-Fly4vMU",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE] Ep.107",
+      "description": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE(스키즈 코드)] Ep.107\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REM",
+      "thumbnail": "https://i.ytimg.com/vi/m92-Fly4vMU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-03T11:00:24.000Z",
+      "url": "https://www.youtube.com/watch?v=m92-Fly4vMU",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-4hEPNQi95rk",
       "source": {
@@ -1020,9 +1142,9 @@
       ],
       "publishedAt": "2026-11-18T11:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=MJ1Vq5prNLo",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -1081,9 +1203,9 @@
       ],
       "publishedAt": "2026-11-18T09:30:04.000Z",
       "url": "https://www.youtube.com/watch?v=YfbYkfPT5l0",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2827,9 +2949,9 @@
       ],
       "publishedAt": "2026-10-19T11:00:09.000Z",
       "url": "https://www.youtube.com/watch?v=qDFiqYi0sXA",
-      "fetchedAt": "2026-11-18T20:10:40.080Z",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-18T20:10:40.080Z",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2896,134 +3018,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-T3CHJEMwkF0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "T3CHJEMwkF0",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "[Stray Kids : SKZ-TALKER] Ep.87",
-      "description": "[Stray Kids(스트레이 키즈) : SKZ-TALKER(슼즈토커)] Ep.87\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIX",
-      "thumbnail": "https://i.ytimg.com/vi/T3CHJEMwkF0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/T3CHJEMwkF0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/T3CHJEMwkF0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/T3CHJEMwkF0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/T3CHJEMwkF0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/T3CHJEMwkF0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-14T10:59:57.000Z",
-      "url": "https://www.youtube.com/watch?v=T3CHJEMwkF0",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-WpTB5HHeUnQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "WpTB5HHeUnQ",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "Stray Kids 2027 Season’s Greetings [Paper Tale] MAKING FILM",
-      "description": "Stray Kids(스트레이 키즈) 2027 Season’s Greetings [Paper Tale] MAKING FILM\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-",
-      "thumbnail": "https://i.ytimg.com/vi/WpTB5HHeUnQ/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/WpTB5HHeUnQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/WpTB5HHeUnQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/WpTB5HHeUnQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/WpTB5HHeUnQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/WpTB5HHeUnQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/WpTB5HHeUnQ/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-10-12T11:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=WpTB5HHeUnQ",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
       }
     }
   ]

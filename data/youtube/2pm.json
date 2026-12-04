@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUBpzJvEhkemwMOkYLq9yUsA",
   "artistId": "2pm",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-02T20:43:45.604Z",
+  "fetchedAt": "2026-12-04T00:21:15.055Z",
   "items": [
+    {
+      "id": "yt-crdXa-teUzQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "crdXa-teUzQ",
+        "channelId": "UCBpzJvEhkemwMOkYLq9yUsA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "2pm",
+        "name": "2PM"
+      },
+      "title": "2PM 2027 Season's Greetings [오후셋이 제과점] 🥯 #2PM #2027SEASONSGREETINGS #오후셋이_제과점",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/crdXa-teUzQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/crdXa-teUzQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/crdXa-teUzQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/crdXa-teUzQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/crdXa-teUzQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/crdXa-teUzQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-03T09:00:08.000Z",
+      "url": "https://www.youtube.com/watch?v=crdXa-teUzQ",
+      "fetchedAt": "2026-12-04T00:21:15.055Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
+      "type": "other",
+      "category": "fan",
+      "subcategory": "fan-content",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.86,
+        "ruleId": "fan-message"
+      }
+    },
     {
       "id": "yt-C3mk3HMpqC8",
       "source": {
@@ -2984,66 +3045,6 @@
       ],
       "publishedAt": "2026-01-01T04:15:02.000Z",
       "url": "https://www.youtube.com/watch?v=qtvfKiLTqfA",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-_6i0fgUfMes",
-      "source": {
-        "platform": "youtube",
-        "videoId": "_6i0fgUfMes",
-        "channelId": "UCBpzJvEhkemwMOkYLq9yUsA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "2pm",
-        "name": "2PM"
-      },
-      "title": "행복 ✚ 하러 고향 습격 🏃‍♀️대한태국인 닉쿤이 소개하는 찐 태국 맛집 🇹🇭 (EN/JP/TH/CN)",
-      "description": "행복 ✚ 하러 고향 습격 🏃‍♀️대한태국인 닉쿤이 소개하는 찐 태국 맛집 🇹🇭 (EN/JP/TH/CN)\n\nDownload NICHKHUN \"ME\" \niTunes & Apple Music: https://apple.co/3NsKgUa\nSpotify: https://goo.gl/hC5ybX\n\nNICHKHUN Official X(Twitter):   / follow_nichkhun  \n2PM Official Facebook:   / 2pm.jype  \n2PM Official Twitter:   /",
-      "thumbnail": "https://i.ytimg.com/vi/_6i0fgUfMes/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/_6i0fgUfMes/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/_6i0fgUfMes/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/_6i0fgUfMes/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/_6i0fgUfMes/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/_6i0fgUfMes/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2025-12-31T09:00:10.000Z",
-      "url": "https://www.youtube.com/watch?v=_6i0fgUfMes",
       "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-29T06:21:45.897Z",
