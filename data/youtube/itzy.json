@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-05T06:44:13.111Z",
+  "fetchedAt": "2026-12-05T20:03:26.708Z",
   "items": [
+    {
+      "id": "yt-2tOkD2nREyk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "2tOkD2nREyk",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "THAT'S A NO NO - 𝘿𝙖𝙣𝙘𝙚 𝘽𝙧𝙚𝙖𝙠 #ITZY #YEJI #RYUJIN #THATSANONO #AAA2026 #shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/2tOkD2nREyk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/2tOkD2nREyk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/2tOkD2nREyk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/2tOkD2nREyk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/2tOkD2nREyk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/2tOkD2nREyk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-05T15:36:46.000Z",
+      "url": "https://www.youtube.com/watch?v=2tOkD2nREyk",
+      "fetchedAt": "2026-12-05T20:03:26.708Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-9L-GWtbmt9g",
       "source": {
@@ -1784,9 +1844,9 @@
       ],
       "publishedAt": "2026-11-20T13:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=ug7nQ5Ye5Oo",
-      "fetchedAt": "2026-11-20T19:46:08.251Z",
+      "fetchedAt": "2026-12-05T20:03:26.708Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-20T19:46:08.251Z",
+      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1844,9 +1904,9 @@
       ],
       "publishedAt": "2026-11-20T12:00:29.000Z",
       "url": "https://www.youtube.com/watch?v=Eb4Ce4yLhcU",
-      "fetchedAt": "2026-11-20T19:46:08.251Z",
+      "fetchedAt": "2026-12-05T20:03:26.708Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-20T19:46:08.251Z",
+      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1904,9 +1964,9 @@
       ],
       "publishedAt": "2026-11-20T11:00:18.000Z",
       "url": "https://www.youtube.com/watch?v=TfiT8p--XeI",
-      "fetchedAt": "2026-11-20T19:46:08.251Z",
+      "fetchedAt": "2026-12-05T20:03:26.708Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-20T19:46:08.251Z",
+      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1964,9 +2024,9 @@
       ],
       "publishedAt": "2026-11-20T10:00:31.000Z",
       "url": "https://www.youtube.com/watch?v=apit9F1k8aM",
-      "fetchedAt": "2026-11-20T19:46:08.251Z",
+      "fetchedAt": "2026-12-05T20:03:26.708Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-20T19:46:08.251Z",
+      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2030,9 +2090,9 @@
       ],
       "publishedAt": "2026-11-20T06:59:59.000Z",
       "url": "https://www.youtube.com/watch?v=GNBFtWEaGxs",
-      "fetchedAt": "2026-11-20T19:46:08.251Z",
+      "fetchedAt": "2026-12-05T20:03:26.708Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-20T19:46:08.251Z",
+      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
       "type": "other",
       "category": "behind",
       "subcategory": "tour-log",
@@ -3021,73 +3081,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-k8WXM9UDtXE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "k8WXM9UDtXE",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "Love-sick(Food/Style) EP.2 | Wishing My Solo Debut Success at Mt. Gwanak",
-      "description": "Love-sick(Food/Style) EP.2 | Wishing My Solo Debut Success at Mt. Gwanak\n\nCHAERYEONG 'Lovesick'\nhttp://CHAERYEONG.lnk.to/Lovesick\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitt",
-      "thumbnail": "https://i.ytimg.com/vi/k8WXM9UDtXE/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/k8WXM9UDtXE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/k8WXM9UDtXE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/k8WXM9UDtXE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/k8WXM9UDtXE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/k8WXM9UDtXE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/k8WXM9UDtXE/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-17T10:59:59.000Z",
-      "url": "https://www.youtube.com/watch?v=k8WXM9UDtXE",
-      "fetchedAt": "2026-12-02T20:43:45.604Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]
