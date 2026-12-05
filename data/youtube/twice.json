@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-04T13:51:49.974Z",
+  "fetchedAt": "2026-12-05T06:44:13.111Z",
   "items": [
+    {
+      "id": "yt-ZVC7MrIHYDs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ZVC7MrIHYDs",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "I Love you Baby🩷 #TWICE #트와이스 # MOMO #모모 #YesIamMOMO",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ZVC7MrIHYDs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ZVC7MrIHYDs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ZVC7MrIHYDs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ZVC7MrIHYDs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ZVC7MrIHYDs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ZVC7MrIHYDs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-05T05:00:28.000Z",
+      "url": "https://www.youtube.com/watch?v=ZVC7MrIHYDs",
+      "fetchedAt": "2026-12-05T06:44:13.111Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-s-AkWtjrVD8",
       "source": {
@@ -2940,66 +3000,6 @@
       "fetchedAt": "2026-11-20T19:46:08.251Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-20T19:46:08.251Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-uhza_wdueVg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "uhza_wdueVg",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "BABY ANGEL spotted! 👼 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #CGV #KPOPLIVE #LIVEPOP",
-      "description": "BABY ANGEL spotted! 👼\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL #CGV #KPOPLIVE #LIVEPOP",
-      "thumbnail": "https://i.ytimg.com/vi/uhza_wdueVg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/uhza_wdueVg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/uhza_wdueVg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/uhza_wdueVg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/uhza_wdueVg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/uhza_wdueVg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-20T06:00:29.000Z",
-      "url": "https://www.youtube.com/watch?v=uhza_wdueVg",
-      "fetchedAt": "2026-11-20T06:22:05.379Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-20T06:22:05.379Z",
       "type": "other",
       "category": "other",
       "classification": {
