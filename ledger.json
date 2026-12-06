@@ -501,6 +501,974 @@
           "exitCode": 0,
           "stdout": "{\"case\":\"Instagram URL in TikTok channel\",\"exception\":\"PLATFORM_URL_MISMATCH\",\"GET\":0,\"POST\":0}\n{\"case\":\"TikTok Profiles ID in Posts channel\",\"exception\":\"INVALID_DATASET_OR_TASK\",\"GET\":0,\"POST\":0}\n{\"case\":\"Instagram Profiles ID in Posts channel\",\"exception\":\"INVALID_DATASET_OR_TASK\",\"GET\":0,\"POST\":0}\n{\"case\":\"Reel URL in Instagram Posts channel\",\"exception\":\"CONTENT_URL_TYPE_MISMATCH\",\"GET\":0,\"POST\":0}\n{\"case\":\"Post URL in Instagram Reels channel\",\"exception\":\"CONTENT_URL_TYPE_MISMATCH\",\"GET\":0,\"POST\":0}\n{\"case\":\"direct content through Profiles channel\",\"exception\":\"DIRECT_CONTENT_DATASET_REQUIRED\",\"GET\":0,\"POST\":0}\n{\"case\":\"direct collection exceeding one result\",\"exception\":\"DIRECT_CONTENT_LIMIT_MUST_BE_ONE\",\"GET\":0,\"POST\":0}\n{\"case\":\"deceptive TikTok hostname\",\"exception\":\"PLATFORM_URL_MISMATCH\",\"GET\":0,\"POST\":0}\n✔ direct tiktok uses its content dataset, one result cap and no discovery query (1.847792ms)\n✔ direct instagramPost uses its content dataset, one result cap and no discovery query (0.202085ms)\n✔ direct instagramReel uses its content dataset, one result cap and no discovery query (0.201635ms)\n✔ local rejection: Instagram URL in TikTok channel; GET=0 POST=0 (0.584991ms)\n✔ local rejection: TikTok Profiles ID in Posts channel; GET=0 POST=0 (0.089003ms)\n✔ local rejection: Instagram Profiles ID in Posts channel; GET=0 POST=0 (0.088032ms)\n✔ local rejection: Reel URL in Instagram Posts channel; GET=0 POST=0 (0.125893ms)\n✔ local rejection: Post URL in Instagram Reels channel; GET=0 POST=0 (0.092088ms)\n✔ local rejection: direct content through Profiles channel; GET=0 POST=0 (0.166297ms)\n✔ local rejection: direct collection exceeding one result; GET=0 POST=0 (0.174891ms)\n✔ local rejection: deceptive TikTok hostname; GET=0 POST=0 (3.252402ms)\n✔ default profile discovery remains unchanged and direct URLs need explicit inputKind (0.313775ms)\n✔ corrupt expiry metadata yields the explicit schema error before transport (24.261604ms)\nℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 71.382129\n"
         }
+      },
+      "3": {
+        "gate": 3,
+        "status": "PASS",
+        "runUrl": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47682942234",
+        "sourceCommit": "b8b54a53926186e6fc00641325ac13b426be3c24",
+        "counters": {
+          "GET": 104,
+          "POST": 2
+        },
+        "http": [
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/trials/free_tier",
+            "status": 403
+          },
+          {
+            "method": "POST",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/trigger",
+            "datasetId": "gd_lu702nij2f790tmv9h",
+            "status": 200,
+            "observedAt": "2026-12-06T18:04:43.683Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:04:44.770Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:04:47.842Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:04:50.912Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:04:53.984Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:04:57.059Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:00.131Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:03.204Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:06.275Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:09.341Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:12.415Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:15.481Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:18.546Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:21.609Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:24.679Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:27.744Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:30.815Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:33.885Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:37.016Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:40.088Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:43.162Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:46.235Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:49.299Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:52.365Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:55.437Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:05:58.502Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:01.572Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:04.660Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:07.731Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:10.797Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:13.869Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:16.934Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:20.006Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:23.074Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:26.138Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:29.204Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:32.274Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:35.342Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:38.412Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:41.475Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:44.545Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:47.614Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:50.685Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:53.749Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:56.818Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:06:59.889Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:02.959Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:06.029Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:09.092Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:12.166Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:15.232Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:18.302Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:21.365Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:24.438Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:27.507Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:30.696Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:33.781Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:36.853Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:39.921Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:42.992Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:46.059Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:49.128Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:52.192Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:55.261Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:07:58.327Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:01.396Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:04.465Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:07.535Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:10.600Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:13.665Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:16.733Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:19.797Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:22.866Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:25.929Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:28.995Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:32.064Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:35.147Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:38.252Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:41.324Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:44.387Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:47.459Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:50.528Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:53.599Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:56.663Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:08:59.753Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:02.819Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:05.886Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:08.966Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:12.039Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:15.110Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:18.174Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/snapshot/sd_mxc5iiull09z22l6x",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:19.577Z"
+          },
+          {
+            "method": "POST",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/trigger",
+            "datasetId": "gd_lyclm20il4r5helnj",
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:23.242Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:24.388Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:27.456Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:30.527Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:33.598Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:36.664Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:39.740Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:42.811Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:45.879Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:48.946Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/progress/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:52.016Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/datasets/v3/snapshot/sd_mxc5oihm2irwl4b3dc",
+            "datasetId": null,
+            "status": 200,
+            "observedAt": "2026-12-06T18:09:53.384Z"
+          },
+          {
+            "method": "GET",
+            "host": "api.brightdata.com",
+            "path": "/trials/free_tier",
+            "status": 403
+          }
+        ],
+        "jobs": [
+          {
+            "taskId": "pr10-five-gates-2026-12-07-tiktok-1",
+            "platform": "tiktok",
+            "snapshotId": "sd_mxc5iiull09z22l6x",
+            "status": "settled",
+            "history": [
+              {
+                "status": "triggering",
+                "at": "2026-12-06T18:04:42.499Z"
+              },
+              {
+                "status": "running",
+                "at": "2026-12-06T18:04:43.683Z"
+              },
+              {
+                "status": "ready",
+                "at": "2026-12-06T18:09:18.175Z"
+              },
+              {
+                "status": "settled",
+                "at": "2026-12-06T18:09:19.579Z"
+              }
+            ],
+            "recordCount": 1,
+            "results": [
+              {
+                "sourceUrl": "https://www.tiktok.com/@twice_tiktok_official/video/7696816884532088084",
+                "contentId": "7696816884532088084",
+                "platform": "tiktok"
+              }
+            ]
+          },
+          {
+            "taskId": "pr10-five-gates-2026-12-07-instagram-1",
+            "platform": "instagram",
+            "snapshotId": "sd_mxc5oihm2irwl4b3dc",
+            "status": "settled",
+            "history": [
+              {
+                "status": "triggering",
+                "at": "2026-12-06T18:09:21.575Z"
+              },
+              {
+                "status": "running",
+                "at": "2026-12-06T18:09:23.242Z"
+              },
+              {
+                "status": "ready",
+                "at": "2026-12-06T18:09:52.017Z"
+              },
+              {
+                "status": "settled",
+                "at": "2026-12-06T18:09:53.386Z"
+              }
+            ],
+            "recordCount": 1,
+            "results": [
+              {
+                "sourceUrl": "https://www.instagram.com/reel/DegKEZyhoe4",
+                "contentId": "DegKEZyhoe4",
+                "platform": "instagram"
+              }
+            ]
+          }
+        ],
+        "runningSnapshots": [
+          {
+            "taskId": "pr10-five-gates-2026-12-07-tiktok-1",
+            "snapshotId": "sd_mxc5iiull09z22l6x",
+            "file": "gate3-tiktok-running.json",
+            "sha256": "fac197baf28f668484d486c64110129c5565a64169b23300c1278e80be31f52f"
+          },
+          {
+            "taskId": "pr10-five-gates-2026-12-07-instagram-1",
+            "snapshotId": "sd_mxc5oihm2irwl4b3dc",
+            "file": "gate3-instagram-running.json",
+            "sha256": "9ff629486da48529613bc71a4d9a18831ccbd5b55795a2fc5ca8bbdc3e1fb9f8"
+          }
+        ],
+        "creditsBefore": {
+          "available": false,
+          "httpStatus": 403,
+          "reason": "BILLING_READ_SCOPE_UNAVAILABLE",
+          "observedAt": "2026-12-06T18:04:41.420Z",
+          "freeTierApplied": null,
+          "actualCashSpendUsd": null
+        },
+        "creditsAfter": {
+          "available": false,
+          "httpStatus": 403,
+          "reason": "BILLING_READ_SCOPE_UNAVAILABLE",
+          "observedAt": "2026-12-06T18:09:54.519Z",
+          "freeTierApplied": null,
+          "actualCashSpendUsd": null
+        },
+        "billingVerified": false,
+        "actualCashSpendUsd": null,
+        "resumeOnly": {
+          "command": "node scripts/brightdata-pipeline.mjs --state=/home/runner/work/seoul-os/seoul-os/test-results/acceptance/gate3-jobs-private.json --output=/home/runner/work/seoul-os/seoul-os/test-results/acceptance/gate3-results-private.json",
+          "exitCode": 0,
+          "stdout": {
+            "resumed": 0,
+            "triggered": 0,
+            "duplicatesSkipped": 0,
+            "getRequests": 0,
+            "postRequests": 0,
+            "unresolved": 0,
+            "errors": []
+          },
+          "ledgerUnchanged": true
+        }
       }
     },
     "jobsState": {
