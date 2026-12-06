@@ -4,8 +4,248 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-06T06:31:39.390Z",
+  "fetchedAt": "2026-12-06T20:02:12.758Z",
   "items": [
+    {
+      "id": "yt-9mFE9lEWxr8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "9mFE9lEWxr8",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "Low Low Low#RIMA #NINA#NiziU #WithU#Who_U_NiziU_Fes",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/9mFE9lEWxr8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "url": "https://www.youtube.com/watch?v=9mFE9lEWxr8",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-_yTZ0L1ks6Q",
+      "source": {
+        "platform": "youtube",
+        "videoId": "_yTZ0L1ks6Q",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "It D-E-P-E-N-D-S #MAYA#NiziU #니쥬 #WithU#Who_U_NiziU_Fes",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/_yTZ0L1ks6Q/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/_yTZ0L1ks6Q/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/_yTZ0L1ks6Q/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/_yTZ0L1ks6Q/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/_yTZ0L1ks6Q/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/_yTZ0L1ks6Q/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T11:00:32.000Z",
+      "url": "https://www.youtube.com/watch?v=_yTZ0L1ks6Q",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-7u87TYQmxV0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "7u87TYQmxV0",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "何人でも #NiziU_JollyJolly 🖐️(　ˆ̑‵̮ˆ̑　)🖐️#AYAKA #MAYUKA #RIMA #NINA",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/7u87TYQmxV0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/7u87TYQmxV0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/7u87TYQmxV0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/7u87TYQmxV0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/7u87TYQmxV0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/7u87TYQmxV0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T09:00:38.000Z",
+      "url": "https://www.youtube.com/watch?v=7u87TYQmxV0",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-W0mjHmbGGow",
+      "source": {
+        "platform": "youtube",
+        "videoId": "W0mjHmbGGow",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "何人でも #NiziU_JollyJolly 🖐️(　ˆ̑‵̮ˆ̑　)🖐️#MAKO #MAYA #RIKU #MIIHI",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/W0mjHmbGGow/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/W0mjHmbGGow/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/W0mjHmbGGow/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/W0mjHmbGGow/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/W0mjHmbGGow/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/W0mjHmbGGow/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T09:00:17.000Z",
+      "url": "https://www.youtube.com/watch?v=W0mjHmbGGow",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-9ksk3eLCjRI",
       "source": {
@@ -2809,246 +3049,6 @@
       "fetchedAt": "2026-11-26T07:28:35.103Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-26T07:28:35.103Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Y_MvZw8yJrM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Y_MvZw8yJrM",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "お昼休みにもJolly Jolly ᐠ( ᐢ ᵕ ᐢ )ᐟ #MAKO #AYAKA#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/Y_MvZw8yJrM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Y_MvZw8yJrM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Y_MvZw8yJrM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Y_MvZw8yJrM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Y_MvZw8yJrM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Y_MvZw8yJrM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T03:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=Y_MvZw8yJrM",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-mjjqbF79kJo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "mjjqbF79kJo",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "★🍇 × 🎄☆#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/mjjqbF79kJo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/mjjqbF79kJo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/mjjqbF79kJo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/mjjqbF79kJo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/mjjqbF79kJo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/mjjqbF79kJo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-25T12:30:37.000Z",
-      "url": "https://www.youtube.com/watch?v=mjjqbF79kJo",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-los5fSb0rBE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "los5fSb0rBE",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "Jolly Jolly time ˖ ☃︎ ❅*॰°🎀#MAYUKA #NINA #NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/los5fSb0rBE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/los5fSb0rBE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/los5fSb0rBE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/los5fSb0rBE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/los5fSb0rBE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/los5fSb0rBE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-25T09:00:17.000Z",
-      "url": "https://www.youtube.com/watch?v=los5fSb0rBE",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-itxRDW_VeBI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "itxRDW_VeBI",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "Jolly Jolly time ˖ ☃︎ ❅*॰°🎀#MAKO #RIKU #NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/itxRDW_VeBI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/itxRDW_VeBI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/itxRDW_VeBI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/itxRDW_VeBI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/itxRDW_VeBI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/itxRDW_VeBI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-25T09:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=itxRDW_VeBI",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
       "type": "other",
       "category": "other",
       "classification": {

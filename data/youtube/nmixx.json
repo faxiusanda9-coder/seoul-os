@@ -4,8 +4,56 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-06T06:31:39.390Z",
+  "fetchedAt": "2026-12-06T20:02:12.758Z",
   "items": [
+    {
+      "id": "yt-tduXcD9fXXI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "tduXcD9fXXI",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "월간 5️⃣☀️1️⃣ #44 AAA 끝났슴다",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/tduXcD9fXXI/hqdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/tduXcD9fXXI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/tduXcD9fXXI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/tduXcD9fXXI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "publishedAt": "2026-12-06T16:45:29.000Z",
+      "url": "https://www.youtube.com/watch?v=tduXcD9fXXI",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-qAfgq2eavrI",
       "source": {
@@ -1491,9 +1539,9 @@
       ],
       "publishedAt": "2026-11-06T09:00:23.000Z",
       "url": "https://www.youtube.com/watch?v=bpbnLI-wUXI",
-      "fetchedAt": "2026-11-21T18:51:34.464Z",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T18:51:34.464Z",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -3019,73 +3067,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Yw4f2ov6BrA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Yw4f2ov6BrA",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V REACTION | 6th EP \"Strange Muse\"",
-      "description": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V REACTION | 6th EP \"Strange Muse\"\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.inst",
-      "thumbnail": "https://i.ytimg.com/vi/Yw4f2ov6BrA/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Yw4f2ov6BrA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Yw4f2ov6BrA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Yw4f2ov6BrA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Yw4f2ov6BrA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Yw4f2ov6BrA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/Yw4f2ov6BrA/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-10-27T09:00:08.000Z",
-      "url": "https://www.youtube.com/watch?v=Yw4f2ov6BrA",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
-      "type": "music-video",
-      "category": "music",
-      "subcategory": "official-mv",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.97,
-        "ruleId": "official-mv"
       }
     }
   ]

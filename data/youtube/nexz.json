@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-06T06:31:39.390Z",
+  "fetchedAt": "2026-12-06T20:02:12.758Z",
   "items": [
+    {
+      "id": "yt-SFneF2WMHdc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "SFneF2WMHdc",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "넥스티! 우리 AAA 상 받았어~🏆🏆🏆",
+      "description": "넥스티! 우리 AAA 상 받았어~🏆🏆🏆\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagram: https://www.i",
+      "thumbnail": "https://i.ytimg.com/vi/SFneF2WMHdc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T15:11:56.000Z",
+      "url": "https://www.youtube.com/watch?v=SFneF2WMHdc",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-GaI2_4Z8fWc",
       "source": {
@@ -1023,6 +1083,66 @@
       "fetchedAt": "2026-11-29T20:07:36.101Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-29T20:07:36.101Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-XA72z5Wb3aw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "XA72z5Wb3aw",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEXZ 라이브 스트리밍 중",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/XA72z5Wb3aw/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/XA72z5Wb3aw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/XA72z5Wb3aw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/XA72z5Wb3aw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/XA72z5Wb3aw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/XA72z5Wb3aw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-11-29T11:48:37.000Z",
+      "url": "https://www.youtube.com/watch?v=XA72z5Wb3aw",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2891,126 +3011,6 @@
       "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-01T22:21:32.073Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-3AVzn3ySTmw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "3AVzn3ySTmw",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "𝙳𝚘𝚗'𝚝 𝚈𝚘𝚞 𝚆𝚘𝚛𝚛𝚢 '𝙱𝚘𝚞𝚝 𝙰 𝚃𝚑𝚒𝚗𝚐 | #TOMOYA #HARU",
-      "description": "#NEXZ #TOMOYA #HARU\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/3AVzn3ySTmw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/3AVzn3ySTmw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/3AVzn3ySTmw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/3AVzn3ySTmw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/3AVzn3ySTmw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/3AVzn3ySTmw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-16T08:00:29.000Z",
-      "url": "https://www.youtube.com/watch?v=3AVzn3ySTmw",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-6jK4REJGgGE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "6jK4REJGgGE",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "୧(๑BAD BOYS๑)૭ | #TOMOYA #SOGEON #SEITA",
-      "description": "#NEXZ #TOMOYA #SOGEON #SEITA\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/6jK4REJGgGE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/6jK4REJGgGE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/6jK4REJGgGE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/6jK4REJGgGE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/6jK4REJGgGE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/6jK4REJGgGE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-14T14:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=6jK4REJGgGE",
-      "fetchedAt": "2026-11-29T20:07:36.101Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
       "type": "other",
       "category": "other",
       "classification": {

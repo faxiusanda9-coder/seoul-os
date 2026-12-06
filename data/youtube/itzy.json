@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-06T06:31:39.390Z",
+  "fetchedAt": "2026-12-06T20:02:12.758Z",
   "items": [
+    {
+      "id": "yt-uW__4RmRrGA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "uW__4RmRrGA",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "#다현 선배님과 𝑦𝑜𝑢 𝑘𝑛𝑜𝑤 𝑦𝑜𝑢 𝑔𝑜𝑡𝑡𝑎 #LovesickChallenge ♟️🖤 #ITZY #CHAERYEONG #TWICE #DAHYUN",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/uW__4RmRrGA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/uW__4RmRrGA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/uW__4RmRrGA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/uW__4RmRrGA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/uW__4RmRrGA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/uW__4RmRrGA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T07:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=uW__4RmRrGA",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-V6kDYzflRT4",
       "source": {
@@ -1604,9 +1664,9 @@
       ],
       "publishedAt": "2026-11-21T12:30:37.000Z",
       "url": "https://www.youtube.com/watch?v=AufBtQt3vLk",
-      "fetchedAt": "2026-11-21T18:51:34.464Z",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T18:51:34.464Z",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1664,9 +1724,9 @@
       ],
       "publishedAt": "2026-11-21T11:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=rapDWp7niRo",
-      "fetchedAt": "2026-11-21T18:51:34.464Z",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T18:51:34.464Z",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1724,9 +1784,9 @@
       ],
       "publishedAt": "2026-11-21T10:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=WtFEEBWjeNs",
-      "fetchedAt": "2026-11-21T18:51:34.464Z",
+      "fetchedAt": "2026-12-06T20:02:12.758Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T18:51:34.464Z",
+      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3012,66 +3072,6 @@
       ],
       "publishedAt": "2026-11-18T07:00:27.000Z",
       "url": "https://www.youtube.com/watch?v=bL5F-sO7K68",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-oYrwGPaSraM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "oYrwGPaSraM",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "😡ᯓ📞ʀʀʀʀ.. 𝗷𝘂𝘀𝘁 𝗧𝗔𝗞𝗘 𝗙𝗜𝗩𝗘☺️✋#ITZY #CHAERYEONG  #Chaeryeong_Lovesick #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/oYrwGPaSraM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/oYrwGPaSraM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/oYrwGPaSraM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/oYrwGPaSraM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/oYrwGPaSraM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/oYrwGPaSraM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T06:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=oYrwGPaSraM",
       "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-04T00:21:15.055Z",
