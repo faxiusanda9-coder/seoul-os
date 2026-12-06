@@ -21,6 +21,10 @@ export async function recoverReservations({ ledger, accounts, token, fetcher = f
     const job = { reservationId: reservation.id, artistId: reservation.artistId,
       snapshotId: reservation.snapshotId, state: 'unresolved', applied: false, error: null };
     report.jobs.push(job);
+    if (reservation.platform && reservation.platform !== 'tiktok') {
+      job.error = 'ACCEPTANCE_JOB_REQUIRES_PIPELINE_RESUME';
+      continue;
+    }
     const account = accounts.find(a => a.platform === 'tiktok' && a.artistId === reservation.artistId);
     if (!account || !reservation.snapshotId) {
       job.error = reservation.snapshotId ? 'INVALID_VERIFIED_TARGET' : 'TRIGGER_OUTCOME_UNKNOWN';

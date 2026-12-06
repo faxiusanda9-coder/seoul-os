@@ -1,5 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { isInstant } from "../../data/schemas/social.schema.ts";
+import { validateTask } from "../brightdata-pipeline.mjs";
 import {
   BRIGHTDATA_MONTHLY_LIMIT,
   BRIGHTDATA_DATASET,
@@ -65,7 +66,7 @@ export function parseLedger(raw) {
       (r.creditLimit !== undefined &&
         (!Number.isFinite(r.creditLimit) ||
           r.creditLimit <= 0 ||
-          !["itzy-probe-once", "scheduled-free-only"].includes(r.purpose))) ||
+          !["itzy-probe-once", "scheduled-free-only", "acceptance-direct-single-record"].includes(r.purpose))) ||
       (r.purpose !== undefined && r.creditLimit === undefined) ||
       (r.purpose === "itzy-probe-once" &&
         (r.artistId !== "itzy" ||
@@ -74,6 +75,18 @@ export function parseLedger(raw) {
     )
       throw new BrightDataError("INVALID_BUDGET_LEDGER");
     ids.add(r.id);
+    if (r.purpose === "acceptance-direct-single-record" &&
+        (r.limit !== 1 || r.creditLimit !== 1 || r.maxPostRequests !== 1 ||
+         r.authorizationSource !== "explicit-user-five-gates-2026-12-07" ||
+         !["tiktok", "instagram"].includes(r.platform) || typeof r.datasetId !== "string" ||
+         typeof r.inputUrl !== "string" || !r.slot.startsWith("acceptance:")))
+      throw new BrightDataError("INVALID_ACCEPTANCE_RESERVATION");
+    if (r.purpose === "acceptance-direct-single-record") {
+      try {
+        validateTask({ type: r.taskType, datasetId: r.datasetId, inputKind: "post_url", urls: [r.inputUrl], limit: r.limit });
+        if ((r.taskType === "tiktok_posts") !== (r.platform === "tiktok")) throw Error("platform");
+      } catch { throw new BrightDataError("INVALID_ACCEPTANCE_DATASET_ROUTE"); }
+    }
     if (r.status === "expired_404" &&
         (r.state !== "reserved" || !r.snapshotId || r.rawStatus !== 404 ||
          !isInstant(r.closedAt) || typeof r.expiryReason !== "string" || !r.expiryReason.trim() ||

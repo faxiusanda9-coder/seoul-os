@@ -70,7 +70,7 @@ test('404, timeout, wrong identity, oversized result and unknown state keep old 
       },
     });
     assert.equal(report.unresolved, 1); assert.equal(report.postRequests, 0);
-    assert.equal((await readState(options.stateFile)).jobs[0].status, 'running');
+    assert.equal((await readState(options.stateFile)).jobs[0].status, mode === 'too-many' ? 'ready' : 'running');
     assert.ok(!JSON.stringify(report).includes('PRIVATE_RESPONSE'));
   }
 });

@@ -3,10 +3,10 @@ import { resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
-import { atomicJson, triggerRequest } from './brightdata-pipeline.mjs';
+import { atomicJson, triggerRequest, runPipeline, validateTask, PipelineError } from './brightdata-pipeline.mjs';
 import { gitBudgetStore } from './brightdata-tiktok/budget-store.mjs';
 import { recoverReservations } from './brightdata-tiktok/resume.mjs';
-import { parseLedger, isPendingReservation } from './brightdata-tiktok/budget.mjs';
+import { parseLedger, isPendingReservation, reservedThisMonth } from './brightdata-tiktok/budget.mjs';
 import { loadSocialAccounts } from './social-sync/index.mjs';
 
 const dir = resolve('test-results/acceptance');
@@ -128,15 +128,156 @@ async function gate2() {
   return proof;
 }
 
+async function gate3() {
+  if (ledger.acceptance?.id !== acceptanceId || ['1', '2'].some(g => ledger.acceptance.gates[g]?.status !== 'PASS'))
+    throw Error('GATE1_AND_GATE2_DURABLE_PASS_REQUIRED');
+  const apiKey = process.env.BRIGHT_DATA_API_KEY;
+  if (!apiKey?.trim()) throw Error('BRIGHTDATA_TOKEN_MISSING');
+  const stateFile = resolve(dir, 'gate3-jobs-private.json');
+  const outputFile = resolve(dir, 'gate3-results-private.json');
+  const tasks = [
+    { taskId: `${acceptanceId}-tiktok-1`, type: 'tiktok_posts', platform: 'tiktok', datasetId: 'gd_lu702nij2f790tmv9h',
+      inputKind: 'post_url', urls: ['https://www.tiktok.com/@twice_tiktok_official/video/7696816884532088084'], limit: 1 },
+    { taskId: `${acceptanceId}-instagram-1`, type: 'ins_reels', platform: 'instagram', datasetId: 'gd_lyclm20il4r5helnj',
+      inputKind: 'post_url', urls: ['https://www.instagram.com/reel/DegKEZyhoe4/'], limit: 1 },
+  ];
+  const state = ledger.acceptance.jobsState ?? { schemaVersion: 1, jobs: [] };
+  for (const reservation of ledger.reservations.filter(isPendingReservation))
+    if (!tasks.some(t => t.taskId === reservation.id)) throw Error('UNRELATED_PENDING_JOB_BLOCKS_GATE3');
+  await atomicJson(stateFile, state);
+  const runningSnapshots = [];
+  const canonical = value => { const u = new URL(value); u.search = ''; u.hash = ''; return u.href.replace(/\/$/, ''); };
+  const quota = async () => {
+    counters.GET++;
+    const response = await fetch('https://api.brightdata.com/trials/free_tier', {
+      redirect: 'error', signal: AbortSignal.timeout(30000), headers: { Authorization: `Bearer ${apiKey}` } });
+    http.push({ method: 'GET', host: 'api.brightdata.com', path: '/trials/free_tier', status: response.status });
+    if (!response.ok) throw Error(`FREE_CREDITS_READ_HTTP_${response.status}`);
+    const raw = await response.json();
+    const credits = { is_enabled: raw.is_enabled, included_credits: raw.included_credits,
+      used_credits: raw.used_credits, left_credits: raw.left_credits, observedAt: new Date().toISOString() };
+    if (!Number.isFinite(credits.left_credits)) throw Error('FREE_CREDITS_RESPONSE_UNVERIFIED');
+    return credits;
+  };
+  const beforeCredits = await quota();
+  await atomicJson(resolve(dir, 'gate3-credits-before.json'), beforeCredits);
+  const newTaskCount = tasks.filter(t => !state.jobs.some(j => j.taskId === t.taskId)).length;
+  if (beforeCredits.is_enabled !== true || beforeCredits.left_credits < newTaskCount)
+    throw Error('INSUFFICIENT_VERIFIED_FREE_CREDITS');
+  const result = await runPipeline({ stateFile, outputFile, apiKey, resumeOnly: false, newTasks: tasks,
+    rejectErrorRecords: true, maxPolls: 360,
+    authorizeTrigger: async task => {
+      validateTask(task);
+      if (ledger.reservations.some(r => r.id === task.taskId)) throw Error('ACCEPTANCE_POST_ALREADY_RESERVED');
+      if (reservedThisMonth(ledger, new Date().toISOString().slice(0, 7)) + 1 > 4000) throw Error('RECORD_BUDGET_EXHAUSTED');
+      const createdAt = new Date().toISOString();
+      ledger.reservations.push({ id: task.taskId, artistId: 'twice', platform: task.platform,
+        datasetId: task.datasetId, taskType: task.type, inputUrl: task.urls[0],
+        slot: `acceptance:${task.taskId}`, month: createdAt.slice(0, 7), limit: 1,
+        state: 'reserved', status: 'authorized', snapshotId: null, recordCount: null, createdAt, completedAt: null,
+        purpose: 'acceptance-direct-single-record', creditLimit: 1, maxPostRequests: 1,
+        authorizationSource: 'explicit-user-five-gates-2026-12-07', authorizationEvidence: runUrl,
+        billingVerified: false, actualCashSpendUsd: null });
+      await save();
+    },
+    onStatePersisted: async current => {
+      for (const job of current.jobs) {
+        const reservation = ledger.reservations.find(r => r.id === job.id);
+        if (!reservation) throw Error('ACCEPTANCE_JOURNAL_HAS_NO_RESERVATION');
+        if (job.status === 'settled' && (!job.results?.length || job.results.some(r => r.error)))
+          throw Error('GATE3_REQUIRES_REAL_CONTENT_RECORD');
+        reservation.snapshotId = job.snapshotId;
+        reservation.status = job.status;
+        reservation.history = structuredClone(job.history ?? []);
+        if (job.lastError) reservation.lastError = job.lastError;
+        if (job.status === 'settled') {
+          reservation.state = 'complete'; reservation.recordCount = job.results.length; reservation.completedAt = job.settledAt;
+          reservation.acceptanceReceipt = job.results.map(({ sourceUrl, contentId, platform }) => ({ sourceUrl, contentId, platform }));
+        } else if (job.status === 'failed') { reservation.state = 'failed'; reservation.completedAt = job.settledAt; }
+        if (job.status === 'running' && !runningSnapshots.some(r => r.taskId === job.taskId)) {
+          const disk = JSON.parse(await readFile(stateFile, 'utf8'));
+          const actual = disk.jobs.find(j => j.id === job.id);
+          if (actual?.snapshotId !== job.snapshotId || actual?.status !== 'running') throw Error('RUNNING_NOT_ATOMICALLY_PERSISTED');
+          const file = `gate3-${job.platform}-running.json`;
+          await atomicJson(resolve(dir, file), actual);
+          runningSnapshots.push({ taskId: job.taskId, snapshotId: job.snapshotId, file,
+            sha256: createHash('sha256').update(JSON.stringify(actual)).digest('hex') });
+        }
+      }
+      // Signed CDN media URLs remain private to this runner/artifact, never in shared Git.
+      ledger.acceptance.jobsState = { ...current, jobs: current.jobs.map(job => ({ ...job,
+        ...(job.results ? { results: job.results.map(({ sourceUrl, contentId, platform }) => ({ sourceUrl, contentId, platform })) } : {}) })) };
+      await save();
+    },
+    normalize: async (row, job) => {
+      if (!row.url || canonical(row.url) !== canonical(job.urls[0])) throw new PipelineError('RETURNED_CONTENT_URL_MISMATCH');
+      const contentId = new URL(job.urls[0]).pathname.split('/').filter(Boolean).at(-1);
+      if (job.platform === 'tiktok' &&
+          ((row.account_id !== undefined && row.account_id !== 'twice_tiktok_official') ||
+           (row.profile_url !== undefined && canonical(row.profile_url) !== 'https://www.tiktok.com/@twice_tiktok_official') ||
+           (row.post_id !== undefined && row.post_id !== contentId)))
+        throw new PipelineError('RETURNED_TIKTOK_AUTHOR_OR_ID_MISMATCH');
+      if (job.platform === 'instagram' &&
+          ((row.user_posted !== undefined && row.user_posted !== 'twicetagram') ||
+           (row.user_profile_url !== undefined && canonical(row.user_profile_url) !== 'https://www.instagram.com/twicetagram') ||
+           (row.shortcode !== undefined && row.shortcode !== contentId)))
+        throw new PipelineError('RETURNED_INSTAGRAM_AUTHOR_OR_ID_MISMATCH');
+      const media = [row.video_url, row.cdn_url, row.cdn_link, ...(Array.isArray(row.videos) ? row.videos : [])]
+        .flatMap(value => typeof value === 'string' ? [value] : value && typeof value.url === 'string' ? [value.url] : [])
+        .filter(value => value.startsWith('https://'));
+      return { platform: job.platform, sourceUrl: canonical(row.url),
+        contentId, mediaUrl: media[0] ?? null, mediaUrls: [...new Set(media)] };
+    },
+    onRowsDownloaded: async (job, rows) => {
+      await atomicJson(resolve(dir, `gate3-${job.platform}-raw-private.json`), rows);
+    },
+    fetcher: async (url, options) => {
+      const parsed = new URL(url);
+      if (options.method === 'POST') {
+        if (counters.POST >= 2 || ledger.acceptance.gates['1']?.status !== 'PASS' || ledger.acceptance.gates['2']?.status !== 'PASS')
+          throw Error('GATE3_POST_LIMIT_OR_PREREQUISITE');
+        counters.POST++;
+      } else counters.GET++;
+      const response = await fetch(url, options);
+      http.push({ method: options.method, host: parsed.hostname, path: parsed.pathname,
+        datasetId: parsed.searchParams.get('dataset_id'), status: response.status, observedAt: new Date().toISOString() });
+      return response;
+    },
+  });
+  await atomicJson(resolve(dir, 'gate3-pipeline-report.json'), result);
+  const finalState = JSON.parse(await readFile(stateFile, 'utf8'));
+  if (result.unresolved || finalState.jobs.length !== 2 || finalState.jobs.some(j => j.status !== 'settled' || !j.results?.length || j.results.some(r => r.error)))
+    throw Error('GATE3_CONTENT_NOT_SETTLED');
+  const afterCredits = await quota();
+  await atomicJson(resolve(dir, 'gate3-credits-after.json'), afterCredits);
+  const beforeRepeat = JSON.stringify(ledger.reservations);
+  const args = ['scripts/brightdata-pipeline.mjs', `--state=${stateFile}`, `--output=${outputFile}`];
+  const repeat = spawnSync(process.execPath, args, { encoding: 'utf8' });
+  const repeatReport = JSON.parse(repeat.stdout);
+  if (repeat.status !== 0 || repeatReport.getRequests !== 0 || repeatReport.postRequests !== 0 || JSON.stringify(ledger.reservations) !== beforeRepeat)
+    throw Error('GATE3_IDEMPOTENCE_FAILED');
+  const proof = { gate: 3, status: 'PASS', runUrl, sourceCommit: process.env.GITHUB_SHA, counters, http,
+    jobs: finalState.jobs.map(j => ({ taskId: j.taskId, platform: j.platform, snapshotId: j.snapshotId,
+      status: j.status, history: j.history, recordCount: j.results.length,
+      results: j.results.map(({ sourceUrl, contentId, platform }) => ({ sourceUrl, contentId, platform })) })),
+    runningSnapshots, creditsBefore: beforeCredits, creditsAfter: afterCredits, billingVerified: false, actualCashSpendUsd: null,
+    resumeOnly: { command: `node ${args.join(' ')}`, exitCode: repeat.status, stdout: repeatReport, ledgerUnchanged: true } };
+  ledger.acceptance.gates['3'] = proof;
+  await save();
+  await atomicJson(resolve(dir, 'gate3.json'), proof);
+  await atomicJson(resolve(dir, 'gate3-ledger-after.json'), ledger);
+  return proof;
+}
+
 try {
   await mkdir(dir, { recursive: true });
   const selected = process.argv.find(a => a.startsWith('--gate='))?.slice(7);
-  if (!['1', '2'].includes(selected)) throw Error('GATE_NOT_IMPLEMENTED_OR_NOT_AUTHORIZED');
+  if (!['1', '2', '3'].includes(selected)) throw Error('GATE_NOT_IMPLEMENTED_OR_NOT_AUTHORIZED');
   if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_EVENT_NAME !== 'workflow_dispatch')
     throw Error('EXPLICIT_ACTIONS_DISPATCH_REQUIRED');
   const seed = parseLedger(JSON.parse(await readFile('data/usage/brightdata-tiktok.json', 'utf8')));
   ledger = await store.load(seed);
-  const proof = await (selected === '1' ? gate1() : gate2());
+  const proof = await (selected === '1' ? gate1() : selected === '2' ? gate2() : gate3());
   console.log(JSON.stringify(proof, null, 2));
   await atomicJson(resolve('test-results/brightdata-summary.json'), proof);
 } catch (error) {

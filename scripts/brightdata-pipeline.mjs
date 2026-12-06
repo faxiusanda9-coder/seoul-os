@@ -25,6 +25,8 @@ export function validateTask(task) {
   if (!route || !Array.isArray(task.urls) || task.urls.length !== 1 ||
       !Number.isInteger(task.limit) || task.limit < 1 || task.limit > 8 ||
       task.datasetId !== route[0]) fail('INVALID_DATASET_OR_TASK');
+  if (task.taskId !== undefined && (typeof task.taskId !== 'string' || !task.taskId.trim() ||
+      task.taskId !== task.taskId.trim() || task.taskId.length > 200)) fail('INVALID_TASK_ID');
   if (task.inputKind !== undefined && !['profile_url', 'post_url'].includes(task.inputKind))
     fail('INVALID_INPUT_KIND');
   const direct = task.inputKind === 'post_url';
@@ -58,6 +60,7 @@ export function triggerRequest(task) {
   const query = new URLSearchParams({ dataset_id: task.datasetId, include_errors: 'true', format: 'json' });
   if (task.inputKind === 'post_url') {
     query.set('limit_multiple_results', '1');
+    query.set('limit_per_input', '1');
     return {
       path: `/datasets/v3/trigger?${query}`,
       body: { input: task.urls.map(url => ({ url })), limit_per_input: 1 },
@@ -127,6 +130,7 @@ export async function pollExistingSnapshot({ snapshotId, datasetId, limit, reque
       fail(progress.status === 'failed' ? 'BRIGHTDATA_JOB_FAILED' : 'BRIGHTDATA_JOB_CANCELED');
     }
     if (progress.status === 'ready') {
+      await onProgress('ready');
       const rows = await request(`/datasets/v3/snapshot/${snapshotId}?format=json`);
       if (!Array.isArray(rows) || rows.length > limit || rows.some(r => !r || typeof r !== 'object' || Array.isArray(r)))
         fail('RESULT_LIMIT_OR_FORMAT');
@@ -164,10 +168,14 @@ export async function readState(file) {
   for (const job of state.jobs) {
     validateTask(job);
     if (typeof job.id !== 'string' || seen.has(job.id) ||
-        !['triggering', 'triggered', 'running', 'settled', 'failed', 'expired_404'].includes(job.status) ||
+        !['triggering', 'triggered', 'running', 'ready', 'settled', 'failed', 'expired_404'].includes(job.status) ||
         !(job.snapshotId === null || snapshotPattern.test(job.snapshotId)) ||
         (job.status !== 'triggering' && !job.snapshotId) ||
         (job.status === 'settled' && !Array.isArray(job.results))) fail('INVALID_JOBS_STATE');
+    if (job.taskId !== undefined && job.id !== job.taskId) fail('INVALID_TASK_ID');
+    if (job.history !== undefined && (!Array.isArray(job.history) || job.history.some(entry =>
+        !entry || !['triggering', 'triggered', 'running', 'ready', 'settled', 'failed', 'expired_404'].includes(entry.status) ||
+        typeof entry.at !== 'string' || !Number.isFinite(Date.parse(entry.at))))) fail('INVALID_JOBS_HISTORY');
     if (job.status === 'expired_404' && (job.rawStatus !== 404 || !job.snapshotId ||
         typeof job.expiryReason !== 'string' || !job.expiryReason.trim() ||
         typeof job.expiryEvidence !== 'string' || !job.expiryEvidence.trim() ||
@@ -206,29 +214,62 @@ export async function verifyMediaPlayable(mediaUrl, { fetcher = fetch, siteOrigi
 export async function runPipeline({ stateFile = resolve('jobs-state.json'), outputFile = resolve('scraped-results.json'),
   apiKey, fetcher = fetch, resumeOnly = true, newTasks = [], authorizeTrigger,
   normalize = async (row) => ({ sourceUrl: row.url ?? null, mediaUrl: row.video_url ?? row.play_addr ?? row.video_play_url ?? null }),
-  media = {}, maxPolls, sleep } = {}) {
+  media = {}, maxPolls, sleep, onStatePersisted, onRowsDownloaded, rejectErrorRecords = false } = {}) {
   if (resolve(stateFile) === resolve(outputFile)) fail('STATE_OUTPUT_PATH_COLLISION');
+  if (onStatePersisted !== undefined && typeof onStatePersisted !== 'function') fail('INVALID_STATE_PERSIST_HOOK');
+  if (onRowsDownloaded !== undefined && typeof onRowsDownloaded !== 'function') fail('INVALID_ROWS_DOWNLOADED_HOOK');
+  if (typeof rejectErrorRecords !== 'boolean') fail('INVALID_ERROR_RECORD_POLICY');
   await mkdir(dirname(stateFile), { recursive: true });
   let lock;
   try { lock = await open(`${stateFile}.lock`, 'wx', 0o600); }
   catch { fail('JOBS_STATE_LOCKED'); }
-  const report = { resumed: 0, triggered: 0, getRequests: 0, postRequests: 0, unresolved: 0, errors: [] };
+  const report = { resumed: 0, triggered: 0, duplicatesSkipped: 0, getRequests: 0, postRequests: 0, unresolved: 0, errors: [] };
   try {
     const state = await readState(stateFile);
+    const identity = task => JSON.stringify({ type: task.type, datasetId: task.datasetId,
+      inputKind: task.inputKind ?? 'profile_url', urls: task.urls, limit: task.limit });
+    // Validate stable task identities before recovery or any transport. A retry
+    // cannot reuse a settled/failed/ambiguous identity for different input.
+    if (!resumeOnly) {
+      const identities = new Map(state.jobs.map(job => [job.taskId ?? job.id, identity(job)]));
+      for (const task of newTasks) {
+        triggerRequest(task);
+        if (task.taskId === undefined) continue;
+        if (identities.has(task.taskId) && identities.get(task.taskId) !== identity(task))
+          fail('TASK_ID_INPUT_MISMATCH');
+        identities.set(task.taskId, identity(task));
+      }
+    }
     const request = providerClient({ apiKey, fetcher: async (url, options) => {
       if (options.method === 'POST') report.postRequests++;
       else report.getRequests++;
       return fetcher(url, options);
     } });
-    const save = () => atomicJson(stateFile, state);
+    const save = async () => {
+      await atomicJson(stateFile, state);
+      if (onStatePersisted) {
+        try { await onStatePersisted(structuredClone(state)); }
+        catch { fail('STATE_PERSIST_HOOK_FAILED'); }
+      }
+    };
+    const transition = (job, status) => {
+      job.status = status;
+      job.history ??= [];
+      if (job.history.at(-1)?.status !== status) job.history.push({ status, at: new Date().toISOString() });
+    };
     const finish = async (job) => {
       if (['settled', 'failed', 'expired_404'].includes(job.status)) return;
       if (!job.snapshotId) { job.lastError = 'TRIGGER_OUTCOME_UNKNOWN'; await save(); return; }
       try {
         const { rows } = await pollExistingSnapshot({ ...job, request, maxPolls, sleep,
-          onProgress: async () => { job.status = 'running'; await save(); },
-          onTerminal: async (status) => { job.status = 'failed'; job.providerTerminal = status; job.settledAt = new Date().toISOString(); await save(); },
+          onProgress: async status => { transition(job, status === 'ready' ? 'ready' : 'running'); await save(); },
+          onTerminal: async status => { transition(job, 'failed'); job.providerTerminal = status; job.settledAt = new Date().toISOString(); await save(); },
         });
+        if (onRowsDownloaded) {
+          try { await onRowsDownloaded(structuredClone(job), structuredClone(rows)); }
+          catch { fail('ROWS_DOWNLOADED_HOOK_FAILED'); }
+        }
+        if (rejectErrorRecords && rows.some(row => row.error || row.error_code)) fail('PROVIDER_RECORD_ERROR');
         const normalized = [];
         for (const row of rows) {
           if (row.error || row.error_code) { normalized.push({ error: 'PROVIDER_RECORD_ERROR' }); continue; }
@@ -237,31 +278,41 @@ export async function runPipeline({ stateFile = resolve('jobs-state.json'), outp
         }
         // Results and terminal state share one atomic journal transaction.
         job.results = normalized;
-        job.status = 'settled'; job.settledAt = new Date().toISOString(); delete job.lastError;
+        transition(job, 'settled'); job.settledAt = new Date().toISOString(); delete job.lastError;
         await save(); report.resumed++;
       } catch (error) {
+        if (error instanceof PipelineError && ['STATE_PERSIST_HOOK_FAILED', 'ROWS_DOWNLOADED_HOOK_FAILED'].includes(error.code)) throw error;
         job.lastError = safeError(error); await save();
         report.errors.push({ id: job.id, error: job.lastError });
       }
     };
+    // On a restart, synchronize any existing pending journal with its shared
+    // ledger before the first GET, including a prior failed hook after POST.
+    if (onStatePersisted && state.jobs.some(job => !['settled', 'failed', 'expired_404'].includes(job.status))) await save();
     // Old jobs always finish (or remain explicitly unresolved) before any POST.
     for (const job of state.jobs) await finish(job);
     const pending = () => state.jobs.some(j => !['settled', 'failed', 'expired_404'].includes(j.status));
     if (!resumeOnly && newTasks.length && !pending()) {
       for (const task of newTasks) {
+        if (task.taskId !== undefined && state.jobs.some(job => (job.taskId ?? job.id) === task.taskId)) {
+          report.duplicatesSkipped++;
+          continue;
+        }
         const trigger = triggerRequest(task);
         // Production callers must supply the existing durable budget/permission gate.
         if (typeof authorizeTrigger !== 'function') fail('DURABLE_TRIGGER_AUTHORIZATION_REQUIRED');
         await authorizeTrigger(task);
-        const job = { ...task, id: randomUUID(), snapshotId: null, status: 'triggering', createdAt: new Date().toISOString() };
+        const job = { ...task, id: task.taskId ?? randomUUID(), snapshotId: null, createdAt: new Date().toISOString() };
+        transition(job, 'triggering');
         state.jobs.push(job); await save(); // Ambiguous POST is persisted before sending.
         try {
           const started = await request(trigger.path, { method: 'POST', body: trigger.body });
           if (!snapshotPattern.test(started.snapshot_id)) fail('INVALID_TRIGGER_SNAPSHOT');
-          job.snapshotId = started.snapshot_id; job.status = 'triggered'; await save();
+          job.snapshotId = started.snapshot_id; transition(job, 'running'); await save();
           report.triggered++;
           await finish(job);
         } catch (error) {
+          if (error instanceof PipelineError && ['STATE_PERSIST_HOOK_FAILED', 'ROWS_DOWNLOADED_HOOK_FAILED'].includes(error.code)) throw error;
           job.lastError = safeError(error); await save(); report.errors.push({ id: job.id, error: job.lastError });
         }
         if (pending()) break;
