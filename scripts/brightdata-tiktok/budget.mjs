@@ -69,6 +69,15 @@ export function parseLedger(raw) {
     )
       throw new BrightDataError("INVALID_BUDGET_LEDGER");
     ids.add(r.id);
+    if (r.recoveryReceipt !== undefined) {
+      const receipt = r.recoveryReceipt;
+      if (r.state !== "complete" || receipt?.schemaVersion !== 1 ||
+          !isInstant(receipt.checkedAt) || receipt.returnedCount !== r.recordCount ||
+          !Array.isArray(receipt.items) || receipt.items.length > r.limit ||
+          receipt.items.some(item => item?.platform !== "tiktok" || item.artistId !== r.artistId ||
+            item.acquisitionMethod !== "third-party-api" || item.thirdPartyEvidence?.snapshotId !== r.snapshotId))
+        throw new BrightDataError("INVALID_RECOVERY_RECEIPT");
+    }
     slots.add(slot);
     totals.set(r.month, (totals.get(r.month) ?? 0) + r.limit);
   }

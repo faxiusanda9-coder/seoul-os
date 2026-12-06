@@ -35,6 +35,8 @@
     "test:discovery": "node --test tests/social-discovery.test.mjs",
     "test:discovery:ui": "node scripts/test-social-discovery-ui.mjs",
     "sync:brightdata:tiktok": "node scripts/brightdata-tiktok/sync.mjs",
+    "resume:brightdata:tiktok": "node scripts/brightdata-tiktok/resume.mjs",
+    "test:pipeline": "node --test tests/brightdata-pipeline.test.mjs tests/brightdata-resume.test.mjs",
     "test:brightdata": "node --test tests/brightdata-tiktok.test.mjs",
     "test:brightdata:ui": "node scripts/test-brightdata-ui.mjs",
     "import:brightdata:tiktok": "node scripts/brightdata-tiktok/import-file.mjs"

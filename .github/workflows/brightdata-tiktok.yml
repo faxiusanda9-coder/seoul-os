@@ -8,7 +8,7 @@ on:
       mode:
         description: plan is offline; probe checks one ITZY record; sync requires separate schedule approval
         type: choice
-        options: [plan, probe, reconcile, sync]
+        options: [plan, probe, reconcile, sync, resume]
         default: plan
       probe_run_id:
         description: For reconcile only, previous probe Actions run ID
@@ -61,7 +61,7 @@ jobs:
         run: node scripts/brightdata-tiktok/sync.mjs --mode=plan > test-results/brightdata-summary.json
       - name: Bounded third-party check with durable free-budget reservation
         id: collect
-        if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode != 'plan' && steps.launch.outputs.mode != 'reconcile'
+        if: steps.launch.outputs.execute == 'true' && (steps.launch.outputs.mode == 'probe' || steps.launch.outputs.mode == 'sync')
         continue-on-error: true
         env:
           REQUESTED_MODE: ${{ steps.launch.outputs.mode }}
@@ -83,6 +83,14 @@ jobs:
           fi
           mkdir -p test-results
           node scripts/brightdata-tiktok/sync.mjs "${args[@]}" > test-results/brightdata-summary.json
+      - name: Inspect existing snapshots with GET only
+        if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode == 'resume'
+        env:
+          BRIGHT_DATA_API_KEY: ${{ secrets.BRIGHT_DATA_API_KEY }}
+        shell: bash
+        run: |
+          mkdir -p test-results
+          node scripts/brightdata-tiktok/resume.mjs > test-results/brightdata-summary.json
       - name: Download previous probe report, without Bright Data credentials
         if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode == 'reconcile'
         uses: actions/download-artifact@v8

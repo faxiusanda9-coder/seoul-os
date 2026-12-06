@@ -1,0 +1,63 @@
+# Bright Data 旧任务恢复与媒体诊断
+
+2026-12-07。独立流水线为 `scripts/brightdata-pipeline.mjs`，零第三方依赖，支持 Node 18+。Seoul 集成仍使用项目要求的 Node 24 和原有 TypeScript 数据校验器。
+
+## 先查已有任务
+
+Actions → Check TikTok profiles via Bright Data → 手动选择 `resume`。此模式只从共享 `automation/brightdata-budget` 分支读取 `ledger.json`，GET 已知 snapshot 的进度与结果。它不 POST、不创建预留、不改远端账本、不发布站点。可在修复分支运行以审查实际返回。
+
+`BRIGHT_DATA_API_KEY` 继续来自现有 Actions Secret。独立脚本兼容同名变量和用户示例中的 `BRIGHTDATA_API_KEY`；不更改仓库密钥，不在日志中打印 token 或供应商原始错误响应。
+
+恢复边界：
+
+- ready 且 snapshot/dataset 身份一致、下载完整并且返回数不超原预留，才有完成证据。
+- 明确 failed/canceled 可按供应商终态结清，原 limit、creditLimit、月份及历史预留全部保留。
+- 404、过期/未知状态、超时、身份不匹配或缺 snapshot ID 均保留 reserved。404 不等于成功或取消，也不据此退款或重新 POST。
+- 本地 jobs-state.json 不能替代 Seoul 的权威共享账本。`reconcile` 仍是原单条 probe 的账单核对，与此恢复模式分开。
+
+正式同步 `sync` 会先恢复 reserved 旧任务，再通过原来的许可/免费额度/账户/默认分支校验创建新任务。恢复到的合格最小索引与账本完成状态一起保存为 recoveryReceipt；同步重启可以重放索引，避免账本已结清而内容遗失。错误数据不变成可播放内容。GET 完成不是实际账单或浏览器播放的证明。
+
+## 独立脚本
+
+在私密工作目录创建 `jobs-state.json`，例如当前已知的 NEXZ 旧任务：
+
+```json
+{
+  "schemaVersion": 1,
+  "jobs": [{
+    "id": "seoul-nexz-2026-10-19",
+    "snapshotId": "sd_mvfch5uf1yyqezxnve",
+    "type": "tiktok_posts",
+    "datasetId": "gd_lu702nij2f790tmv9h",
+    "urls": ["https://www.tiktok.com/@nexz_official/"],
+    "limit": 8,
+    "status": "running"
+  }]
+}
+```
+
+从仓库根目录使用 PowerShell：
+
+```powershell
+# 在当前进程已有密钥变量的前提下执行，不把密钥写进脚本。
+node scripts/brightdata-pipeline.mjs --state=jobs-state.json --output=scraped-results.json
+```
+
+CLI 固定 resumeOnly=true，不接受暗中启用 POST 的参数。新任务由模块调用方传 `resumeOnly:false`、`newTasks` 和 `authorizeTrigger`；后者必须接项目现有的持久化预算和许可检查，缺失即拒绝。不能仅改一个布尔值绕过共享账本。Instagram Posts/Reels 的采集器路由已区分，但这不代表已开通或验证 Instagram 生产同步；新平台的费用/用途和输入字段仍须对应采集器核实。
+
+持久化顺序为：旧任务恢复 → 无未结清任务才允许新任务 → 持久化触发意图/预算 → 单次 POST → 立即保存 snapshot ID → GET 进度/结果 → 结果和结清状态一起原子保存。POST 结果不明且无 ID 时保持 triggering，阻止后续触发；不会把损坏的状态文件重置为空。输出文件从整个 journal 重建，不会在下次启动时清空历史结果。
+
+## 播放探活的准确含义
+
+`verifyMediaPlayable` 是可选诊断，必须指定精确的 `allowedHosts` 和待比较的 `siteOrigin`。请求 `Range: bytes=0-1023`，不携带 Bright Data 密钥，不跟随重定向，收到响应后立即取消 body；即使服务器返回 200 并忽略 Range，也不下载完整视频。
+
+- `accessible`：此次 Node 请求是否得到 200/206 和 video/* MIME。
+- `corsAllowsFetch`：响应头是否允许给定 Origin 进行无凭据 CORS fetch。
+- `playable:null`、`browserPlaybackVerified:false`：未实际验证浏览器解码、用户手势、账号/地区或 Cookie 条件。
+- `needProxyOrOss:null`：缺 CORS、一次 403 或 Node 请求失败，均不能自动推出需要代理/对象存储。
+
+不带 crossorigin 的 HTML video 可以使用非 CORS 请求加载资源；CORS fetch、canvas 和普通媒体播放的要求不同。参考 [MDN video crossorigin](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video#crossorigin)。octet-stream 不当作已确认的视频类型。脚本不自动下载、转存、部署媒体，也不把带签名的 CDN 直链加入 Seoul 的公开索引。
+
+## 验证
+
+`npm run test:pipeline` 验证恢复顺序、零重复 POST、模糊结果保留、状态损坏、严格域名路由、结果重启保留、权威账本预留不退款及媒体探测不误判。`node --test tests/*.test.mjs` 和 `npm run build` 检查原有项目兼容性。离线 fixtures 不冒充实际 API 或播放验证。
