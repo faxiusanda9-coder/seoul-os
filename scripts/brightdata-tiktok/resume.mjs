@@ -2,7 +2,7 @@
 import { readFile, open, unlink, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { parseLedger, safeBrightDataError, BrightDataError } from './budget.mjs';
+import { parseLedger, safeBrightDataError, BrightDataError, isPendingReservation } from './budget.mjs';
 import { gitBudgetStore } from './budget-store.mjs';
 import { resumeProfile, normalizeCollectedRows } from './adapter.mjs';
 import { loadSocialAccounts } from '../social-sync/index.mjs';
@@ -10,13 +10,14 @@ import { atomicJson } from '../sync-status.mjs';
 
 export async function recoverReservations({ ledger, accounts, token, fetcher = fetch,
   apply = false, persist, clock = () => new Date().toISOString(), sleep, maxPolls,
+  expire404 = false, expiryEvidence,
 } = {}) {
   parseLedger(ledger);
   if (!token?.trim()) throw new BrightDataError('BRIGHTDATA_TOKEN_MISSING');
   if (apply && typeof persist !== 'function') throw new BrightDataError('DURABLE_REMOTE_BUDGET_REQUIRED');
   const report = { mode: apply ? 'resume-apply' : 'resume-inspect', requests: 0,
-    postRequests: 0, settled: 0, unresolved: 0, jobs: [] };
-  for (const reservation of ledger.reservations.filter(r => r.state === 'reserved')) {
+    getRequests: 0, postRequests: 0, settled: 0, expired: 0, unresolved: 0, jobs: [] };
+  for (const reservation of ledger.reservations.filter(isPendingReservation)) {
     const job = { reservationId: reservation.id, artistId: reservation.artistId,
       snapshotId: reservation.snapshotId, state: 'unresolved', applied: false, error: null };
     report.jobs.push(job);
@@ -32,6 +33,7 @@ export async function recoverReservations({ ledger, accounts, token, fetcher = f
         fetcher: async (url, options = {}) => {
           if ((options.method ?? 'GET') !== 'GET') throw new BrightDataError('RESUME_MUST_NOT_POST');
           report.requests++;
+          report.getRequests++;
           return fetcher(url, options);
         }, onTerminal: async value => { terminal = value; },
       });
@@ -48,12 +50,23 @@ export async function recoverReservations({ ledger, accounts, token, fetcher = f
     } catch (error) {
       job.error = safeBrightDataError(error);
       if (terminal) { job.state = 'failed'; job.providerTerminal = terminal; }
+      if (job.error === 'BRIGHTDATA_HTTP_404' && expire404 === true && expiryEvidence?.trim()) {
+        job.state = 'expired_404'; job.rawStatus = 404;
+        job.expiryReason = 'HTTP 404 result retired by explicit operator acceptance instruction; provider outcome and billing remain unverified.';
+        job.expiryEvidence = expiryEvidence;
+        job.closedAt = clock();
+      }
     }
-    if (['complete', 'failed'].includes(job.state)) {
+    if (['complete', 'failed', 'expired_404'].includes(job.state)) {
       if (apply) {
         const prior = { ...reservation };
-        reservation.state = job.state;
-        reservation.completedAt = clock();
+        if (job.state === 'expired_404') {
+          Object.assign(reservation, { status: 'expired_404', rawStatus: 404,
+            closedAt: job.closedAt, expiryReason: job.expiryReason, expiryEvidence: job.expiryEvidence });
+        } else {
+          reservation.state = job.state;
+          reservation.completedAt = clock();
+        }
         if (job.state === 'complete') reservation.recordCount = job.returnedCount;
         if (job.state === 'complete' && !job.validationError) {
           // Keep validated minimal index data with the same durable ledger commit.
@@ -69,6 +82,7 @@ export async function recoverReservations({ ledger, accounts, token, fetcher = f
         }
       }
       report.settled++;
+      if (job.state === 'expired_404') report.expired++;
     }
   }
   report.unresolved = report.jobs.filter(j => j.state === 'unresolved').length;

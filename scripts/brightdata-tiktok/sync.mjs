@@ -23,6 +23,7 @@ import {
   checkPermissionAndBudget,
   reserve,
   checkSlot,
+  isPendingReservation,
 } from "./budget.mjs";
 import {
   triggerRequest,
@@ -135,7 +136,7 @@ export async function syncBrightData({
       used = reservedThisMonth(ledger, month),
       remaining = BRIGHTDATA_MONTHLY_LIMIT - used,
       requested = targets.length * limit,
-      unresolved = ledger.reservations.filter((r) => r.state === "reserved");
+      unresolved = ledger.reservations.filter(isPendingReservation);
     const reason = unresolved.length
       ? "UNRESOLVED_PROVIDER_JOB"
       : remaining < requested
@@ -225,7 +226,7 @@ export async function syncBrightData({
     let contentChanged = false;
     if (mode === "sync" && env.BRIGHT_DATA_API_KEY &&
         env.BRIGHTDATA_TIKTOK_ENABLED === "true" &&
-        ledger.reservations.some(r => r.state === "reserved")) {
+        ledger.reservations.some(isPendingReservation)) {
       summary.recovery = await recoverReservations({
         ledger, accounts, token: env.BRIGHT_DATA_API_KEY, apply: true,
         persist: async () => {

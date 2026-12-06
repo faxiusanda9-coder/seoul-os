@@ -143,10 +143,13 @@ export async function readState(file) {
   for (const job of state.jobs) {
     validateTask(job);
     if (typeof job.id !== 'string' || seen.has(job.id) ||
-        !['triggering', 'triggered', 'running', 'settled', 'failed'].includes(job.status) ||
+        !['triggering', 'triggered', 'running', 'settled', 'failed', 'expired_404'].includes(job.status) ||
         !(job.snapshotId === null || snapshotPattern.test(job.snapshotId)) ||
         (job.status !== 'triggering' && !job.snapshotId) ||
         (job.status === 'settled' && !Array.isArray(job.results))) fail('INVALID_JOBS_STATE');
+    if (job.status === 'expired_404' && (job.rawStatus !== 404 || !job.snapshotId ||
+        !job.expiryReason?.trim() || !job.expiryEvidence?.trim() || !Number.isFinite(Date.parse(job.closedAt))))
+      fail('INVALID_EXPIRED_404_EVIDENCE');
     seen.add(job.id);
   }
   return state;
@@ -186,13 +189,17 @@ export async function runPipeline({ stateFile = resolve('jobs-state.json'), outp
   let lock;
   try { lock = await open(`${stateFile}.lock`, 'wx', 0o600); }
   catch { fail('JOBS_STATE_LOCKED'); }
-  const report = { resumed: 0, triggered: 0, postRequests: 0, unresolved: 0, errors: [] };
+  const report = { resumed: 0, triggered: 0, getRequests: 0, postRequests: 0, unresolved: 0, errors: [] };
   try {
     const state = await readState(stateFile);
-    const request = providerClient({ apiKey, fetcher });
+    const request = providerClient({ apiKey, fetcher: async (url, options) => {
+      if (options.method === 'POST') report.postRequests++;
+      else report.getRequests++;
+      return fetcher(url, options);
+    } });
     const save = () => atomicJson(stateFile, state);
     const finish = async (job) => {
-      if (['settled', 'failed'].includes(job.status)) return;
+      if (['settled', 'failed', 'expired_404'].includes(job.status)) return;
       if (!job.snapshotId) { job.lastError = 'TRIGGER_OUTCOME_UNKNOWN'; await save(); return; }
       try {
         const { rows } = await pollExistingSnapshot({ ...job, request, maxPolls, sleep,
@@ -216,7 +223,7 @@ export async function runPipeline({ stateFile = resolve('jobs-state.json'), outp
     };
     // Old jobs always finish (or remain explicitly unresolved) before any POST.
     for (const job of state.jobs) await finish(job);
-    const pending = () => state.jobs.some(j => !['settled', 'failed'].includes(j.status));
+    const pending = () => state.jobs.some(j => !['settled', 'failed', 'expired_404'].includes(j.status));
     if (!resumeOnly && newTasks.length && !pending()) {
       for (const task of newTasks) {
         const trigger = triggerRequest(task);
@@ -226,7 +233,6 @@ export async function runPipeline({ stateFile = resolve('jobs-state.json'), outp
         const job = { ...task, id: randomUUID(), snapshotId: null, status: 'triggering', createdAt: new Date().toISOString() };
         state.jobs.push(job); await save(); // Ambiguous POST is persisted before sending.
         try {
-          report.postRequests++;
           const started = await request(trigger.path, { method: 'POST', body: trigger.body });
           if (!snapshotPattern.test(started.snapshot_id)) fail('INVALID_TRIGGER_SNAPSHOT');
           job.snapshotId = started.snapshot_id; job.status = 'triggered'; await save();
@@ -238,7 +244,7 @@ export async function runPipeline({ stateFile = resolve('jobs-state.json'), outp
         if (pending()) break;
       }
     }
-    report.unresolved = state.jobs.filter(j => !['settled', 'failed'].includes(j.status)).length;
+    report.unresolved = state.jobs.filter(j => !['settled', 'failed', 'expired_404'].includes(j.status)).length;
     await atomicJson(outputFile, { schemaVersion: 1, results: state.jobs.filter(j => j.status === 'settled').flatMap(j =>
       j.results.map(item => ({ sourceType: j.type, snapshotId: j.snapshotId, ...item }))) });
     return report;

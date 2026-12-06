@@ -8,8 +8,13 @@ on:
       mode:
         description: plan is offline; probe checks one ITZY record; sync requires separate schedule approval
         type: choice
-        options: [plan, probe, reconcile, sync, resume]
+        options: [plan, probe, reconcile, sync, resume, acceptance]
         default: plan
+      acceptance_gate:
+        description: Explicit PR 10 acceptance gate; later gates require earlier durable PASS evidence
+        type: choice
+        options: ["1"]
+        default: "1"
       probe_run_id:
         description: For reconcile only, previous probe Actions run ID
         type: string
@@ -91,6 +96,23 @@ jobs:
         run: |
           mkdir -p test-results
           node scripts/brightdata-tiktok/resume.mjs > test-results/brightdata-summary.json
+      - name: Run explicit acceptance gate
+        if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode == 'acceptance'
+        env:
+          ACCEPTANCE_GATE: ${{ inputs.acceptance_gate }}
+          BRIGHT_DATA_API_KEY: ${{ secrets.BRIGHT_DATA_API_KEY }}
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node scripts/brightdata-acceptance.mjs --gate="$ACCEPTANCE_GATE"
+      - name: Upload acceptance evidence
+        if: always() && steps.launch.outputs.mode == 'acceptance'
+        uses: actions/upload-artifact@v6
+        with:
+          name: brightdata-acceptance-gate-${{ inputs.acceptance_gate }}
+          path: test-results/acceptance/
+          retention-days: 7
       - name: Download previous probe report, without Bright Data credentials
         if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode == 'reconcile'
         uses: actions/download-artifact@v8
