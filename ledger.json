@@ -214,8 +214,8 @@
       "month": "2026-12",
       "limit": 1,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxc5iiull09z22l6x",
       "recordCount": null,
       "createdAt": "2026-12-06T18:04:41.422Z",
       "completedAt": null,
@@ -230,6 +230,10 @@
         {
           "status": "triggering",
           "at": "2026-12-06T18:04:42.499Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-06T18:04:43.683Z"
         }
       ]
     }
@@ -449,13 +453,17 @@
           ],
           "limit": 1,
           "id": "pr10-five-gates-2026-12-07-tiktok-1",
-          "snapshotId": null,
+          "snapshotId": "sd_mxc5iiull09z22l6x",
           "createdAt": "2026-12-06T18:04:42.499Z",
-          "status": "triggering",
+          "status": "running",
           "history": [
             {
               "status": "triggering",
               "at": "2026-12-06T18:04:42.499Z"
+            },
+            {
+              "status": "running",
+              "at": "2026-12-06T18:04:43.683Z"
             }
           ]
         }
