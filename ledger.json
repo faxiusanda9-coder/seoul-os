@@ -263,8 +263,8 @@
       "month": "2026-12",
       "limit": 1,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxc5oihm2irwl4b3dc",
       "recordCount": null,
       "createdAt": "2026-12-06T18:09:20.555Z",
       "completedAt": null,
@@ -279,6 +279,10 @@
         {
           "status": "triggering",
           "at": "2026-12-06T18:09:21.575Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-06T18:09:23.242Z"
         }
       ]
     }
@@ -539,13 +543,17 @@
           ],
           "limit": 1,
           "id": "pr10-five-gates-2026-12-07-instagram-1",
-          "snapshotId": null,
+          "snapshotId": "sd_mxc5oihm2irwl4b3dc",
           "createdAt": "2026-12-06T18:09:21.575Z",
-          "status": "triggering",
+          "status": "running",
           "history": [
             {
               "status": "triggering",
               "at": "2026-12-06T18:09:21.575Z"
+            },
+            {
+              "status": "running",
+              "at": "2026-12-06T18:09:23.242Z"
             }
           ]
         }
