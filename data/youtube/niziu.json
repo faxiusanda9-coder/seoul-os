@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-05T20:03:26.708Z",
+  "fetchedAt": "2026-12-06T06:31:39.390Z",
   "items": [
+    {
+      "id": "yt-9ksk3eLCjRI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "9ksk3eLCjRI",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "【ランダム開封】【自引き】【NIZOO】#NiziU #니쥬 #Who_U_NiziU_Fes#JYP_FLAGSHIP #JYP_FLAGSHIP_TOKYO",
+      "description": "▼詳細はコチラ\nhttps://jyp-flagship.com/",
+      "thumbnail": "https://i.ytimg.com/vi/9ksk3eLCjRI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/9ksk3eLCjRI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/9ksk3eLCjRI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/9ksk3eLCjRI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/9ksk3eLCjRI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/9ksk3eLCjRI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T03:00:33.000Z",
+      "url": "https://www.youtube.com/watch?v=9ksk3eLCjRI",
+      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-DpNA7HttP4s",
+      "source": {
+        "platform": "youtube",
+        "videoId": "DpNA7HttP4s",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "CHECKED OUT THE JYP FLAGSHIP TOKYO★#NiziU #니쥬 #Who_U_NiziU_Fes#JYP_FLAGSHIP #JYP_FLAGSHIP_TOKYO",
+      "description": "▼詳細はコチラ\nhttps://jyp-flagship.com/",
+      "thumbnail": "https://i.ytimg.com/vi/DpNA7HttP4s/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/DpNA7HttP4s/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/DpNA7HttP4s/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/DpNA7HttP4s/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/DpNA7HttP4s/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/DpNA7HttP4s/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T01:00:14.000Z",
+      "url": "https://www.youtube.com/watch?v=DpNA7HttP4s",
+      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-4co1hICF42g",
       "source": {
@@ -2929,126 +3049,6 @@
       "fetchedAt": "2026-11-25T21:20:26.149Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-uCXDxjH8kFw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "uCXDxjH8kFw",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "はむたちもおどれるﾊﾑﾖ #MAYA #MAYUKA #NiziU#はむにぎり #NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/uCXDxjH8kFw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/uCXDxjH8kFw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/uCXDxjH8kFw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/uCXDxjH8kFw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/uCXDxjH8kFw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/uCXDxjH8kFw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-24T12:00:31.000Z",
-      "url": "https://www.youtube.com/watch?v=uCXDxjH8kFw",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ZON36nJm8Cc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ZON36nJm8Cc",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "Jolly Jolly time ˖ ☃︎ ❅*॰°🎀#MAYA #AYAKA #NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/ZON36nJm8Cc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ZON36nJm8Cc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ZON36nJm8Cc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ZON36nJm8Cc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ZON36nJm8Cc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ZON36nJm8Cc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-24T10:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=ZON36nJm8Cc",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
       "type": "other",
       "category": "other",
       "classification": {

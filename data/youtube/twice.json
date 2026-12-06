@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-05T20:03:26.708Z",
+  "fetchedAt": "2026-12-06T06:31:39.390Z",
   "items": [
+    {
+      "id": "yt-FDXn6HwhkE4",
+      "source": {
+        "platform": "youtube",
+        "videoId": "FDXn6HwhkE4",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Meanwhile, in my head..🗯️ #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+      "description": "Meanwhile, in my head..🗯️\n\nYes, I am MOMO.\n1st photobook\n\n#TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+      "thumbnail": "https://i.ytimg.com/vi/FDXn6HwhkE4/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/FDXn6HwhkE4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/FDXn6HwhkE4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/FDXn6HwhkE4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/FDXn6HwhkE4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/FDXn6HwhkE4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-06T05:00:10.000Z",
+      "url": "https://www.youtube.com/watch?v=FDXn6HwhkE4",
+      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-ZVC7MrIHYDs",
       "source": {
@@ -2697,9 +2757,9 @@
       ],
       "publishedAt": "2026-11-21T06:00:27.000Z",
       "url": "https://www.youtube.com/watch?v=PfO0qRdgGfw",
-      "fetchedAt": "2026-11-21T06:12:25.451Z",
+      "fetchedAt": "2026-12-06T06:31:39.390Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T06:12:25.451Z",
+      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2757,9 +2817,9 @@
       ],
       "publishedAt": "2026-11-21T05:00:26.000Z",
       "url": "https://www.youtube.com/watch?v=W8aMWB6D5d0",
-      "fetchedAt": "2026-11-21T06:12:25.451Z",
+      "fetchedAt": "2026-12-06T06:31:39.390Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T06:12:25.451Z",
+      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2817,9 +2877,9 @@
       ],
       "publishedAt": "2026-11-21T04:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=in_Vln4o5l4",
-      "fetchedAt": "2026-11-21T06:12:25.451Z",
+      "fetchedAt": "2026-12-06T06:31:39.390Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-21T06:12:25.451Z",
+      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2937,66 +2997,6 @@
       ],
       "publishedAt": "2026-11-20T07:00:24.000Z",
       "url": "https://www.youtube.com/watch?v=WDw4lvrZseY",
-      "fetchedAt": "2026-12-05T20:03:26.708Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-bmyb5_X0CVo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "bmyb5_X0CVo",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "BABY ANGEL...but a bit of 😈 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "BABY ANGEL...but a bit of 😈\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/bmyb5_X0CVo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/bmyb5_X0CVo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/bmyb5_X0CVo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/bmyb5_X0CVo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/bmyb5_X0CVo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/bmyb5_X0CVo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-20T06:30:01.000Z",
-      "url": "https://www.youtube.com/watch?v=bmyb5_X0CVo",
       "fetchedAt": "2026-12-05T20:03:26.708Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-05T20:03:26.708Z",
