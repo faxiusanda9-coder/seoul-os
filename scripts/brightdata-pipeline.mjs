@@ -25,15 +25,29 @@ export function validateTask(task) {
   if (!route || !Array.isArray(task.urls) || task.urls.length !== 1 ||
       !Number.isInteger(task.limit) || task.limit < 1 || task.limit > 8 ||
       task.datasetId !== route[0]) fail('INVALID_DATASET_OR_TASK');
+  if (task.inputKind !== undefined && !['profile_url', 'post_url'].includes(task.inputKind))
+    fail('INVALID_INPUT_KIND');
+  const direct = task.inputKind === 'post_url';
+  if (direct && route[2] === 'profile') fail('DIRECT_CONTENT_DATASET_REQUIRED');
+  if (direct && task.limit !== 1) fail('DIRECT_CONTENT_LIMIT_MUST_BE_ONE');
   for (const value of task.urls) {
     let url;
     try { url = new URL(value); } catch { fail('INVALID_SOURCE_URL'); }
     if (url.protocol !== 'https:' || url.hostname !== route[1] || url.port ||
         url.username || url.password || url.search || url.hash) fail('PLATFORM_URL_MISMATCH');
-    const profile = route[1] === 'www.tiktok.com'
-      ? /^\/@[A-Za-z0-9_.]{1,64}\/?$/
-      : route[2] === 'reels' ? /^\/[A-Za-z0-9_.]{1,64}(?:\/reels)?\/?$/ : /^\/[A-Za-z0-9_.]{1,64}\/?$/;
-    if (!profile.test(url.pathname)) fail('INVALID_PROFILE_URL');
+    if (direct) {
+      const contentPath = task.type === 'tiktok_posts'
+        ? /^\/@[A-Za-z0-9_.]{1,64}\/video\/\d{15,25}\/?$/
+        : task.type === 'ins_posts'
+          ? /^\/p\/[A-Za-z0-9_-]{5,40}\/?$/
+          : /^\/reel\/[A-Za-z0-9_-]{5,40}\/?$/;
+      if (!contentPath.test(url.pathname)) fail('CONTENT_URL_TYPE_MISMATCH');
+    } else {
+      const profile = route[1] === 'www.tiktok.com'
+        ? /^\/@[A-Za-z0-9_.]{1,64}\/?$/
+        : route[2] === 'reels' ? /^\/[A-Za-z0-9_.]{1,64}(?:\/reels)?\/?$/ : /^\/[A-Za-z0-9_.]{1,64}\/?$/;
+      if (!profile.test(url.pathname)) fail('INVALID_PROFILE_URL');
+    }
     if (route[2] === 'profile' && task.limit !== 1) fail('PROFILE_LIMIT_MUST_BE_ONE');
   }
   return route;
@@ -42,6 +56,13 @@ export function validateTask(task) {
 export function triggerRequest(task) {
   const route = validateTask(task);
   const query = new URLSearchParams({ dataset_id: task.datasetId, include_errors: 'true', format: 'json' });
+  if (task.inputKind === 'post_url') {
+    query.set('limit_multiple_results', '1');
+    return {
+      path: `/datasets/v3/trigger?${query}`,
+      body: { input: task.urls.map(url => ({ url })), limit_per_input: 1 },
+    };
+  }
   if (route[2] !== 'profile') {
     query.set('type', 'discover_new');
     query.set('discover_by', task.type === 'tiktok_posts' ? 'profile_url' : 'url');
@@ -148,7 +169,9 @@ export async function readState(file) {
         (job.status !== 'triggering' && !job.snapshotId) ||
         (job.status === 'settled' && !Array.isArray(job.results))) fail('INVALID_JOBS_STATE');
     if (job.status === 'expired_404' && (job.rawStatus !== 404 || !job.snapshotId ||
-        !job.expiryReason?.trim() || !job.expiryEvidence?.trim() || !Number.isFinite(Date.parse(job.closedAt))))
+        typeof job.expiryReason !== 'string' || !job.expiryReason.trim() ||
+        typeof job.expiryEvidence !== 'string' || !job.expiryEvidence.trim() ||
+        typeof job.closedAt !== 'string' || !Number.isFinite(Date.parse(job.closedAt))))
       fail('INVALID_EXPIRED_404_EVIDENCE');
     seen.add(job.id);
   }

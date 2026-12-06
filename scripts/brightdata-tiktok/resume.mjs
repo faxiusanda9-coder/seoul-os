@@ -10,7 +10,7 @@ import { atomicJson } from '../sync-status.mjs';
 
 export async function recoverReservations({ ledger, accounts, token, fetcher = fetch,
   apply = false, persist, clock = () => new Date().toISOString(), sleep, maxPolls,
-  expire404 = false, expiryEvidence,
+  expire404 = false, expiryEvidence, expirySnapshotIds = [],
 } = {}) {
   parseLedger(ledger);
   if (!token?.trim()) throw new BrightDataError('BRIGHTDATA_TOKEN_MISSING');
@@ -50,7 +50,7 @@ export async function recoverReservations({ ledger, accounts, token, fetcher = f
     } catch (error) {
       job.error = safeBrightDataError(error);
       if (terminal) { job.state = 'failed'; job.providerTerminal = terminal; }
-      if (job.error === 'BRIGHTDATA_HTTP_404' && expire404 === true && expiryEvidence?.trim()) {
+      if (job.error === 'BRIGHTDATA_HTTP_404' && expire404 === true && expirySnapshotIds.includes(reservation.snapshotId) && expiryEvidence?.trim()) {
         job.state = 'expired_404'; job.rawStatus = 404;
         job.expiryReason = 'HTTP 404 result retired by explicit operator acceptance instruction; provider outcome and billing remain unverified.';
         job.expiryEvidence = expiryEvidence;

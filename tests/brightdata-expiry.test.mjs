@@ -12,7 +12,7 @@ const ledger = () => ({ schemaVersion: 1, accountFingerprint: 'a'.repeat(64), re
 test('operator-authorized 404 expiry preserves accounting and excludes only validated lifecycle terminal', async () => {
   const value = ledger(); let posts = 0, gets = 0, saved;
   const proof = await recoverReservations({ ledger: value, accounts, token: 'FIXTURE', apply: true,
-    expire404: true, expiryEvidence: 'EXPLICIT TEST INSTRUCTION', persist: async () => { saved = structuredClone(value); },
+    expire404: true, expirySnapshotIds: ['sd_EXISTING123'], expiryEvidence: 'EXPLICIT TEST INSTRUCTION', persist: async () => { saved = structuredClone(value); },
     fetcher: async (_url, options) => { options.method === 'POST' ? posts++ : gets++; return new Response('{}', { status: 404 }); } });
   assert.equal(posts, 0); assert.equal(gets, 1); assert.equal(proof.unresolved, 0);
   assert.equal(saved.reservations[0].status, 'expired_404'); assert.equal(saved.reservations[0].state, 'reserved');
