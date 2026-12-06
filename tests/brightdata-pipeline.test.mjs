@@ -125,7 +125,7 @@ test('media GET is bounded/cancelled and absence of CORS never asserts a need fo
     },
   });
   assert.equal(cancelled, true); assert.equal(result.accessible, true);
-  assert.equal(result.corsAllowsFetch, false); assert.equal(result.playable, null); assert.equal(result.needProxyOrOss, null);
+  assert.equal(result.corsAllowsFetch, false); assert.equal(result.playable, null); assert.equal(result.needProxyOrOss, false);
   assert.equal((await verifyMediaPlayable('https://127.0.0.1/video', { fetcher: () => assert.fail('private host') })).reason, 'MEDIA_HOST_NOT_ALLOWED');
 });
 

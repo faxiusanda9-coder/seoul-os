@@ -25,12 +25,13 @@ Actions → Check TikTok profiles via Bright Data → 手动选择 `resume`。�
 
 旧任务生命周期使用 `status: expired_404`、`rawStatus:404`、原因、时间和证据引用。原会计 `state:reserved`、月份、limit 和 creditLimit 保持不变；新代码通过统一 pending 判断解除阻断，旧线上代码在合并前仍会保守阻断。新验收结清任务的会计状态为 complete、生命周期状态为 settled。
 
-一次性 TikTok / Instagram 验收使用独立 `acceptance-direct-single-record` 授权类型，绑定本次用户指令、平台、内容采集器和单条输入，不冒用既有 scheduled-free-only 批准。每个返回记录保守预留 1 credit，保留 `billingVerified:false` 和未知现金支出。运行前后读取官方 `/trials/free_tier` 额度；这些额度读数不能替代现金账单核实。
+一次性 TikTok / Instagram 验收使用独立 `acceptance-direct-single-record` 授权类型，绑定本次用户指令、平台、内容采集器和单条输入，不冒用既有 scheduled-free-only 批准。每个返回记录保守预留 1 credit，保留 `billingVerified:false` 和未知现金支出。运行前后尝试读取官方 `/trials/free_tier` 额度；403 单独记录为缺少账单读取权限，不充当采集 API 权限失败或免费额度不足，也不扩大已授权的两条上限。额度读数不能替代现金账单核实。
 
 已经实际完成的前两关：
 
 - [Gate 1](https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931)：供应商 GET 1、POST 0；核销后 resume-only GET 0、POST 0、exit 0；14 条原记录保留。
 - [Gate 2](https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681776436)：官方 schema GET 3、供应商 GET 0 / POST 0；13 项路由测试通过，8 项错配均在本地拒绝。
+- [Gate 3](https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47682942234)：GET 104 / POST 2；TikTok `sd_mxc5iiull09z22l6x` 和 Instagram `sd_mxc5oihm2irwl4b3dc` 各 1 条，均 running → ready → settled。二次 resume-only GET 0 / POST 0、exit 0，账本不变。更早的额度权限预检运行因 403 结束，GET 1 / POST 0；该次没有创建采集任务。
 
 每关状态文件、命令 stdout、实际 HTTP 计数和共享账本前后快照在该运行的 acceptance artifact。含签名媒体 URL 的原始结果仅保留在临时 runner / 受控 artifact；共享 Git 只保留稳定原帖 URL、内容 ID、状态和核销/入账证据。
 
@@ -68,8 +69,8 @@ CLI 固定 resumeOnly=true，不接受暗中启用 POST 的参数。新任务由
 
 - `accessible`：此次 Node 请求是否得到 200/206 和 video/* MIME。
 - `corsAllowsFetch`：响应头是否允许给定 Origin 进行无凭据 CORS fetch。
-- `playable:null`、`browserPlaybackVerified:false`：未实际验证浏览器解码、用户手势、账号/地区或 Cookie 条件。
-- `needProxyOrOss:null`：缺 CORS、一次 403 或 Node 请求失败，均不能自动推出需要代理/对象存储。
+- Node 探活保持 `playable:null`、`browserPlaybackVerified:false`；独立 Edge 验证脚本只有在真实媒体时间前进至少 1 秒后才标记 `playable:true`。
+- `needProxyOrOss` 为风险布尔值，仅由 HTTP 错误、非视频 MIME 或签名/到期/session 链接风险触发；缺少 CORS 本身不触发。网络错误本身也不代表必须转存。
 
 不带 crossorigin 的 HTML video 可以使用非 CORS 请求加载资源；CORS fetch、canvas 和普通媒体播放的要求不同。参考 [MDN video crossorigin](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video#crossorigin)。octet-stream 不当作已确认的视频类型。脚本不自动下载、转存、部署媒体，也不把带签名的 CDN 直链加入 Seoul 的公开索引。
 

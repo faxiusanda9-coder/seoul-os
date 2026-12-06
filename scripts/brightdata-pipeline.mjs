@@ -189,26 +189,73 @@ export async function readState(file) {
 // A Node GET is an accessibility diagnostic, never proof of browser playback.
 export async function verifyMediaPlayable(mediaUrl, { fetcher = fetch, siteOrigin,
   allowedHosts = [], timeoutMs = 10000 } = {}) {
-  const result = { playable: null, browserPlaybackVerified: false, accessible: false,
-    corsAllowsFetch: null, needProxyOrOss: null, reason: null };
-  if (!mediaUrl) return { ...result, reason: 'NO_MEDIA_URL' };
+  const result = { httpStatus: null, contentType: null, playable: null,
+    browserPlaybackVerified: false, accessible: false, corsHeader: null,
+    corsAllowsFetch: null, needProxyOrOss: false, riskFlags: [], reason: null,
+    suggestion: 'Verify actual playback in the browser before choosing a delivery change.' };
+  if (!mediaUrl) return { ...result, reason: 'NO_MEDIA_URL',
+    suggestion: 'No direct media URL was returned; verify the original platform player.' };
   let url;
   try { url = new URL(mediaUrl); } catch { return { ...result, reason: 'INVALID_MEDIA_URL' }; }
   if (url.protocol !== 'https:' || url.username || url.password || url.port ||
-      !allowedHosts.includes(url.hostname)) return { ...result, reason: 'MEDIA_HOST_NOT_ALLOWED' };
+      !Array.isArray(allowedHosts) || !allowedHosts.includes(url.hostname))
+    return { ...result, reason: 'MEDIA_HOST_NOT_ALLOWED' };
+  let origin;
+  if (siteOrigin) {
+    try {
+      const site = new URL(siteOrigin);
+      if (!['https:', 'http:'].includes(site.protocol)) throw Error('INVALID_ORIGIN');
+      origin = site.origin;
+    } catch { return { ...result, reason: 'INVALID_SITE_ORIGIN' }; }
+  }
+  // Expose risk categories only. Signed URLs, query values and session tokens
+  // must not be echoed into diagnostic reports or the public index.
+  const names = [...url.searchParams.keys()].map(name => name.toLowerCase());
+  const riskFlags = [];
+  if (names.some(name => ['sig', 'signature', 'oh', 'x-signature', 'policy', 'key-pair-id'].includes(name) || name.startsWith('x-amz-')))
+    riskFlags.push('SIGNED_URL');
+  if (names.some(name => ['expire', 'expires', 'oe', 'x-expires', 'x-amz-expires'].includes(name)))
+    riskFlags.push('EXPIRING_URL');
+  if (names.some(name => ['session', 'sessionid', 'session_id', 'token', 'access_token', 'auth_token', 'mstoken', 'x-bogus', 'x-gnarly'].includes(name)))
+    riskFlags.push('SESSION_BOUND_URL');
+  const urlRisk = riskFlags.length > 0;
+  const signedSuggestion = 'The URL may be short-lived or session-bound. Prefer the official embed or refresh the authorized URL; use an authorized backend/storage only if stable direct delivery is required.';
   let response;
   try {
     response = await fetcher(url.href, { method: 'GET', redirect: 'error',
-      signal: AbortSignal.timeout(timeoutMs), headers: { Range: 'bytes=0-1023', ...(siteOrigin ? { Origin: new URL(siteOrigin).origin } : {}) } });
+      signal: AbortSignal.timeout(timeoutMs), headers: { Range: 'bytes=0-1023', ...(origin ? { Origin: origin } : {}) } });
     const contentType = response.headers.get('content-type') ?? '';
     const acao = response.headers.get('access-control-allow-origin');
     // Cancel immediately even if the server ignores Range. Do not save media.
-    await response.body?.cancel();
+    await response.body?.cancel().catch(() => {});
+    const httpError = response.status >= 400;
+    const videoType = /^video\//i.test(contentType.trim());
+    const flags = [...riskFlags];
+    if (httpError) flags.push('HTTP_ERROR');
+    if (!videoType) flags.push('NON_VIDEO_CONTENT_TYPE');
+    let reason = 'BROWSER_PLAYBACK_NOT_TESTED';
+    let suggestion = result.suggestion;
+    if (httpError) {
+      reason = `HTTP_${response.status}`;
+      suggestion = 'Check source availability, expiry, Referer and session requirements in the browser; use an authorized backend/storage if direct delivery remains blocked.';
+    } else if (!videoType) {
+      reason = 'NON_VIDEO_CONTENT_TYPE';
+      suggestion = 'This response is not confirmed video content. Obtain a valid authorized media URL or use the official embed; a backend/storage change requires a valid source first.';
+    } else if (urlRisk) {
+      reason = 'SIGNED_OR_SESSION_MEDIA_URL';
+      suggestion = signedSuggestion;
+    } else if (![200, 206].includes(response.status)) {
+      reason = `HTTP_${response.status}_NOT_CONFIRMED_ACCESSIBLE`;
+    }
     return { ...result, httpStatus: response.status, contentType, corsHeader: acao,
-      accessible: [200, 206].includes(response.status) && /^video\//i.test(contentType),
-      corsAllowsFetch: siteOrigin ? (acao === '*' || acao === new URL(siteOrigin).origin) : null,
-      reason: 'BROWSER_PLAYBACK_NOT_TESTED' };
-  } catch { await response?.body?.cancel().catch(() => {}); return { ...result, reason: 'MEDIA_NETWORK_OR_TIMEOUT' }; }
+      accessible: [200, 206].includes(response.status) && videoType,
+      corsAllowsFetch: origin ? (acao === '*' || acao === origin) : null,
+      needProxyOrOss: httpError || !videoType || urlRisk, riskFlags: flags, reason, suggestion };
+  } catch {
+    await response?.body?.cancel().catch(() => {});
+    return { ...result, needProxyOrOss: urlRisk, riskFlags, reason: 'MEDIA_NETWORK_OR_TIMEOUT',
+      suggestion: urlRisk ? signedSuggestion : 'Check browser/network access first; a failed Node request alone does not establish a need for proxy or storage.' };
+  }
 }
 
 export async function runPipeline({ stateFile = resolve('jobs-state.json'), outputFile = resolve('scraped-results.json'),
