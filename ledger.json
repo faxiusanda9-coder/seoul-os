@@ -263,7 +263,7 @@
       "month": "2026-12",
       "limit": 1,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-06T18:09:20.555Z",
@@ -274,7 +274,13 @@
       "authorizationSource": "explicit-user-five-gates-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47682942234",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-06T18:09:21.575Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -521,6 +527,27 @@
             }
           ],
           "settledAt": "2026-12-06T18:09:19.579Z"
+        },
+        {
+          "taskId": "pr10-five-gates-2026-12-07-instagram-1",
+          "type": "ins_reels",
+          "platform": "instagram",
+          "datasetId": "gd_lyclm20il4r5helnj",
+          "inputKind": "post_url",
+          "urls": [
+            "https://www.instagram.com/reel/DegKEZyhoe4/"
+          ],
+          "limit": 1,
+          "id": "pr10-five-gates-2026-12-07-instagram-1",
+          "snapshotId": null,
+          "createdAt": "2026-12-06T18:09:21.575Z",
+          "status": "triggering",
+          "history": [
+            {
+              "status": "triggering",
+              "at": "2026-12-06T18:09:21.575Z"
+            }
+          ]
         }
       ]
     }
