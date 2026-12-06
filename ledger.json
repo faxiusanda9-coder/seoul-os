@@ -262,12 +262,12 @@
       "slot": "acceptance:pr10-five-gates-2026-12-07-instagram-1",
       "month": "2026-12",
       "limit": 1,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxc5oihm2irwl4b3dc",
-      "recordCount": null,
+      "recordCount": 1,
       "createdAt": "2026-12-06T18:09:20.555Z",
-      "completedAt": null,
+      "completedAt": "2026-12-06T18:09:53.386Z",
       "purpose": "acceptance-direct-single-record",
       "creditLimit": 1,
       "maxPostRequests": 1,
@@ -287,6 +287,17 @@
         {
           "status": "ready",
           "at": "2026-12-06T18:09:52.017Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-06T18:09:53.386Z"
+        }
+      ],
+      "acceptanceReceipt": [
+        {
+          "sourceUrl": "https://www.instagram.com/reel/DegKEZyhoe4",
+          "contentId": "DegKEZyhoe4",
+          "platform": "instagram"
         }
       ]
     }
@@ -549,7 +560,7 @@
           "id": "pr10-five-gates-2026-12-07-instagram-1",
           "snapshotId": "sd_mxc5oihm2irwl4b3dc",
           "createdAt": "2026-12-06T18:09:21.575Z",
-          "status": "ready",
+          "status": "settled",
           "history": [
             {
               "status": "triggering",
@@ -562,8 +573,20 @@
             {
               "status": "ready",
               "at": "2026-12-06T18:09:52.017Z"
+            },
+            {
+              "status": "settled",
+              "at": "2026-12-06T18:09:53.386Z"
             }
-          ]
+          ],
+          "results": [
+            {
+              "sourceUrl": "https://www.instagram.com/reel/DegKEZyhoe4",
+              "contentId": "DegKEZyhoe4",
+              "platform": "instagram"
+            }
+          ],
+          "settledAt": "2026-12-06T18:09:53.386Z"
         }
       ]
     }
