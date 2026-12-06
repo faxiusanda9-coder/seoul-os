@@ -214,7 +214,7 @@
       "month": "2026-12",
       "limit": 1,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-06T18:04:41.422Z",
@@ -225,7 +225,13 @@
       "authorizationSource": "explicit-user-five-gates-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47682942234",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-06T18:04:42.499Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -428,6 +434,32 @@
           "stdout": "{\"case\":\"Instagram URL in TikTok channel\",\"exception\":\"PLATFORM_URL_MISMATCH\",\"GET\":0,\"POST\":0}\n{\"case\":\"TikTok Profiles ID in Posts channel\",\"exception\":\"INVALID_DATASET_OR_TASK\",\"GET\":0,\"POST\":0}\n{\"case\":\"Instagram Profiles ID in Posts channel\",\"exception\":\"INVALID_DATASET_OR_TASK\",\"GET\":0,\"POST\":0}\n{\"case\":\"Reel URL in Instagram Posts channel\",\"exception\":\"CONTENT_URL_TYPE_MISMATCH\",\"GET\":0,\"POST\":0}\n{\"case\":\"Post URL in Instagram Reels channel\",\"exception\":\"CONTENT_URL_TYPE_MISMATCH\",\"GET\":0,\"POST\":0}\n{\"case\":\"direct content through Profiles channel\",\"exception\":\"DIRECT_CONTENT_DATASET_REQUIRED\",\"GET\":0,\"POST\":0}\n{\"case\":\"direct collection exceeding one result\",\"exception\":\"DIRECT_CONTENT_LIMIT_MUST_BE_ONE\",\"GET\":0,\"POST\":0}\n{\"case\":\"deceptive TikTok hostname\",\"exception\":\"PLATFORM_URL_MISMATCH\",\"GET\":0,\"POST\":0}\n✔ direct tiktok uses its content dataset, one result cap and no discovery query (1.847792ms)\n✔ direct instagramPost uses its content dataset, one result cap and no discovery query (0.202085ms)\n✔ direct instagramReel uses its content dataset, one result cap and no discovery query (0.201635ms)\n✔ local rejection: Instagram URL in TikTok channel; GET=0 POST=0 (0.584991ms)\n✔ local rejection: TikTok Profiles ID in Posts channel; GET=0 POST=0 (0.089003ms)\n✔ local rejection: Instagram Profiles ID in Posts channel; GET=0 POST=0 (0.088032ms)\n✔ local rejection: Reel URL in Instagram Posts channel; GET=0 POST=0 (0.125893ms)\n✔ local rejection: Post URL in Instagram Reels channel; GET=0 POST=0 (0.092088ms)\n✔ local rejection: direct content through Profiles channel; GET=0 POST=0 (0.166297ms)\n✔ local rejection: direct collection exceeding one result; GET=0 POST=0 (0.174891ms)\n✔ local rejection: deceptive TikTok hostname; GET=0 POST=0 (3.252402ms)\n✔ default profile discovery remains unchanged and direct URLs need explicit inputKind (0.313775ms)\n✔ corrupt expiry metadata yields the explicit schema error before transport (24.261604ms)\nℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 71.382129\n"
         }
       }
+    },
+    "jobsState": {
+      "schemaVersion": 1,
+      "jobs": [
+        {
+          "taskId": "pr10-five-gates-2026-12-07-tiktok-1",
+          "type": "tiktok_posts",
+          "platform": "tiktok",
+          "datasetId": "gd_lu702nij2f790tmv9h",
+          "inputKind": "post_url",
+          "urls": [
+            "https://www.tiktok.com/@twice_tiktok_official/video/7696816884532088084"
+          ],
+          "limit": 1,
+          "id": "pr10-five-gates-2026-12-07-tiktok-1",
+          "snapshotId": null,
+          "createdAt": "2026-12-06T18:04:42.499Z",
+          "status": "triggering",
+          "history": [
+            {
+              "status": "triggering",
+              "at": "2026-12-06T18:04:42.499Z"
+            }
+          ]
+        }
+      ]
     }
   }
 }
