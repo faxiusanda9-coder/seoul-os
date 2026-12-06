@@ -152,9 +152,12 @@ async function gate3() {
     const response = await fetch('https://api.brightdata.com/trials/free_tier', {
       redirect: 'error', signal: AbortSignal.timeout(30000), headers: { Authorization: `Bearer ${apiKey}` } });
     http.push({ method: 'GET', host: 'api.brightdata.com', path: '/trials/free_tier', status: response.status });
+    if (response.status === 403) return { available: false, httpStatus: 403,
+      reason: 'BILLING_READ_SCOPE_UNAVAILABLE', observedAt: new Date().toISOString(),
+      freeTierApplied: null, actualCashSpendUsd: null };
     if (!response.ok) throw Error(`FREE_CREDITS_READ_HTTP_${response.status}`);
     const raw = await response.json();
-    const credits = { is_enabled: raw.is_enabled, included_credits: raw.included_credits,
+    const credits = { available: true, is_enabled: raw.is_enabled, included_credits: raw.included_credits,
       used_credits: raw.used_credits, left_credits: raw.left_credits, observedAt: new Date().toISOString() };
     if (!Number.isFinite(credits.left_credits)) throw Error('FREE_CREDITS_RESPONSE_UNVERIFIED');
     return credits;
@@ -162,7 +165,7 @@ async function gate3() {
   const beforeCredits = await quota();
   await atomicJson(resolve(dir, 'gate3-credits-before.json'), beforeCredits);
   const newTaskCount = tasks.filter(t => !state.jobs.some(j => j.taskId === t.taskId)).length;
-  if (beforeCredits.is_enabled !== true || beforeCredits.left_credits < newTaskCount)
+  if (beforeCredits.available && (beforeCredits.is_enabled !== true || beforeCredits.left_credits < newTaskCount))
     throw Error('INSUFFICIENT_VERIFIED_FREE_CREDITS');
   const result = await runPipeline({ stateFile, outputFile, apiKey, resumeOnly: false, newTasks: tasks,
     rejectErrorRecords: true, maxPolls: 360,

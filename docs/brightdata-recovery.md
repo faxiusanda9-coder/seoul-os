@@ -12,12 +12,27 @@ Actions → Check TikTok profiles via Bright Data → 手动选择 `resume`。�
 
 - ready 且 snapshot/dataset 身份一致、下载完整并且返回数不超原预留，才有完成证据。
 - 明确 failed/canceled 可按供应商终态结清，原 limit、creditLimit、月份及历史预留全部保留。
-- 404、过期/未知状态、超时、身份不匹配或缺 snapshot ID 均保留 reserved。404 不等于成功或取消，也不据此退款或重新 POST。
+- 默认情况下，404、过期/未知状态、超时、身份不匹配或缺 snapshot ID 均保留未结清。只有显式的核销指令、精确 snapshot 白名单和真实 HTTP 404 证据齐全，才能记为 `expired_404`；404 不等于供应商成功、失败、取消或已退款。
 - 本地 jobs-state.json 不能替代 Seoul 的权威共享账本。`reconcile` 仍是原单条 probe 的账单核对，与此恢复模式分开。
 
 正式同步 `sync` 会先恢复 reserved 旧任务，再通过原来的许可/免费额度/账户/默认分支校验创建新任务。恢复到的合格最小索引与账本完成状态一起保存为 recoveryReceipt；同步重启可以重放索引，避免账本已结清而内容遗失。错误数据不变成可播放内容。GET 完成不是实际账单或浏览器播放的证明。
 
 ## 独立脚本
+
+### PR #10 五门禁验收
+
+`acceptance` 是显式手动验收模式，不随 cron 启动，也不部署站点。共享账本保存每关真实 PASS 证据；Gate 3 的传输层在 Gate 1 / Gate 2 未通过时拒绝 POST。每条直接内容任务有稳定 taskId，最多一次 POST、一个返回记录，触发前持久化原额度预留和 triggering 意图，随后原子保存 running / ready / settled 历史。错误记录不冒充内容记录。
+
+旧任务生命周期使用 `status: expired_404`、`rawStatus:404`、原因、时间和证据引用。原会计 `state:reserved`、月份、limit 和 creditLimit 保持不变；新代码通过统一 pending 判断解除阻断，旧线上代码在合并前仍会保守阻断。新验收结清任务的会计状态为 complete、生命周期状态为 settled。
+
+一次性 TikTok / Instagram 验收使用独立 `acceptance-direct-single-record` 授权类型，绑定本次用户指令、平台、内容采集器和单条输入，不冒用既有 scheduled-free-only 批准。每个返回记录保守预留 1 credit，保留 `billingVerified:false` 和未知现金支出。运行前后读取官方 `/trials/free_tier` 额度；这些额度读数不能替代现金账单核实。
+
+已经实际完成的前两关：
+
+- [Gate 1](https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931)：供应商 GET 1、POST 0；核销后 resume-only GET 0、POST 0、exit 0；14 条原记录保留。
+- [Gate 2](https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681776436)：官方 schema GET 3、供应商 GET 0 / POST 0；13 项路由测试通过，8 项错配均在本地拒绝。
+
+每关状态文件、命令 stdout、实际 HTTP 计数和共享账本前后快照在该运行的 acceptance artifact。含签名媒体 URL 的原始结果仅保留在临时 runner / 受控 artifact；共享 Git 只保留稳定原帖 URL、内容 ID、状态和核销/入账证据。
 
 在私密工作目录创建 `jobs-state.json`，例如当前已知的 NEXZ 旧任务：
 
