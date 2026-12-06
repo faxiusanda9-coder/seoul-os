@@ -203,5 +203,86 @@
       "expiryReason": "HTTP 404 result retired by explicit operator acceptance instruction; provider outcome and billing remain unverified.",
       "expiryEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931 (explicit PR 10 Gate 1 operator instruction)"
     }
-  ]
+  ],
+  "acceptance": {
+    "id": "pr10-five-gates-2026-12-07",
+    "gates": {
+      "1": {
+        "gate": 1,
+        "status": "PASS",
+        "sourceCommit": "49c21b274cde87c8887c56c3c81b8ab54f71b407",
+        "runUrl": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931",
+        "observedAt": "2026-12-06T17:47:24.229Z",
+        "counters": {
+          "GET": 1,
+          "POST": 0
+        },
+        "http": [
+          {
+            "method": "GET",
+            "path": "/datasets/v3/progress/sd_mvfch5uf1yyqezxnve",
+            "status": 404,
+            "observedAt": "2026-12-06T17:47:23.062Z"
+          }
+        ],
+        "recovery": {
+          "mode": "resume-apply",
+          "requests": 1,
+          "getRequests": 1,
+          "postRequests": 0,
+          "settled": 1,
+          "expired": 1,
+          "unresolved": 0,
+          "jobs": [
+            {
+              "reservationId": "f35a4e03-eb3e-477a-af10-32a6af8f81c5",
+              "artistId": "nexz",
+              "snapshotId": "sd_mvfch5uf1yyqezxnve",
+              "state": "expired_404",
+              "applied": true,
+              "error": "BRIGHTDATA_HTTP_404",
+              "rawStatus": 404,
+              "expiryReason": "HTTP 404 result retired by explicit operator acceptance instruction; provider outcome and billing remain unverified.",
+              "expiryEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931 (explicit PR 10 Gate 1 operator instruction)",
+              "closedAt": "2026-12-06T17:47:23.063Z"
+            }
+          ]
+        },
+        "resumeOnly": {
+          "command": "node scripts/brightdata-pipeline.mjs --state=/home/runner/work/seoul-os/seoul-os/test-results/acceptance/jobs-state.json --output=/home/runner/work/seoul-os/seoul-os/test-results/acceptance/scraped-results.json",
+          "exitCode": 0,
+          "stdout": {
+            "resumed": 0,
+            "triggered": 0,
+            "getRequests": 0,
+            "postRequests": 0,
+            "unresolved": 0,
+            "errors": []
+          }
+        },
+        "reservation": {
+          "id": "f35a4e03-eb3e-477a-af10-32a6af8f81c5",
+          "artistId": "nexz",
+          "slot": "2026-10-19T12:00:00.000Z",
+          "month": "2026-10",
+          "limit": 8,
+          "state": "reserved",
+          "snapshotId": "sd_mvfch5uf1yyqezxnve",
+          "recordCount": null,
+          "createdAt": "2026-10-19T14:23:29.735Z",
+          "completedAt": null,
+          "purpose": "scheduled-free-only",
+          "creditLimit": 8,
+          "status": "expired_404",
+          "rawStatus": 404,
+          "closedAt": "2026-12-06T17:47:23.063Z",
+          "expiryReason": "HTTP 404 result retired by explicit operator acceptance instruction; provider outcome and billing remain unverified.",
+          "expiryEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931 (explicit PR 10 Gate 1 operator instruction)"
+        },
+        "auditRecordsBefore": 14,
+        "auditRecordsAfter": 14,
+        "productionCompatibility": "accounting state remains reserved; validated lifecycle status is expired_404"
+      }
+    }
+  }
 }
