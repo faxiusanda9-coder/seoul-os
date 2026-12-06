@@ -202,6 +202,30 @@
       "closedAt": "2026-12-06T17:47:23.063Z",
       "expiryReason": "HTTP 404 result retired by explicit operator acceptance instruction; provider outcome and billing remain unverified.",
       "expiryEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931 (explicit PR 10 Gate 1 operator instruction)"
+    },
+    {
+      "id": "pr10-five-gates-2026-12-07-tiktok-1",
+      "artistId": "twice",
+      "platform": "tiktok",
+      "datasetId": "gd_lu702nij2f790tmv9h",
+      "taskType": "tiktok_posts",
+      "inputUrl": "https://www.tiktok.com/@twice_tiktok_official/video/7696816884532088084",
+      "slot": "acceptance:pr10-five-gates-2026-12-07-tiktok-1",
+      "month": "2026-12",
+      "limit": 1,
+      "state": "reserved",
+      "status": "authorized",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-06T18:04:41.422Z",
+      "completedAt": null,
+      "purpose": "acceptance-direct-single-record",
+      "creditLimit": 1,
+      "maxPostRequests": 1,
+      "authorizationSource": "explicit-user-five-gates-2026-12-07",
+      "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47682942234",
+      "billingVerified": false,
+      "actualCashSpendUsd": null
     }
   ],
   "acceptance": {
