@@ -251,6 +251,30 @@
           "platform": "tiktok"
         }
       ]
+    },
+    {
+      "id": "pr10-five-gates-2026-12-07-instagram-1",
+      "artistId": "twice",
+      "platform": "instagram",
+      "datasetId": "gd_lyclm20il4r5helnj",
+      "taskType": "ins_reels",
+      "inputUrl": "https://www.instagram.com/reel/DegKEZyhoe4/",
+      "slot": "acceptance:pr10-five-gates-2026-12-07-instagram-1",
+      "month": "2026-12",
+      "limit": 1,
+      "state": "reserved",
+      "status": "authorized",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-06T18:09:20.555Z",
+      "completedAt": null,
+      "purpose": "acceptance-direct-single-record",
+      "creditLimit": 1,
+      "maxPostRequests": 1,
+      "authorizationSource": "explicit-user-five-gates-2026-12-07",
+      "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47682942234",
+      "billingVerified": false,
+      "actualCashSpendUsd": null
     }
   ],
   "acceptance": {
