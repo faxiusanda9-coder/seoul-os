@@ -213,12 +213,12 @@
       "slot": "acceptance:pr10-five-gates-2026-12-07-tiktok-1",
       "month": "2026-12",
       "limit": 1,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxc5iiull09z22l6x",
-      "recordCount": null,
+      "recordCount": 1,
       "createdAt": "2026-12-06T18:04:41.422Z",
-      "completedAt": null,
+      "completedAt": "2026-12-06T18:09:19.579Z",
       "purpose": "acceptance-direct-single-record",
       "creditLimit": 1,
       "maxPostRequests": 1,
@@ -238,6 +238,17 @@
         {
           "status": "ready",
           "at": "2026-12-06T18:09:18.175Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-06T18:09:19.579Z"
+        }
+      ],
+      "acceptanceReceipt": [
+        {
+          "sourceUrl": "https://www.tiktok.com/@twice_tiktok_official/video/7696816884532088084",
+          "contentId": "7696816884532088084",
+          "platform": "tiktok"
         }
       ]
     }
@@ -459,7 +470,7 @@
           "id": "pr10-five-gates-2026-12-07-tiktok-1",
           "snapshotId": "sd_mxc5iiull09z22l6x",
           "createdAt": "2026-12-06T18:04:42.499Z",
-          "status": "ready",
+          "status": "settled",
           "history": [
             {
               "status": "triggering",
@@ -472,8 +483,20 @@
             {
               "status": "ready",
               "at": "2026-12-06T18:09:18.175Z"
+            },
+            {
+              "status": "settled",
+              "at": "2026-12-06T18:09:19.579Z"
             }
-          ]
+          ],
+          "results": [
+            {
+              "sourceUrl": "https://www.tiktok.com/@twice_tiktok_official/video/7696816884532088084",
+              "contentId": "7696816884532088084",
+              "platform": "tiktok"
+            }
+          ],
+          "settledAt": "2026-12-06T18:09:19.579Z"
         }
       ]
     }
