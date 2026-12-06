@@ -196,7 +196,12 @@
       "createdAt": "2026-10-19T14:23:29.735Z",
       "completedAt": null,
       "purpose": "scheduled-free-only",
-      "creditLimit": 8
+      "creditLimit": 8,
+      "status": "expired_404",
+      "rawStatus": 404,
+      "closedAt": "2026-12-06T17:47:23.063Z",
+      "expiryReason": "HTTP 404 result retired by explicit operator acceptance instruction; provider outcome and billing remain unverified.",
+      "expiryEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47681190931 (explicit PR 10 Gate 1 operator instruction)"
     }
   ]
 }
