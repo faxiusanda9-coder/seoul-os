@@ -224,16 +224,25 @@ export async function syncBrightData({
         : await readJson(ledgerFile),
     );
     let contentChanged = false;
-    if (mode === "sync" && env.BRIGHT_DATA_API_KEY &&
-        env.BRIGHTDATA_TIKTOK_ENABLED === "true" &&
-        ledger.reservations.some(isPendingReservation)) {
+    if (
+      mode === "sync" &&
+      env.BRIGHT_DATA_API_KEY &&
+      env.BRIGHTDATA_TIKTOK_ENABLED === "true" &&
+      ledger.reservations.some(isPendingReservation)
+    ) {
       summary.recovery = await recoverReservations({
-        ledger, accounts, token: env.BRIGHT_DATA_API_KEY, apply: true,
+        ledger,
+        accounts,
+        token: env.BRIGHT_DATA_API_KEY,
+        apply: true,
         persist: async () => {
           if (budgetStore) await budgetStore.save(ledger);
           await atomicJson(ledgerFile, ledger);
           if (persistBudget) await persistBudget();
-        }, clock, sleep, maxPolls,
+        },
+        clock,
+        sleep,
+        maxPolls,
         fetcher: async (url, options) => {
           summary.requests++;
           summary.liveValidation.requestSent = true;
@@ -245,11 +254,41 @@ export async function syncBrightData({
       for (const reservation of ledger.reservations) {
         if (!reservation.recoveryReceipt) continue;
         const recovered = reservation.recoveryReceipt.items;
-        if (!parseSocialSnapshot({ schemaVersion: 1, platform: "tiktok", items: recovered }, "tiktok", accounts))
+        if (
+          !parseSocialSnapshot(
+            { schemaVersion: 1, platform: "tiktok", items: recovered },
+            "tiktok",
+            accounts,
+          )
+        )
           throw new BrightDataError("INVALID_RECOVERED_INDEX");
         const merged = mergeBrightData(snapshot, recovered, { onlyNew: true });
         snapshot = merged.snapshot;
         contentChanged ||= merged.newCount > 0 || merged.updatedCount > 0;
+        const receipt = reservation.recoveryReceipt;
+        const source = status.sources.find(
+          (s) => s.artistId === reservation.artistId,
+        );
+        if (
+          source &&
+          (!source.lastSuccessAt ||
+            Date.parse(receipt.checkedAt) > Date.parse(source.lastSuccessAt))
+        ) {
+          Object.assign(source, {
+            state: receipt.failedRecords?.length ? "failed" : "ok",
+            lastAttemptAt: receipt.checkedAt,
+            lastSuccessAt: receipt.checkedAt,
+            lastContentChangeAt: merged.newCount
+              ? receipt.checkedAt
+              : source.lastContentChangeAt,
+            newCount: merged.newCount,
+            updatedCount: merged.updatedCount,
+            returnedCount: receipt.returnedCount,
+            error: receipt.failedRecords?.length
+              ? "BRIGHTDATA_PARTIAL_RESULT"
+              : null,
+          });
+        }
       }
     }
     const runSlot = checkSlot(now, mode, slot);
@@ -392,6 +431,8 @@ export async function syncBrightData({
           limit,
         });
         const incoming = collected.items;
+        summary.skippedNonVideoCount =
+          (summary.skippedNonVideoCount ?? 0) + collected.skippedNonVideoCount;
         if (mode === "probe" && !incoming.length)
           throw new BrightDataError("BRIGHTDATA_EMPTY_PROBE");
         const merged = mergeBrightData(snapshot, incoming, {

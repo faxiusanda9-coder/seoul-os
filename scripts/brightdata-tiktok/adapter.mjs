@@ -9,7 +9,10 @@ import {
   safeHttps,
 } from "../../data/schemas/social.schema.ts";
 import { BrightDataError } from "./budget.mjs";
-import { pollExistingSnapshot, PipelineError } from "../brightdata-pipeline.mjs";
+import {
+  pollExistingSnapshot,
+  PipelineError,
+} from "../brightdata-pipeline.mjs";
 
 const origin = "https://api.brightdata.com";
 const snapshotId = (value) =>
@@ -204,15 +207,28 @@ export async function collectProfile(
   throw new BrightDataError("BRIGHTDATA_JOB_TIMEOUT");
 }
 // Resume only the known provider job. No path in this function creates a job.
-export async function resumeProfile(account, {
-  snapshotId: id, limit = 8, token, fetcher = fetch, sleep, maxPolls,
-  onTerminal = async () => {},
-} = {}) {
+export async function resumeProfile(
+  account,
+  {
+    snapshotId: id,
+    limit = 8,
+    token,
+    fetcher = fetch,
+    sleep,
+    maxPolls,
+    onTerminal = async () => {},
+  } = {},
+) {
   triggerRequest(account, limit); // Reuse verified target validation, without sending it.
   try {
     return await pollExistingSnapshot({
-      snapshotId: id, datasetId: BRIGHTDATA_DATASET, limit, sleep, maxPolls,
-      request: (path) => providerJson(path, { token, fetcher }), onTerminal,
+      snapshotId: id,
+      datasetId: BRIGHTDATA_DATASET,
+      limit,
+      sleep,
+      maxPolls,
+      request: (path) => providerJson(path, { token, fetcher }),
+      onTerminal,
     });
   } catch (error) {
     if (error instanceof PipelineError) throw new BrightDataError(error.code);
@@ -322,11 +338,34 @@ export function normalizeRows(
 export function normalizeCollectedRows(rows, account, options) {
   if (!Array.isArray(rows) || rows.length > (options.limit ?? 8))
     throw new BrightDataError("BRIGHTDATA_RESULT_LIMIT_OR_FORMAT");
-  const candidates = rows.filter((row) => !row?.error && !row?.error_code);
+  const candidates = [],
+    skippedNonVideo = [];
+  for (const row of rows.filter((row) => !row?.error && !row?.error_code)) {
+    try {
+      normalizeRows([row], account, options);
+      candidates.push(row);
+    } catch (error) {
+      // A verified account can publish photo carousels. Validate identity and
+      // date first; omit known non-video posts without hiding malformed rows.
+      if (
+        error?.code !== "BRIGHTDATA_NOT_A_VIDEO" ||
+        !["image", "photo", "carousel", "text"].includes(row.post_type)
+      )
+        throw error;
+      skippedNonVideo.push({
+        artistId: account.artistId,
+        snapshotId: options.snapshotId,
+        sourceUrl: row.url.split("?")[0],
+        code: "NON_VIDEO_POST",
+      });
+    }
+  }
   return {
     items: normalizeRows(candidates, account, options),
     failedRecords: failedRowEvidence(rows, account, options.snapshotId),
-    rejectedCount: rows.length - candidates.length,
+    rejectedCount: rows.filter((row) => row?.error || row?.error_code).length,
+    skippedNonVideoCount: skippedNonVideo.length,
+    skippedNonVideo,
   };
 }
 export function mergeBrightData(snapshot, incoming, { onlyNew = false } = {}) {

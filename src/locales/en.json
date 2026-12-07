@@ -378,7 +378,7 @@
   "discovery.accountUnknown": "This artist’s official account has not been verified; automatic discovery is unavailable.",
   "discovery.statusUnavailable": "Automatic discovery status is temporarily unavailable.",
   "discovery.checked": "Last automatic check",
-  "discovery.notConfigured": "Automatic discovery is not connected · Showing manually reviewed content",
+  "discovery.notConfigured": "Official API discovery is not configured; individual content sources are labelled separately",
   "discovery.authRequired": "Authorization or renewal is required · Existing content remains available",
   "discovery.disabled": "Automatic discovery is disabled · Manually reviewed content remains available",
   "discovery.failed": "The latest automatic check did not complete · Previous content is retained",
@@ -395,7 +395,7 @@
   "brightdata.blocked": "Bright Data paused; costs or usage permission unconfirmed",
   "brightdata.notConfigured": "Bright Data is not connected",
   "brightdata.unavailable": "Bright Data status is unavailable",
-  "brightdata.meaning": "Third-party metadata, tracked separately from the TikTok Display API. Account ownership comes from official cross-links.",
+  "brightdata.meaning": "Third-party metadata is tracked separately from official platform APIs; account identity follows verified official cross-links.",
   "brightdata.schedule": "Planned checks at 08:00 and 20:00 Beijing, subject to confirmed free credits and data-use permission.",
   "brightdata.success": "Last successful third-party read",
   "brightdata.budget": "Monthly reserved records / hard limit",
@@ -406,9 +406,10 @@
   "brightdata.reservationMeaning": "Reservations include repeated old videos and uncertain jobs. They are upper bounds, not new-item counts or actual bills.",
   "brightdata.reason": "Pause or failure reason",
   "brightdata.content": "Bright Data third-party retrieval; author matched",
-  "brightdata.evidence": "Third-party video ID: {id}; author: @{author}. Not TikTok official API authorization.",
+  "brightdata.evidence": "Third-party content ID: {id}; author: @{author}. This does not imply official platform OAuth authorization.",
   "brightdata.outOfScope": "Outside this automatic collection scope; existing content and reviewed links remain available.",
   "media.embedPlaying": "The official player has started playback.",
   "media.coverUnavailable": "No permanent cover available · View on the original platform",
-  "media.invalidSource": "The original link is invalid and cannot be embedded."
+  "media.invalidSource": "The original link is invalid and cannot be embedded.",
+  "brightdata.instagramSchedule": "Daily at 09:30 Beijing, up to 2 Reels per account, subject to the shared monthly budget and confirmed free allowance. Collection stops when confirmation expires."
 }

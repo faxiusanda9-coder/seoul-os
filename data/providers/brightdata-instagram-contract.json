@@ -1,0 +1,183 @@
+{
+  "checkedAt": "2026-12-07T11:19:21.644Z",
+  "catalogUrl": "https://docs.brightdata.com/scrapers/instagram.com.json",
+  "canonicalCatalogSHA256": "1e57c9dc381c73adb6211798a340707aec823878a87418af29498175cae3d7bf",
+  "datasetId": "gd_lyclm20il4r5helnj",
+  "name": "Instagram - Reels",
+  "discoveryMethod": "url",
+  "inputs": [
+    {
+      "name": "url",
+      "required": true,
+      "type": "url"
+    },
+    {
+      "name": "num_of_posts",
+      "required": false,
+      "type": "number"
+    },
+    {
+      "name": "posts_to_not_include",
+      "required": false,
+      "type": "array"
+    },
+    {
+      "name": "start_date",
+      "required": false,
+      "type": "text"
+    },
+    {
+      "name": "end_date",
+      "required": false,
+      "type": "text"
+    },
+    {
+      "name": "all_reels",
+      "required": false,
+      "type": "boolean"
+    },
+    {
+      "name": "country_code",
+      "required": false,
+      "type": "country"
+    }
+  ],
+  "collectionOutput": [
+    {
+      "description": "URL of the reel",
+      "name": "url",
+      "type": "url"
+    },
+    {
+      "description": "Username of the reel creator",
+      "name": "user_posted",
+      "type": "text"
+    },
+    {
+      "description": "Reel text description",
+      "name": "description",
+      "type": "text"
+    },
+    {
+      "description": "Hashtags used in the post",
+      "name": "hashtags",
+      "type": "array"
+    },
+    {
+      "description": "Number of comments",
+      "name": "num_comments",
+      "type": "number"
+    },
+    {
+      "description": "Reel publication date",
+      "name": "date_posted",
+      "type": "date"
+    },
+    {
+      "description": "Number of likes",
+      "name": "likes",
+      "type": "number"
+    },
+    {
+      "description": "Number of views",
+      "name": "views",
+      "type": "number"
+    },
+    {
+      "description": "The number of times the Reel has been played",
+      "name": "video_play_count",
+      "type": "number"
+    },
+    {
+      "description": "Top comments",
+      "name": "top_comments",
+      "type": "array"
+    },
+    {
+      "description": "Unique post identifier",
+      "name": "post_id",
+      "type": "text"
+    },
+    {
+      "description": "The URL of the reel's display image or video thumbnail",
+      "name": "thumbnail",
+      "type": "url"
+    },
+    {
+      "description": "The shortcode of the Instagram reel",
+      "name": "shortcode",
+      "type": "text"
+    },
+    {
+      "description": "The content ID of the media",
+      "name": "content_id",
+      "type": "text"
+    },
+    {
+      "description": "The type of product, such as \"clips\"",
+      "name": "product_type",
+      "type": "text"
+    },
+    {
+      "description": "Coauthor producers",
+      "name": "coauthor_producers",
+      "type": "array"
+    },
+    {
+      "description": "Tagged users",
+      "name": "tagged_users",
+      "type": "array"
+    },
+    {
+      "description": "Length of the reel",
+      "name": "length",
+      "type": "text"
+    },
+    {
+      "description": "The video url",
+      "name": "video_url",
+      "type": "url"
+    },
+    {
+      "description": "link to the audio connected to the post",
+      "name": "audio_url",
+      "type": "url"
+    },
+    {
+      "description": "The profile's number of posts",
+      "name": "posts_count",
+      "type": "number"
+    },
+    {
+      "description": "The profile's number of followers",
+      "name": "followers",
+      "type": "number"
+    },
+    {
+      "description": "The profile's number of following",
+      "name": "following",
+      "type": "number"
+    },
+    {
+      "description": "User profile URL",
+      "name": "user_profile_url",
+      "type": "url"
+    },
+    {
+      "description": "Is the post sponsored",
+      "name": "is_paid_partnership",
+      "type": "boolean"
+    },
+    {
+      "description": "Is verified",
+      "name": "is_verified",
+      "type": "boolean"
+    },
+    {
+      "description": "profile image link",
+      "name": "profile_image_link",
+      "type": "url"
+    }
+  ],
+  "liveProfileDiscoveryVerified": false
+}
