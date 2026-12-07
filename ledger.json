@@ -300,6 +300,20 @@
           "platform": "instagram"
         }
       ]
+    },
+    {
+      "id": "8d46b22e-d45b-4faf-9097-ab3bd3b10f81",
+      "artistId": "twice",
+      "slot": "2026-12-07T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-07T11:06:18.832Z",
+      "completedAt": null,
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
