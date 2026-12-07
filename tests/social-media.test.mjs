@@ -473,11 +473,27 @@ test("production manifests contain only schema-valid distinct reviewed sources a
         assert.ok(i.apiEvidence);
       }
       if (i.acquisitionMethod === "third-party-api") {
-        assert.equal(platform, "tiktok");
         assert.equal(i.verificationStatus, "account-matched");
         assert.equal(i.apiEvidence, undefined);
-        assert.equal(i.thirdPartyEvidence?.provider, "brightdata-tiktok-posts");
-        assert.equal(i.thirdPartyEvidence?.datasetId, "gd_lu702nij2f790tmv9h");
+        assert.equal(
+          i.thirdPartyEvidence?.provider,
+          platform === "tiktok"
+            ? "brightdata-tiktok-posts"
+            : "brightdata-instagram-reels",
+        );
+        assert.equal(
+          i.thirdPartyEvidence?.datasetId,
+          platform === "tiktok"
+            ? "gd_lu702nij2f790tmv9h"
+            : "gd_lyclm20il4r5helnj",
+        );
+        assert.equal(
+          i.thirdPartyEvidence?.authorHandle,
+          accounts
+            .find((a) => a.artistId === i.artistId && a.platform === platform)
+            .handle.toLowerCase(),
+        );
+        if (platform === "instagram") assert.equal(i.contentType, "reels");
         assert.equal(i.thirdPartyEvidence?.videoId, i.id.slice(3));
         assert.equal(i.thirdPartyEvidence?.rawCreateTime, i.publishedAt);
         assert.equal(i.thirdPartyEvidence?.checkedAt, i.lastValidatedAt);

@@ -112,6 +112,15 @@ export async function recoverReservations({
       // Ready plus a bounded complete download is evidence of a completed job.
       job.state = "complete";
       job.returnedCount = result.rows.length;
+      job.observedPostTypes = [
+        ...new Set(
+          result.rows.map((row) =>
+            typeof row?.post_type === "string"
+              ? row.post_type.slice(0, 60)
+              : "missing",
+          ),
+        ),
+      ];
       try {
         const normalized = normalizeCollectedRows(result.rows, account, {
           snapshotId: reservation.snapshotId,
