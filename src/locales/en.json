@@ -324,7 +324,7 @@
   "media.loadEmbed": "Play here",
   "media.closeEmbed": "Close embed",
   "media.embedHelp": "The player is provided by the original platform. Use its play button to start.",
-  "media.embedFailed": "Inline playback is temporarily unavailable. The original video may still be accessible.",
+  "media.embedFailed": "The official embed is unavailable. Content details and the original platform link remain available.",
   "media.openOriginal": "Open original post",
   "media.evidence": "Source & review",
   "media.evidenceLink": "View verification source",
@@ -370,7 +370,7 @@
   "media.loadPost": "View here",
   "media.postHelp": "Post rendered by the official Instagram embed.",
   "media.sourceUnavailable": "The original content was confirmed unavailable. See the source review below.",
-  "media.embedShellReady": "The official embed has loaded; playback is not confirmed. If only a poster appears or playback fails, open the original content.",
+  "media.embedShellReady": "Embed window opened; content delivery and playback are not confirmed. If content does not appear or play, open the original platform.",
   "media.retryEmbed": "Retry player",
   "discovery.library": "Official content library",
   "discovery.libraryMeaning": "Content comes from verified official accounts. Automatic discovery status appears below; manually reviewed entries retain separate evidence.",
@@ -407,5 +407,8 @@
   "brightdata.reason": "Pause or failure reason",
   "brightdata.content": "Bright Data third-party retrieval; author matched",
   "brightdata.evidence": "Third-party video ID: {id}; author: @{author}. Not TikTok official API authorization.",
-  "brightdata.outOfScope": "Outside this automatic collection scope; existing content and reviewed links remain available."
+  "brightdata.outOfScope": "Outside this automatic collection scope; existing content and reviewed links remain available.",
+  "media.embedPlaying": "The official player has started playback.",
+  "media.coverUnavailable": "No permanent cover available · View on the original platform",
+  "media.invalidSource": "The original link is invalid and cannot be embedded."
 }

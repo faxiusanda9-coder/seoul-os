@@ -35,7 +35,7 @@ Actions → Check TikTok profiles via Bright Data → 手动选择 `resume`。�
 - Gate 4 实测总 GET 14 / POST 0（默认环境 6、Instagram 环境诊断 2、临时定域权限对照 6）。TikTok 两个 CDN 直链持续 HTTP 403；Instagram 为 206 / video/mp4，在全新 Edge 临时上下文为测试源授予 local-network-access 后真实播放前进 1.51 秒、readyState 4、无 crossorigin。默认上下文的 CDP 明确记录 LocalNetworkAccessPermissionDenied。没有修改日常浏览器配置、关闭全局 Web 安全或转存媒体。
 - Gate 5：项目全量 189/189、Node 18 独立脚本自检 42/42，全部 exit 0、无失败或跳过。构建保留原有 500kB chunk 警告；单独重跑无新增警告，产物仍为 index-CLwTSBKZ.js / index-D20EKsL_.css。并行首次构建的性能耗时提示与单独重跑日志分别保留。
 
-五关的技术/诊断检查完成不代表全部直链都可播。当前仍不建议把本 PR 直接合并为“生产完全恢复”版本：TikTok 直链 403 尚无已验证的稳定分发方案，Instagram 默认环境仍受本地网络权限影响，现金账单也因 billing.read 403 保持未核实。PR 保持草稿，未合并或部署。
+以上是改造前的直链诊断历史。后续用户决定改用官方 Embed，不引入对象存储，并明确 User 级 Key 的账单读取 403 不作为代码阻塞条件。本轮不重跑 Gate 1～3，也不触发新采集；新的播放验收和合并结论见 [PR #10 Embed 验收](pr10-embed-acceptance.md)。账单未知值继续保留，不冒称已核对现金支出。
 
 每关状态文件、命令 stdout、实际 HTTP 计数和共享账本前后快照在该运行的 acceptance artifact。含签名媒体 URL 的原始结果仅保留在临时 runner / 受控 artifact；共享 Git 只保留稳定原帖 URL、内容 ID、状态和核销/入账证据。
 

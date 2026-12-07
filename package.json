@@ -39,7 +39,8 @@
     "test:pipeline": "node --test tests/brightdata-pipeline.test.mjs tests/brightdata-resume.test.mjs",
     "test:brightdata": "node --test tests/brightdata-tiktok.test.mjs",
     "test:brightdata:ui": "node scripts/test-brightdata-ui.mjs",
-    "import:brightdata:tiktok": "node scripts/brightdata-tiktok/import-file.mjs"
+    "import:brightdata:tiktok": "node scripts/brightdata-tiktok/import-file.mjs",
+    "verify:social:embeds": "node scripts/verify-official-embeds.mjs"
   },
   "dependencies": {
     "date-fns": "^4.4.0",
