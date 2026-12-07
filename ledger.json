@@ -1142,7 +1142,7 @@
       "month": "2026-12",
       "limit": 8,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-07T13:48:44.269Z",
@@ -1153,7 +1153,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47831807412",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-07T13:48:45.716Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -7209,6 +7215,27 @@
           }
         ],
         "settledAt": "2026-12-07T13:48:42.745Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-07:girlset",
+        "artistId": "girlset",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/girlset/reels/"
+        ],
+        "limit": 8,
+        "id": "instagram-reels:2026-12-07:girlset",
+        "snapshotId": null,
+        "createdAt": "2026-12-07T13:48:45.716Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-07T13:48:45.716Z"
+          }
+        ]
       }
     ]
   }
