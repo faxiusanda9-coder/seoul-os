@@ -334,6 +334,9 @@ test("mismatched discovery input and malformed own posts remain fatal even in mi
   for (const patch of [
     { discovery_input: { url: "https://www.instagram.com/foreign/reels/" } },
     { date_posted: "invalid" },
+    { user_profile_url: "https://www.instagram.com/foreign/" },
+    { user_posted: "foreign" },
+    { user_posted: { handle: "foreign" } },
   ]) {
     const f = await setup(t);
     f.setRow([row(), { ...row(), ...patch }]);

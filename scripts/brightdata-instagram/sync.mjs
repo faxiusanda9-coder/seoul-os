@@ -19,6 +19,7 @@ import { gitBudgetStore } from "../brightdata-tiktok/budget-store.mjs";
 import {
   parseSocialSnapshot,
   isInstant,
+  canonicalAccount,
 } from "../../data/schemas/social.schema.ts";
 import {
   INSTAGRAM_DATASET,
@@ -311,6 +312,11 @@ export async function syncInstagram({
         } catch (error) {
           if (
             error.code !== "INSTAGRAM_AUTHOR_MISMATCH" ||
+            typeof row.user_posted !== "string" ||
+            !/^[A-Za-z0-9._]{1,30}$/.test(row.user_posted) ||
+            row.user_posted.toLowerCase() === account.handle.toLowerCase() ||
+            canonicalAccount("instagram", row.user_profile_url) !==
+              `https://www.instagram.com/${row.user_posted.toLowerCase()}/` ||
             (row.discovery_input?.url &&
               row.discovery_input.url
                 .replace(/reels\/?$/, "")
