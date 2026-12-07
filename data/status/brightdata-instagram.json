@@ -6,9 +6,9 @@
   "budget": {
     "month": "2026-12",
     "recordLimit": 4000,
-    "reservedRecords": 20,
-    "deliveredRecords": 20,
-    "remainingRecords": 3972,
+    "reservedRecords": 36,
+    "deliveredRecords": 28,
+    "remainingRecords": 3956,
     "paidSpendLimitUsd": 0,
     "paidSpendUsd": null,
     "confirmationValidUntil": "2027-01-01T00:00:00.000Z"
@@ -29,26 +29,26 @@
     {
       "artistId": "stray-kids",
       "accountUrl": "https://www.instagram.com/realstraykids/",
-      "state": "not-configured",
-      "lastAttemptAt": null,
-      "lastSuccessAt": null,
-      "lastContentChangeAt": null,
-      "newCount": null,
-      "updatedCount": null,
-      "returnedCount": null,
+      "state": "ok",
+      "lastAttemptAt": "2026-12-07T12:12:36.079Z",
+      "lastSuccessAt": "2026-12-07T12:14:00.077Z",
+      "lastContentChangeAt": "2026-12-07T12:14:00.077Z",
+      "newCount": 8,
+      "updatedCount": 0,
+      "returnedCount": 8,
       "error": null
     },
     {
       "artistId": "itzy",
       "accountUrl": "https://www.instagram.com/itzy.all.in.us/",
-      "state": "not-configured",
-      "lastAttemptAt": null,
+      "state": "failed",
+      "lastAttemptAt": "2026-12-07T12:14:03.300Z",
       "lastSuccessAt": null,
       "lastContentChangeAt": null,
       "newCount": null,
       "updatedCount": null,
       "returnedCount": null,
-      "error": null
+      "error": "INSTAGRAM_AUTHOR_MISMATCH"
     },
     {
       "artistId": "nmixx",
