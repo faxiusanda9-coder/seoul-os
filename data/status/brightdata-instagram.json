@@ -4,27 +4,27 @@
   "datasetId": "gd_lyclm20il4r5helnj",
   "schedule": "30 1 * * *",
   "budget": {
-    "month": null,
+    "month": "2026-12",
     "recordLimit": 4000,
-    "reservedRecords": 0,
-    "deliveredRecords": 0,
-    "remainingRecords": null,
+    "reservedRecords": 20,
+    "deliveredRecords": 18,
+    "remainingRecords": 3972,
     "paidSpendLimitUsd": 0,
     "paidSpendUsd": null,
-    "confirmationValidUntil": null
+    "confirmationValidUntil": "2027-01-01T00:00:00.000Z"
   },
   "sources": [
     {
       "artistId": "twice",
       "accountUrl": "https://www.instagram.com/twicetagram/",
-      "state": "not-configured",
-      "lastAttemptAt": null,
+      "state": "failed",
+      "lastAttemptAt": "2026-12-07T11:53:36.725Z",
       "lastSuccessAt": null,
       "lastContentChangeAt": null,
       "newCount": null,
       "updatedCount": null,
       "returnedCount": null,
-      "error": null
+      "error": "INSTAGRAM_INVALID_REEL_ID"
     },
     {
       "artistId": "stray-kids",

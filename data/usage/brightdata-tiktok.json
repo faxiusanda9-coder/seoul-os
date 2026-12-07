@@ -328,6 +328,45 @@
       "completedAt": "2026-12-07T11:14:35.547Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "instagram-reels:2026-12-07:twice",
+      "artistId": "twice",
+      "platform": "instagram",
+      "datasetId": "gd_lyclm20il4r5helnj",
+      "taskType": "ins_reels",
+      "inputUrl": "https://www.instagram.com/twicetagram/reels/",
+      "slot": "instagram-reels:2026-12-07",
+      "month": "2026-12",
+      "limit": 2,
+      "state": "reserved",
+      "status": "ready",
+      "snapshotId": "sd_mxd7p5u627qs5fzgl8",
+      "recordCount": null,
+      "createdAt": "2026-12-07T11:53:35.160Z",
+      "completedAt": null,
+      "purpose": "instagram-free-refresh",
+      "creditLimit": 2,
+      "maxPostRequests": 1,
+      "authorizationSource": "explicit-user-free-refresh-2026-12-07",
+      "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47814485863",
+      "billingVerified": false,
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-07T11:53:36.726Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-07T11:53:38.809Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-07T11:55:06.413Z"
+        }
+      ],
+      "lastError": "INSTAGRAM_INVALID_REEL_ID"
     }
   ],
   "acceptance": {
@@ -1724,5 +1763,40 @@
         }
       ]
     }
+  },
+  "instagramRefresh": {
+    "schemaVersion": 1,
+    "jobs": [
+      {
+        "taskId": "instagram-reels:2026-12-07:twice",
+        "artistId": "twice",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/twicetagram/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-07:twice",
+        "snapshotId": "sd_mxd7p5u627qs5fzgl8",
+        "createdAt": "2026-12-07T11:53:36.725Z",
+        "status": "ready",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-07T11:53:36.726Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-07T11:53:38.809Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-07T11:55:06.413Z"
+          }
+        ],
+        "lastError": "INSTAGRAM_INVALID_REEL_ID"
+      }
+    ]
   }
 }
