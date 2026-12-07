@@ -890,7 +890,7 @@
       "month": "2026-12",
       "limit": 8,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-07T13:40:17.577Z",
@@ -901,7 +901,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47831807412",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-07T13:40:19.225Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -4923,6 +4929,27 @@
           }
         ],
         "settledAt": "2026-12-07T13:40:16.093Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-07:niziu",
+        "artistId": "niziu",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/niziu_info_official/reels/"
+        ],
+        "limit": 8,
+        "id": "instagram-reels:2026-12-07:niziu",
+        "snapshotId": null,
+        "createdAt": "2026-12-07T13:40:19.225Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-07T13:40:19.225Z"
+          }
+        ]
       }
     ]
   }
