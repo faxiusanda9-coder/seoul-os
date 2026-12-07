@@ -349,7 +349,7 @@ export function normalizeCollectedRows(rows, account, options) {
       // date first; omit known non-video posts without hiding malformed rows.
       if (
         error?.code !== "BRIGHTDATA_NOT_A_VIDEO" ||
-        !["image", "photo", "carousel", "text"].includes(row.post_type)
+        !["image", "images", "photo", "carousel", "text"].includes(row.post_type)
       )
         throw error;
       skippedNonVideo.push({
