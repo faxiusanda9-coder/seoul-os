@@ -162,7 +162,7 @@ export function MediaPage() {
               platform={socialPlatform}
             />
             <SourceFreshness artistId={artistId} platform={socialPlatform} />
-            {socialPlatform === 'tiktok' && <BrightDataStatus artistId={artistId} />}
+            <BrightDataStatus artistId={artistId} platform={socialPlatform} />
             {account ? (
               <p className="tiny-note">
                 {t("media.verifiedAccount")} ·{" "}

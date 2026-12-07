@@ -21,7 +21,9 @@ export function safeBrightDataError(e) {
 // Accounting reservations remain held even when their result has expired.
 // Lifecycle status is separate so older deployed readers stay compatible.
 export function isPendingReservation(reservation) {
-  return reservation.state === "reserved" && reservation.status !== "expired_404";
+  return (
+    reservation.state === "reserved" && reservation.status !== "expired_404"
+  );
 }
 export function parseLedger(raw) {
   if (
@@ -66,7 +68,12 @@ export function parseLedger(raw) {
       (r.creditLimit !== undefined &&
         (!Number.isFinite(r.creditLimit) ||
           r.creditLimit <= 0 ||
-          !["itzy-probe-once", "scheduled-free-only", "acceptance-direct-single-record"].includes(r.purpose))) ||
+          ![
+            "itzy-probe-once",
+            "scheduled-free-only",
+            "acceptance-direct-single-record",
+            "instagram-free-refresh",
+          ].includes(r.purpose))) ||
       (r.purpose !== undefined && r.creditLimit === undefined) ||
       (r.purpose === "itzy-probe-once" &&
         (r.artistId !== "itzy" ||
@@ -75,34 +82,139 @@ export function parseLedger(raw) {
     )
       throw new BrightDataError("INVALID_BUDGET_LEDGER");
     ids.add(r.id);
-    if (r.purpose === "acceptance-direct-single-record" &&
-        (r.limit !== 1 || r.creditLimit !== 1 || r.maxPostRequests !== 1 ||
-         r.authorizationSource !== "explicit-user-five-gates-2026-12-07" ||
-         !["tiktok", "instagram"].includes(r.platform) || typeof r.datasetId !== "string" ||
-         typeof r.inputUrl !== "string" || !r.slot.startsWith("acceptance:")))
+    if (r.purpose === "instagram-free-refresh") {
+      if (
+        r.platform !== "instagram" ||
+        r.taskType !== "ins_reels" ||
+        r.creditLimit !== r.limit ||
+        r.maxPostRequests !== 1 ||
+        r.authorizationSource !== "explicit-user-free-refresh-2026-12-07" ||
+        !r.slot.startsWith("instagram-reels:") ||
+        !r.authorizationEvidence
+      )
+        throw new BrightDataError("INVALID_INSTAGRAM_RESERVATION");
+      try {
+        validateTask({
+          type: r.taskType,
+          datasetId: r.datasetId,
+          inputKind: "profile_url",
+          urls: [r.inputUrl],
+          limit: r.limit,
+        });
+      } catch {
+        throw new BrightDataError("INVALID_INSTAGRAM_DATASET_ROUTE");
+      }
+    }
+    if (
+      r.purpose === "acceptance-direct-single-record" &&
+      (r.limit !== 1 ||
+        r.creditLimit !== 1 ||
+        r.maxPostRequests !== 1 ||
+        r.authorizationSource !== "explicit-user-five-gates-2026-12-07" ||
+        !["tiktok", "instagram"].includes(r.platform) ||
+        typeof r.datasetId !== "string" ||
+        typeof r.inputUrl !== "string" ||
+        !r.slot.startsWith("acceptance:"))
+    )
       throw new BrightDataError("INVALID_ACCEPTANCE_RESERVATION");
     if (r.purpose === "acceptance-direct-single-record") {
       try {
-        validateTask({ type: r.taskType, datasetId: r.datasetId, inputKind: "post_url", urls: [r.inputUrl], limit: r.limit });
-        if ((r.taskType === "tiktok_posts") !== (r.platform === "tiktok")) throw Error("platform");
-      } catch { throw new BrightDataError("INVALID_ACCEPTANCE_DATASET_ROUTE"); }
+        validateTask({
+          type: r.taskType,
+          datasetId: r.datasetId,
+          inputKind: "post_url",
+          urls: [r.inputUrl],
+          limit: r.limit,
+        });
+        if ((r.taskType === "tiktok_posts") !== (r.platform === "tiktok"))
+          throw Error("platform");
+      } catch {
+        throw new BrightDataError("INVALID_ACCEPTANCE_DATASET_ROUTE");
+      }
     }
-    if (r.status === "expired_404" &&
-        (r.state !== "reserved" || !r.snapshotId || r.rawStatus !== 404 ||
-         !isInstant(r.closedAt) || typeof r.expiryReason !== "string" || !r.expiryReason.trim() ||
-         typeof r.expiryEvidence !== "string" || !r.expiryEvidence.trim()))
+    if (
+      r.status === "expired_404" &&
+      (r.state !== "reserved" ||
+        !r.snapshotId ||
+        r.rawStatus !== 404 ||
+        !isInstant(r.closedAt) ||
+        typeof r.expiryReason !== "string" ||
+        !r.expiryReason.trim() ||
+        typeof r.expiryEvidence !== "string" ||
+        !r.expiryEvidence.trim())
+    )
       throw new BrightDataError("INVALID_EXPIRED_404_EVIDENCE");
     if (r.recoveryReceipt !== undefined) {
       const receipt = r.recoveryReceipt;
-      if (r.state !== "complete" || receipt?.schemaVersion !== 1 ||
-          !isInstant(receipt.checkedAt) || receipt.returnedCount !== r.recordCount ||
-          !Array.isArray(receipt.items) || receipt.items.length > r.limit ||
-          receipt.items.some(item => item?.platform !== "tiktok" || item.artistId !== r.artistId ||
-            item.acquisitionMethod !== "third-party-api" || item.thirdPartyEvidence?.snapshotId !== r.snapshotId))
+      if (
+        r.state !== "complete" ||
+        receipt?.schemaVersion !== 1 ||
+        !isInstant(receipt.checkedAt) ||
+        receipt.returnedCount !== r.recordCount ||
+        !Array.isArray(receipt.items) ||
+        receipt.items.length > r.limit ||
+        receipt.items.some(
+          (item) =>
+            item?.platform !== "tiktok" ||
+            item.artistId !== r.artistId ||
+            item.acquisitionMethod !== "third-party-api" ||
+            item.thirdPartyEvidence?.snapshotId !== r.snapshotId,
+        )
+      )
         throw new BrightDataError("INVALID_RECOVERY_RECEIPT");
     }
     slots.add(slot);
     totals.set(r.month, (totals.get(r.month) ?? 0) + r.limit);
+  }
+  if (raw.instagramRefresh !== undefined) {
+    const journal = raw.instagramRefresh;
+    if (journal?.schemaVersion !== 1 || !Array.isArray(journal.jobs))
+      throw new BrightDataError("INVALID_INSTAGRAM_JOURNAL");
+    const jobIds = new Set();
+    for (const job of journal.jobs) {
+      const reservation = raw.reservations.find(
+        (r) => r.id === job.id && r.purpose === "instagram-free-refresh",
+      );
+      if (
+        !reservation ||
+        jobIds.has(job.id) ||
+        job.id !== job.taskId ||
+        job.artistId !== reservation.artistId ||
+        job.type !== reservation.taskType ||
+        job.datasetId !== reservation.datasetId ||
+        job.limit !== reservation.limit ||
+        job.urls?.length !== 1 ||
+        job.urls[0] !== reservation.inputUrl ||
+        job.snapshotId !== reservation.snapshotId ||
+        job.status !== reservation.status ||
+        !["triggering", "running", "ready", "settled", "failed"].includes(
+          job.status,
+        ) ||
+        !(
+          job.snapshotId === null ||
+          /^s(?:d)?_[A-Za-z0-9]{5,80}$/.test(job.snapshotId)
+        ) ||
+        (job.status !== "triggering" && job.snapshotId === null) ||
+        (job.status === "settled" &&
+          (reservation.state !== "complete" ||
+            !Array.isArray(job.results) ||
+            job.results.length > job.limit ||
+            job.results.some((item) =>
+              item.error
+                ? item.error !== "PROVIDER_RECORD_ERROR"
+                : item.platform !== "instagram" ||
+                  item.artistId !== job.artistId ||
+                  item.thirdPartyEvidence?.snapshotId !== job.snapshotId ||
+                  item.thirdPartyEvidence?.datasetId !==
+                    "gd_lyclm20il4r5helnj" ||
+                  "mediaUrl" in item ||
+                  "video_url" in item ||
+                  "thumbnail_url" in item,
+            )))
+      )
+        throw new BrightDataError("INVALID_INSTAGRAM_JOURNAL");
+      jobIds.add(job.id);
+    }
   }
   if (
     [...totals.values()].some((n) => n > BRIGHTDATA_MONTHLY_LIMIT) ||

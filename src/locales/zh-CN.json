@@ -378,7 +378,7 @@
   "discovery.accountUnknown": "此艺人的平台官方账号尚未核实，暂未开通自动发现。",
   "discovery.statusUnavailable": "自动发现状态暂时无法读取。",
   "discovery.checked": "最近自动检查",
-  "discovery.notConfigured": "自动发现尚未开通 · 目前展示人工核验清单",
+  "discovery.notConfigured": "官方 API 自动发现尚未开通 · 各条内容来源另行标注",
   "discovery.authRequired": "自动发现需要授权或续期 · 旧内容仍可浏览",
   "discovery.disabled": "自动发现已停用 · 人工清单仍可浏览",
   "discovery.failed": "本次自动检查未完成 · 保留此前内容",
@@ -395,7 +395,7 @@
   "brightdata.blocked": "Bright Data 已暂停 · 费用或使用条件待确认",
   "brightdata.notConfigured": "Bright Data 尚未接通",
   "brightdata.unavailable": "Bright Data 状态暂时无法读取",
-  "brightdata.meaning": "第三方元数据服务，与 TikTok 官方 Display API 分开记录；账号归属依据官方交叉链接。",
+  "brightdata.meaning": "第三方元数据服务，与平台官方 API 分开记录；账号归属依据已核实的官方交叉链接。",
   "brightdata.schedule": "计划每日北京时间 08:00、20:00 检查；须先确认免费额度和数据使用条件。",
   "brightdata.success": "最近成功读取第三方数据",
   "brightdata.budget": "本月预留记录 / 严格月上限",
@@ -406,9 +406,10 @@
   "brightdata.reservationMeaning": "预留按返回上限计算，包含旧视频重复读取和不确定任务，不等于新增数量或实际账单。",
   "brightdata.reason": "暂停或失败原因",
   "brightdata.content": "Bright Data 第三方获取 · 作者匹配",
-  "brightdata.evidence": "第三方视频 ID：{id} · 作者：@{author}；不是 TikTok 官方 API 授权数据。",
+  "brightdata.evidence": "第三方内容 ID：{id} · 作者：@{author}；不代表平台官方 OAuth 授权。",
   "brightdata.outOfScope": "本轮未纳入自动采集，仍保留已有内容与人工入口。",
   "media.embedPlaying": "官方播放器已开始播放。",
   "media.coverUnavailable": "暂无可长期使用的封面 · 可前往原平台查看",
-  "media.invalidSource": "原始链接格式无效，暂时无法嵌入。"
+  "media.invalidSource": "原始链接格式无效，暂时无法嵌入。",
+  "brightdata.instagramSchedule": "计划每日北京时间 09:30 检查，每账号最多 2 条；共享月度预算及免费额度保护，额度确认到期后暂停。"
 }

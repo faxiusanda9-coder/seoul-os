@@ -23,6 +23,10 @@ on:
         description: For reconcile only, post-probe account observations; never credentials
         type: string
         default: ""
+      reindex_snapshot:
+        description: Optional known completed TikTok snapshot to re-index with GET only before sync
+        type: string
+        default: ""
 permissions:
   contents: read
 concurrency:
@@ -76,6 +80,7 @@ jobs:
           BRIGHTDATA_TIKTOK_SCHEDULE_ENABLED: ${{ vars.BRIGHTDATA_TIKTOK_SCHEDULE_ENABLED }}
           BRIGHTDATA_ZERO_COST_APPROVAL_JSON: ${{ secrets.BRIGHTDATA_ZERO_COST_APPROVAL_JSON }}
           BRIGHTDATA_BUDGET_INITIALIZE: ${{ vars.BRIGHTDATA_BUDGET_INITIALIZE }}
+          REINDEX_SNAPSHOT: ${{ inputs.reindex_snapshot }}
         shell: bash
         run: |
           mode="$REQUESTED_MODE"
@@ -87,6 +92,9 @@ jobs:
             args+=(--persist-git)
           fi
           mkdir -p test-results
+          if [[ "$mode" == 'sync' && -n "$REINDEX_SNAPSHOT" ]]; then
+            node scripts/brightdata-tiktok/resume.mjs --apply --persist-git --snapshot="$REINDEX_SNAPSHOT" > test-results/brightdata-reindex.json
+          fi
           node scripts/brightdata-tiktok/sync.mjs "${args[@]}" > test-results/brightdata-summary.json
       - name: Inspect existing snapshots with GET only
         if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode == 'resume'

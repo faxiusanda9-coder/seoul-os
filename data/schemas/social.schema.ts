@@ -24,8 +24,8 @@ export type SocialContent = {
   verificationStatus: "manual-verified" | "api-verified" | "account-matched";
   acquisitionMethod: "manual-verified" | "api" | "third-party-api";
   thirdPartyEvidence?: {
-    provider: "brightdata-tiktok-posts";
-    datasetId: "gd_lu702nij2f790tmv9h";
+    provider: "brightdata-tiktok-posts" | "brightdata-instagram-reels";
+    datasetId: "gd_lu702nij2f790tmv9h" | "gd_lyclm20il4r5helnj";
     snapshotId: string;
     videoId: string;
     authorHandle: string;
@@ -206,17 +206,23 @@ export function parseSocialSnapshot(
           (i.verificationStatus === "api-verified" &&
             i.acquisitionMethod === "api" &&
             i.apiEvidence) ||
-          (platform === "tiktok" &&
-            i.verificationStatus === "account-matched" &&
+          (i.verificationStatus === "account-matched" &&
             i.acquisitionMethod === "third-party-api" &&
             i.thirdPartyEvidence &&
             !i.apiEvidence)
         ) ||
         (i.thirdPartyEvidence !== undefined &&
-          (platform !== "tiktok" ||
-            !i.thirdPartyEvidence ||
-            i.thirdPartyEvidence.provider !== "brightdata-tiktok-posts" ||
-            i.thirdPartyEvidence.datasetId !== "gd_lu702nij2f790tmv9h" ||
+          (!i.thirdPartyEvidence ||
+            i.thirdPartyEvidence.provider !==
+              (platform === "tiktok"
+                ? "brightdata-tiktok-posts"
+                : "brightdata-instagram-reels") ||
+            i.thirdPartyEvidence.datasetId !==
+              (platform === "tiktok"
+                ? "gd_lu702nij2f790tmv9h"
+                : "gd_lyclm20il4r5helnj") ||
+            (platform === "instagram" &&
+              (identity.kind !== "reel" || i.contentType !== "reels")) ||
             !/^s(?:d)?_[A-Za-z0-9]{5,80}$/.test(
               i.thirdPartyEvidence.snapshotId,
             ) ||
@@ -226,25 +232,29 @@ export function parseSocialSnapshot(
             i.thirdPartyEvidence.accountEvidenceUrl !== a.evidenceUrl ||
             !safeHttps(i.thirdPartyEvidence.originalUrl) ||
             socialIdentity(
-              "tiktok",
+              platform,
               (() => {
                 const u = new URL(i.thirdPartyEvidence.originalUrl);
                 u.search = "";
                 u.hash = "";
-                u.pathname = u.pathname.replace(/\/$/, "");
+                u.pathname =
+                  platform === "tiktok"
+                    ? u.pathname.replace(/\/$/, "")
+                    : u.pathname.replace(/\/?$/, "/");
                 return u.href;
               })(),
             )?.id !== i.id ||
-            socialIdentity(
-              "tiktok",
-              (() => {
-                const u = new URL(i.thirdPartyEvidence.originalUrl);
-                u.search = "";
-                u.hash = "";
-                u.pathname = u.pathname.replace(/\/$/, "");
-                return u.href;
-              })(),
-            )?.handle !== a.handle.toLowerCase() ||
+            (platform === "tiktok" &&
+              socialIdentity(
+                platform,
+                (() => {
+                  const u = new URL(i.thirdPartyEvidence.originalUrl);
+                  u.search = "";
+                  u.hash = "";
+                  u.pathname = u.pathname.replace(/\/$/, "");
+                  return u.href;
+                })(),
+              )?.handle !== a.handle.toLowerCase()) ||
             !isInstant(i.thirdPartyEvidence.rawCreateTime) ||
             !isInstant(i.thirdPartyEvidence.checkedAt) ||
             (i.acquisitionMethod === "third-party-api" &&

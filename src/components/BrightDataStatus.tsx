@@ -7,19 +7,34 @@ import {
 } from "../../data/schemas/brightdata.schema";
 import { verifiedMediaAccounts } from "../data/social";
 import { useI18n } from "../locales/i18n";
+import {
+  parseInstagramStatus,
+  type InstagramStatus,
+} from "../../data/schemas/brightdata-instagram.schema";
 
-export function BrightDataStatus({ artistId }: { artistId: string }) {
+export function BrightDataStatus({
+  artistId,
+  platform = "tiktok",
+}: {
+  artistId: string;
+  platform?: "instagram" | "tiktok";
+}) {
   const { t, locale } = useI18n();
-  const [data, setData] = useState<Status | null>(null);
+  const [data, setData] = useState<Status | InstagramStatus | null>(null);
   useEffect(() => {
     const abort = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/status/brightdata-tiktok.json`, {
-      cache: "no-cache",
-      signal: abort.signal,
-    })
+    fetch(
+      `${import.meta.env.BASE_URL}data/status/brightdata-${platform}.json`,
+      {
+        cache: "no-cache",
+        signal: abort.signal,
+      },
+    )
       .then(async (r) =>
         r.ok
-          ? parseBrightDataStatus(await r.json(), verifiedMediaAccounts)
+          ? (platform === "tiktok"
+              ? parseBrightDataStatus
+              : parseInstagramStatus)(await r.json(), verifiedMediaAccounts)
           : null,
       )
       .then((d) => {
@@ -29,13 +44,16 @@ export function BrightDataStatus({ artistId }: { artistId: string }) {
         if (!abort.signal.aborted) setData(null);
       });
     return () => abort.abort();
-  }, []);
+  }, [platform]);
   const s = data?.sources.find((s) => s.artistId === artistId);
-  if (!TIKTOK_AUTO_ARTISTS.some((id) => id === artistId))
+  if (
+    platform === "tiktok" &&
+    !TIKTOK_AUTO_ARTISTS.some((id) => id === artistId)
+  )
     return <p className="tiny-note">{t("brightdata.outOfScope")}</p>;
   if (
     !verifiedMediaAccounts.some(
-      (a) => a.artistId === artistId && a.platform === "tiktok",
+      (a) => a.artistId === artistId && a.platform === platform,
     )
   )
     return null;
@@ -54,7 +72,9 @@ export function BrightDataStatus({ artistId }: { artistId: string }) {
     >
       <summary>
         {t(
-          s?.error === "BRIGHTDATA_PARTIAL_RESULT"
+          ["BRIGHTDATA_PARTIAL_RESULT", "INSTAGRAM_PARTIAL_RESULT"].includes(
+            s?.error ?? "",
+          )
             ? "brightdata.partial"
             : s?.state === "ok"
               ? "brightdata.checked"
@@ -66,12 +86,21 @@ export function BrightDataStatus({ artistId }: { artistId: string }) {
                     ? "brightdata.notConfigured"
                     : "brightdata.unavailable",
         )}
-        {s?.state === "ok" && brightDataOverdue(s)
+        {s?.state === "ok" &&
+        (platform === "tiktok"
+          ? brightDataOverdue(s)
+          : Date.now() - Date.parse(s.lastSuccessAt!) > 36 * 3600000)
           ? ` · ${t("media.checkWarning")}`
           : ""}
       </summary>
       <p>{t("brightdata.meaning")}</p>
-      <p>{t("brightdata.schedule")}</p>
+      <p>
+        {t(
+          platform === "tiktok"
+            ? "brightdata.schedule"
+            : "brightdata.instagramSchedule",
+        )}
+      </p>
       <dl>
         <dt>{t("media.attempt")}</dt>
         <dd>{date(s?.lastAttemptAt)}</dd>

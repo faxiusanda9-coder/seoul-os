@@ -5,6 +5,7 @@ import { parseSnapshot, currentlyPublishable } from "../src/calendar/engine.ts";
 import { approvedManualEvents, readManual } from "./events/manual-events.mjs";
 import { parseSocialAccounts, parseSocialSnapshot } from "../data/schemas/social.schema.ts";
 import { parseSyncStatus } from "../data/schemas/sync-status.schema.ts";
+import { parseInstagramStatus } from "../data/schemas/brightdata-instagram.schema.ts";
 import { parseDiscoveryStatus } from "../data/schemas/social-discovery.schema.ts";
 import { expireApiMetadata } from "./social-sync/retention.mjs";
 import { parseBrightDataStatus } from "../data/schemas/brightdata.schema.ts";
@@ -54,6 +55,9 @@ await mkdir(resolve("public/data/status"), {recursive:true});
 const brightDataRaw=await readFile(resolve('data/status/brightdata-tiktok.json'),'utf8');
 if(!parseBrightDataStatus(JSON.parse(brightDataRaw),socialAccounts))throw new Error('Invalid Bright Data TikTok status');
 await writeFile(resolve('public/data/status/brightdata-tiktok.json'),brightDataRaw);
+const instagramBrightDataRaw=await readFile(resolve('data/status/brightdata-instagram.json'),'utf8');
+if(!parseInstagramStatus(JSON.parse(instagramBrightDataRaw),socialAccounts))throw new Error('Invalid Bright Data Instagram status');
+await writeFile(resolve('public/data/status/brightdata-instagram.json'),instagramBrightDataRaw);
 await writeFile(resolve("public/data/status/social-discovery.json"),discoveryRaw);
 for(const platform of ["youtube","instagram","tiktok"]) {
   const statusRaw=await readFile(resolve(`data/status/${platform}.json`),"utf8");
