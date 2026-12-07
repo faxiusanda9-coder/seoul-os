@@ -383,7 +383,7 @@
       "month": "2026-12",
       "limit": 8,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-07T12:12:34.683Z",
@@ -394,7 +394,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47817566147",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-07T12:12:36.079Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -1926,6 +1932,27 @@
           }
         ],
         "settledAt": "2026-12-07T12:02:04.467Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-07:stray-kids",
+        "artistId": "stray-kids",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/realstraykids/reels/"
+        ],
+        "limit": 8,
+        "id": "instagram-reels:2026-12-07:stray-kids",
+        "snapshotId": null,
+        "createdAt": "2026-12-07T12:12:36.079Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-07T12:12:36.079Z"
+          }
+        ]
       }
     ]
   }
