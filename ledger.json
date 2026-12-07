@@ -328,6 +328,30 @@
       "completedAt": "2026-12-07T11:14:35.547Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "instagram-reels:2026-12-07:twice",
+      "artistId": "twice",
+      "platform": "instagram",
+      "datasetId": "gd_lyclm20il4r5helnj",
+      "taskType": "ins_reels",
+      "inputUrl": "https://www.instagram.com/twicetagram/reels/",
+      "slot": "instagram-reels:2026-12-07",
+      "month": "2026-12",
+      "limit": 2,
+      "state": "reserved",
+      "status": "authorized",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-07T11:53:35.160Z",
+      "completedAt": null,
+      "purpose": "instagram-free-refresh",
+      "creditLimit": 2,
+      "maxPostRequests": 1,
+      "authorizationSource": "explicit-user-free-refresh-2026-12-07",
+      "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47814485863",
+      "billingVerified": false,
+      "actualCashSpendUsd": null
     }
   ],
   "acceptance": {
