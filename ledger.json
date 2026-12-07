@@ -1099,12 +1099,12 @@
       "slot": "instagram-reels:2026-12-07",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxdbs3fm2ftf6dae29",
-      "recordCount": null,
+      "recordCount": 1,
       "createdAt": "2026-12-07T13:47:50.645Z",
-      "completedAt": null,
+      "completedAt": "2026-12-07T13:48:42.745Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 8,
       "maxPostRequests": 1,
@@ -1124,6 +1124,10 @@
         {
           "status": "ready",
           "at": "2026-12-07T13:48:40.984Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-07T13:48:42.745Z"
         }
       ]
     }
@@ -7111,7 +7115,7 @@
         "id": "instagram-reels:2026-12-07:yaochen",
         "snapshotId": "sd_mxdbs3fm2ftf6dae29",
         "createdAt": "2026-12-07T13:47:52.345Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -7124,8 +7128,63 @@
           {
             "status": "ready",
             "at": "2026-12-07T13:48:40.984Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-07T13:48:42.745Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-CrkSas5Obri",
+            "artistId": "yaochen",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2023-04-28T04:50:32.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/CrkSas5Obri/",
+            "embedUrl": "https://www.instagram.com/reel/CrkSas5Obri/embed/",
+            "officialAccountUrl": "https://www.instagram.com/yao_chen0323/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-07T13:48:42.745Z",
+            "lastValidatedAt": "2026-12-07T13:48:42.745Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.youtube.com/watch?v=wX0nQwuBswA",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxdbs3fm2ftf6dae29",
+              "videoId": "CrkSas5Obri",
+              "authorHandle": "yao_chen0323",
+              "authorProfileUrl": "https://www.instagram.com/yao_chen0323/",
+              "originalUrl": "https://www.instagram.com/p/CrkSas5Obri/",
+              "rawCreateTime": "2023-04-28T04:50:32.000Z",
+              "accountEvidenceUrl": "https://www.youtube.com/watch?v=wX0nQwuBswA",
+              "checkedAt": "2026-12-07T13:48:42.745Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-07T13:48:42.745Z"
       }
     ]
   }
