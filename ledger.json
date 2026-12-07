@@ -1172,6 +1172,20 @@
           "at": "2026-12-07T13:50:30.809Z"
         }
       ]
+    },
+    {
+      "id": "42d07267-5c39-453b-a65a-8e3602ec7bd6",
+      "artistId": "twice",
+      "slot": "2026-12-07T12:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-07T13:51:46.495Z",
+      "completedAt": null,
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
