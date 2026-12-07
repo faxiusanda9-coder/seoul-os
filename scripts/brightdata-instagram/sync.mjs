@@ -184,6 +184,8 @@ export async function syncInstagram({
     await budgetStore.save(ledger);
     await atomicJson(ledgerFile, ledger);
   };
+  const excludedAuthors = new Map();
+  const batchErrors = new Map();
   const pipeline = await runPipeline({
     stateFile,
     outputFile: resolve(stateDir, "results.json"),
@@ -250,14 +252,23 @@ export async function syncInstagram({
       ledger.instagramRefresh = structuredClone(current);
       await save();
     },
-    normalize: async (row, job) =>
-      normalizeInstagram(
+    normalize: async (row, job) => {
+      if (batchErrors.has(job.snapshotId))
+        throw batchErrors.get(job.snapshotId);
+      if (excludedAuthors.get(job.snapshotId)?.has(row.shortcode))
+        return {
+          error: "INSTAGRAM_AUTHOR_MISMATCH",
+          sourceUrl: `https://www.instagram.com/p/${row.shortcode}/`,
+          authorHandle: row.user_posted,
+        };
+      return normalizeInstagram(
         row,
         accounts.find(
           (a) => a.platform === "instagram" && a.artistId === job.artistId,
         ),
         { snapshotId: job.snapshotId, now: clock() },
-      ),
+      );
+    },
     onRowsDownloaded: async (job, rows) => {
       const allowed = [
         "url",
@@ -281,6 +292,42 @@ export async function syncInstagram({
           ),
         ),
       );
+      // Profile discovery can include a collaborator's post. Reject that row
+      // rather than attributing it to this artist or losing valid own posts.
+      // An entirely mismatched batch stays unresolved for investigation.
+      const account = accounts.find(
+        (a) => a.platform === "instagram" && a.artistId === job.artistId,
+      );
+      const excluded = new Set();
+      let matched = 0;
+      for (const row of rows) {
+        if (row.error || row.error_code) continue;
+        try {
+          normalizeInstagram(row, account, {
+            snapshotId: job.snapshotId,
+            now: clock(),
+          });
+          matched++;
+        } catch (error) {
+          if (
+            error.code !== "INSTAGRAM_AUTHOR_MISMATCH" ||
+            (row.discovery_input?.url &&
+              row.discovery_input.url
+                .replace(/reels\/?$/, "")
+                .replace(/\/?$/, "/") !== account.accountUrl)
+          ) {
+            batchErrors.set(job.snapshotId, error);
+            break;
+          }
+          excluded.add(row.shortcode);
+        }
+      }
+      if (excluded.size && !matched)
+        batchErrors.set(
+          job.snapshotId,
+          new PipelineError("INSTAGRAM_AUTHOR_MISMATCH"),
+        );
+      excludedAuthors.set(job.snapshotId, excluded);
     },
     fetcher: async (url, options) => {
       // Explicitly disable all-reels expansion. Both URL and body carry limits.
@@ -342,9 +389,15 @@ export async function syncInstagram({
       s = status.sources.find((s) => s.artistId === task.artistId);
     if (!job) continue;
     if (job.status === "settled" && s.lastSuccessAt === job.settledAt) continue;
-    const failed = job.results?.filter((r) => r.error).length ?? 0;
+    const excluded =
+      job.results?.filter((r) => r.error === "INSTAGRAM_AUTHOR_MISMATCH")
+        .length ?? 0;
+    const failed =
+      job.results?.filter(
+        (r) => r.error && r.error !== "INSTAGRAM_AUTHOR_MISMATCH",
+      ).length ?? 0;
     const completed = job.status === "settled",
-      good = (job.results?.length ?? 0) - failed;
+      good = (job.results?.length ?? 0) - failed - excluded;
     Object.assign(s, {
       state: completed && !failed ? "ok" : "failed",
       lastAttemptAt: job.createdAt,
@@ -361,7 +414,9 @@ export async function syncInstagram({
           ? good
             ? "INSTAGRAM_PARTIAL_RESULT"
             : "INSTAGRAM_RECORD_ERROR"
-          : null
+          : excluded
+            ? "INSTAGRAM_FOREIGN_AUTHOR_EXCLUDED"
+            : null
         : (job.lastError ?? "INSTAGRAM_PENDING_JOB"),
     });
   }
@@ -404,6 +459,9 @@ export async function syncInstagram({
       )
       .reduce((n, j) => n + j.results.length, 0),
     validatedCount: incoming.length,
+    excludedAuthorCount: state.jobs
+      .flatMap((j) => j.results ?? [])
+      .filter((r) => r.error === "INSTAGRAM_AUTHOR_MISMATCH").length,
     newestPublishedAt:
       incoming
         .map((i) => i.publishedAt)

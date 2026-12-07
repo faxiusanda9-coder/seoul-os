@@ -112,7 +112,9 @@ async function setup(t) {
         dataset_id: "gd_lyclm20il4r5helnj",
         status: "ready",
       });
-    return Response.json([responseRow]);
+    return Response.json(
+      Array.isArray(responseRow) ? responseRow : [responseRow],
+    );
   };
   const env = {
     BRIGHT_DATA_API_KEY: "TEST_ONLY",
@@ -294,6 +296,52 @@ test("ready snapshot with a wrong author is retained and can be revalidated usin
   assert.equal(second.getRequests, 2);
   assert.equal(second.newCount, 1);
   assert.equal(f.remote().reservations.length, 1);
+});
+test("mixed discovery preserves delivered accounting, audits foreign rows, and never publishes or retriggers them", async (t) => {
+  const f = await setup(t);
+  const foreign = {
+    ...row(),
+    url: "https://www.instagram.com/p/FOREIGN0001/",
+    shortcode: "FOREIGN0001",
+    user_posted: "foreign",
+    user_profile_url: "https://www.instagram.com/foreign",
+  };
+  f.setRow([row(), foreign]);
+  const result = await syncInstagram(f.options);
+  assert.equal(result.unresolved, 0);
+  assert.equal(result.postRequests, 1);
+  assert.equal(result.validatedCount, 1);
+  assert.equal(result.excludedAuthorCount, 1);
+  assert.equal(result.sources[0].state, "ok");
+  assert.equal(result.sources[0].error, "INSTAGRAM_FOREIGN_AUTHOR_EXCLUDED");
+  assert.equal(f.remote().reservations[0].recordCount, 2);
+  const rejected = f
+    .remote()
+    .instagramRefresh.jobs[0].results.find((r) => r.error);
+  assert.equal(rejected.authorHandle, "foreign");
+  assert.equal(rejected.sourceUrl, "https://www.instagram.com/p/FOREIGN0001/");
+  const stored = JSON.parse(
+    await readFile(join(f.root, "social/instagram/items.json")),
+  );
+  assert.equal(stored.items.length, 1);
+  assert.equal(stored.items[0].thirdPartyEvidence.authorHandle, "twicetagram");
+  const again = await syncInstagram(f.options);
+  assert.equal(again.postRequests, 0);
+  assert.equal(again.getRequests, 0);
+  assert.equal(again.newCount, 0);
+});
+test("mismatched discovery input and malformed own posts remain fatal even in mixed batches", async (t) => {
+  for (const patch of [
+    { discovery_input: { url: "https://www.instagram.com/foreign/reels/" } },
+    { date_posted: "invalid" },
+  ]) {
+    const f = await setup(t);
+    f.setRow([row(), { ...row(), ...patch }]);
+    const result = await syncInstagram(f.options);
+    assert.equal(result.unresolved, 1);
+    assert.equal(result.validatedCount, 0);
+    assert.equal(f.remote().instagramRefresh.jobs[0].status, "ready");
+  }
 });
 test("unknown/expired allowance, wrong account, missing token and failed durable reservation all prevent the first POST", async (t) => {
   const f = await setup(t);
