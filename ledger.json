@@ -365,7 +365,8 @@
           "status": "ready",
           "at": "2026-12-07T11:55:06.413Z"
         }
-      ]
+      ],
+      "lastError": "INSTAGRAM_INVALID_REEL_ID"
     }
   ],
   "acceptance": {
@@ -1793,7 +1794,8 @@
             "status": "ready",
             "at": "2026-12-07T11:55:06.413Z"
           }
-        ]
+        ],
+        "lastError": "INSTAGRAM_INVALID_REEL_ID"
       }
     ]
   }
