@@ -201,7 +201,10 @@ export function parseLedger(raw) {
             job.results.length > job.limit ||
             job.results.some((item) =>
               item.error
-                ? item.error !== "PROVIDER_RECORD_ERROR"
+                ? ![
+                    "PROVIDER_RECORD_ERROR",
+                    "INSTAGRAM_AUTHOR_MISMATCH",
+                  ].includes(item.error)
                 : item.platform !== "instagram" ||
                   item.artistId !== job.artistId ||
                   item.thirdPartyEvidence?.snapshotId !== job.snapshotId ||
