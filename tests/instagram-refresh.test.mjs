@@ -200,6 +200,40 @@ test("Instagram Reels provenance is accepted only with its own dataset, author, 
   assert.equal(item.description, null);
   assert.equal("video_url" in item, false);
 });
+test("provider /p/ CLIPS permalinks retain original evidence and generate the canonical Reel embed", () => {
+  const input = {
+    ...row(),
+    url: "https://www.instagram.com/p/TESTONLY001/?utm_source=provider",
+  };
+  const item = normalizeInstagram(input, account, {
+    snapshotId: "sd_TESTInstagram001",
+    now: new Date().toISOString(),
+  });
+  assert.equal(item.sourceUrl, "https://www.instagram.com/reel/TESTONLY001/");
+  assert.equal(
+    item.embedUrl,
+    "https://www.instagram.com/reel/TESTONLY001/embed/",
+  );
+  assert.equal(
+    item.thirdPartyEvidence.originalUrl,
+    "https://www.instagram.com/p/TESTONLY001/",
+  );
+  assert.ok(
+    parseSocialSnapshot(
+      { schemaVersion: 1, platform: "instagram", items: [item] },
+      "instagram",
+      accounts,
+    ),
+  );
+  assert.throws(
+    () =>
+      normalizeInstagram({ ...input, product_type: "feed" }, account, {
+        snapshotId: "sd_TESTInstagram001",
+        now: new Date().toISOString(),
+      }),
+    /NOT_A_REEL/,
+  );
+});
 test("real reservation ordering, durable running snapshot and repeated same-day calls never trigger or download twice", async (t) => {
   const f = await setup(t),
     first = await syncInstagram(f.options);
