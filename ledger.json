@@ -710,6 +710,30 @@
         }
       ],
       "lastError": "INSTAGRAM_AUTHOR_MISMATCH"
+    },
+    {
+      "id": "instagram-reels:2026-12-07:nmixx",
+      "artistId": "nmixx",
+      "platform": "instagram",
+      "datasetId": "gd_lyclm20il4r5helnj",
+      "taskType": "ins_reels",
+      "inputUrl": "https://www.instagram.com/nmixx_official/reels/",
+      "slot": "instagram-reels:2026-12-07",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "status": "authorized",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-07T13:33:35.377Z",
+      "completedAt": null,
+      "purpose": "instagram-free-refresh",
+      "creditLimit": 8,
+      "maxPostRequests": 1,
+      "authorizationSource": "explicit-user-free-refresh-2026-12-07",
+      "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47831807412",
+      "billingVerified": false,
+      "actualCashSpendUsd": null
     }
   ],
   "acceptance": {
