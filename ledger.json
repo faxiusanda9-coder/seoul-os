@@ -1207,11 +1207,11 @@
       "slot": "2026-12-07T12:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxdcmipo2rcb7koi18",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-07T14:11:31.494Z",
-      "completedAt": null,
+      "completedAt": "2026-12-07T14:13:19.945Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
