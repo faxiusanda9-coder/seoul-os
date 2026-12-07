@@ -1469,6 +1469,144 @@
           },
           "ledgerUnchanged": true
         }
+      },
+      "4": {
+        "gate": 4,
+        "status": "PASS",
+        "acceptanceMeaning": "Complete truthful positive/negative diagnostics; PASS does not mean every source is playable.",
+        "counters": {
+          "GET": 14,
+          "POST": 0
+        },
+        "providerTriggerPOST": 0,
+        "mediaFilesSaved": 0,
+        "attempts": [
+          {
+            "name": "default context",
+            "GET": 6,
+            "POST": 0
+          },
+          {
+            "name": "Instagram environment diagnosis",
+            "GET": 2,
+            "POST": 0
+          },
+          {
+            "name": "scoped temporary local-network permission",
+            "GET": 6,
+            "POST": 0
+          }
+        ],
+        "sourceHashes": {
+          "pipeline": "297fad0e2ae6418cc6063f54e3482aaa7281eded466e3639640bcd69f2d387a0",
+          "browserRunner": "0a2a5b7ae4ff62deba9332fb85fdde4aef98dc7e436657228a1b7ce778464dd8"
+        },
+        "items": [
+          {
+            "platform": "tiktok",
+            "httpStatus": 403,
+            "contentType": "video/mp4",
+            "playable": false,
+            "needProxyOrOss": true,
+            "reason": "HTTP_403_FROM_MEDIA_CDN; HTML_MEDIA_ERROR_4",
+            "suggestion": "Refresh the authorized session-bound source URL; if stable direct delivery is required, validate an accessible backend proxy or storage delivery. No media was rehosted.",
+            "defaultPermissionPlaybackVerified": false,
+            "browserProof": {
+              "currentTime": 0,
+              "advancedSeconds": 0,
+              "readyState": 0,
+              "crossoriginAttribute": null,
+              "localNetworkPermission": {
+                "requested": true,
+                "origin": "https://faxiusanda9-coder.github.io",
+                "granted": true
+              },
+              "testPageOrigin": "https://faxiusanda9-coder.github.io",
+              "documentInterceptedLocally": true
+            }
+          },
+          {
+            "platform": "instagram",
+            "httpStatus": 206,
+            "contentType": "video/mp4",
+            "playable": true,
+            "needProxyOrOss": true,
+            "reason": "BROWSER_PLAYBACK_VERIFIED_WITH_SCOPED_LOCAL_NETWORK_PERMISSION; SIGNED_EXPIRING_URL",
+            "suggestion": "Refresh expiring URLs and diagnose the default browser local-network restriction. Stable direct delivery needs a separate delivery design.",
+            "defaultPermissionPlaybackVerified": false,
+            "browserProof": {
+              "currentTime": 1.511418,
+              "advancedSeconds": 1.511418,
+              "readyState": 4,
+              "crossoriginAttribute": null,
+              "localNetworkPermission": {
+                "requested": true,
+                "origin": "https://faxiusanda9-coder.github.io",
+                "granted": true
+              },
+              "testPageOrigin": "https://faxiusanda9-coder.github.io",
+              "documentInterceptedLocally": true
+            }
+          }
+        ],
+        "allPlayable": false,
+        "verifiedAt": "2026-12-06T18:24:00.947Z"
+      },
+      "5": {
+        "gate": 5,
+        "status": "PASS",
+        "counters": {
+          "GET": 0,
+          "POST": 0
+        },
+        "commands": [
+          {
+            "command": "node --test tests/*.test.mjs",
+            "exitCode": 0,
+            "statistics": {
+              "tests": 189,
+              "pass": 189,
+              "fail": 0,
+              "cancelled": 0,
+              "skipped": 0,
+              "todo": 0
+            },
+            "output": "unit-tests.log"
+          },
+          {
+            "command": "npm run build",
+            "exitCode": 0,
+            "output": "build.log",
+            "isolatedRun": true
+          },
+          {
+            "command": "npm exec --offline --yes --package=node@18.20.8 -- node --test tests/brightdata-pipeline.test.mjs tests/brightdata-routing.test.mjs tests/brightdata-journal.test.mjs tests/brightdata-media.test.mjs",
+            "exitCode": 0,
+            "statistics": {
+              "tests": 42,
+              "pass": 42,
+              "fail": 0,
+              "cancelled": 0,
+              "skipped": 0,
+              "todo": 0
+            },
+            "output": "node18-selfcheck.log"
+          }
+        ],
+        "warnings": {
+          "baselineRun": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47678950985",
+          "retainedWarningLines": [
+            "(!) Some chunks are larger than 500 kB after minification. Consider:"
+          ],
+          "newWarningLines": [],
+          "extraWarnings": [],
+          "parallelAttempt": "build-parallel-attempt1.log contains a load-dependent PLUGIN_TIMINGS notice; the preserved isolated rerun has no new warning."
+        },
+        "builtArtifacts": [
+          "dist/assets/index-D20EKsL_.css   53.48 kB │ gzip:  12.76 kB",
+          "dist/assets/index-CLwTSBKZ.js   614.93 kB │ gzip: 189.44 kB"
+        ],
+        "observedAt": "2026-12-07T08:29:28.086Z"
       }
     },
     "jobsState": {
