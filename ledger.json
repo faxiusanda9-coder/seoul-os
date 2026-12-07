@@ -450,7 +450,8 @@
           "status": "ready",
           "at": "2026-12-07T12:15:22.231Z"
         }
-      ]
+      ],
+      "lastError": "INSTAGRAM_AUTHOR_MISMATCH"
     }
   ],
   "acceptance": {
@@ -2430,7 +2431,8 @@
             "status": "ready",
             "at": "2026-12-07T12:15:22.231Z"
           }
-        ]
+        ],
+        "lastError": "INSTAGRAM_AUTHOR_MISMATCH"
       }
     ]
   }
