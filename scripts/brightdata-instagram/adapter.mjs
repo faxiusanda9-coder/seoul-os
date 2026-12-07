@@ -23,6 +23,13 @@ export function normalizeInstagram(row, account, { snapshotId, now }) {
   url.search = "";
   url.hash = "";
   url.pathname = url.pathname.replace(/\/?$/, "/");
+  const originalUrl = url.href;
+  const originalIdentity = socialIdentity("instagram", originalUrl);
+  if (row.product_type !== "clips") fail("INSTAGRAM_NOT_A_REEL");
+  // Instagram also returns Reels under /p/. Only a verified CLIPS record can
+  // be canonicalized to /reel/; retain the actual provider permalink as proof.
+  if (originalIdentity?.kind === "p")
+    url.pathname = `/reel/${originalIdentity.id.slice(3)}/`;
   const identity = socialIdentity("instagram", url.href);
   if (
     !identity ||
@@ -52,7 +59,6 @@ export function normalizeInstagram(row, account, { snapshotId, now }) {
     Date.parse(row.date_posted) > Date.parse(now) + 300000
   )
     fail("INSTAGRAM_INVALID_PUBLICATION_TIME");
-  if (row.product_type !== "clips") fail("INSTAGRAM_NOT_A_REEL");
   return {
     id: identity.id,
     artistId: account.artistId,
@@ -83,7 +89,7 @@ export function normalizeInstagram(row, account, { snapshotId, now }) {
       videoId: identity.id.slice(3),
       authorHandle: account.handle.toLowerCase(),
       authorProfileUrl: account.accountUrl,
-      originalUrl: url.href,
+      originalUrl,
       rawCreateTime: row.date_posted,
       accountEvidenceUrl: account.evidenceUrl,
       checkedAt: now,
