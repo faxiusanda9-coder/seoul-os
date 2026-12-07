@@ -1100,7 +1100,7 @@
       "month": "2026-12",
       "limit": 8,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-07T13:47:50.645Z",
@@ -1111,7 +1111,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/47831807412",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-07T13:47:52.345Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -7083,6 +7089,27 @@
           }
         ],
         "settledAt": "2026-12-07T13:47:49.047Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-07:yaochen",
+        "artistId": "yaochen",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/yao_chen0323/reels/"
+        ],
+        "limit": 8,
+        "id": "instagram-reels:2026-12-07:yaochen",
+        "snapshotId": null,
+        "createdAt": "2026-12-07T13:47:52.345Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-07T13:47:52.345Z"
+          }
+        ]
       }
     ]
   }
