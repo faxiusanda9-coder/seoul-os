@@ -100,10 +100,13 @@ jobs:
         if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode == 'resume'
         env:
           BRIGHT_DATA_API_KEY: ${{ secrets.BRIGHT_DATA_API_KEY }}
+          REINDEX_SNAPSHOT: ${{ inputs.reindex_snapshot }}
         shell: bash
         run: |
           mkdir -p test-results
-          node scripts/brightdata-tiktok/resume.mjs > test-results/brightdata-summary.json
+          args=()
+          if [[ -n "$REINDEX_SNAPSHOT" ]]; then args+=(--snapshot="$REINDEX_SNAPSHOT"); fi
+          node scripts/brightdata-tiktok/resume.mjs "${args[@]}" > test-results/brightdata-summary.json
       - name: Run explicit acceptance gate
         if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode == 'acceptance'
         env:
@@ -141,7 +144,7 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: brightdata-tiktok-summary
-          path: test-results/brightdata-summary.json
+          path: test-results/brightdata-*.json
           retention-days: 7
       - name: Publish status and validated metadata only
         id: changes

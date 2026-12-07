@@ -7,7 +7,7 @@
     "month": "2026-12",
     "recordLimit": 4000,
     "reservedRecords": 20,
-    "deliveredRecords": 18,
+    "deliveredRecords": 20,
     "remainingRecords": 3972,
     "paidSpendLimitUsd": 0,
     "paidSpendUsd": null,
@@ -17,14 +17,14 @@
     {
       "artistId": "twice",
       "accountUrl": "https://www.instagram.com/twicetagram/",
-      "state": "failed",
+      "state": "ok",
       "lastAttemptAt": "2026-12-07T11:53:36.725Z",
-      "lastSuccessAt": null,
-      "lastContentChangeAt": null,
-      "newCount": null,
-      "updatedCount": null,
-      "returnedCount": null,
-      "error": "INSTAGRAM_INVALID_REEL_ID"
+      "lastSuccessAt": "2026-12-07T12:02:04.467Z",
+      "lastContentChangeAt": "2026-12-07T12:02:04.467Z",
+      "newCount": 2,
+      "updatedCount": 0,
+      "returnedCount": 2,
+      "error": null
     },
     {
       "artistId": "stray-kids",
