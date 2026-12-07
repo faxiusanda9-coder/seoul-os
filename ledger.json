@@ -890,8 +890,8 @@
       "month": "2026-12",
       "limit": 8,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxdbidw82p3sgugqos",
       "recordCount": null,
       "createdAt": "2026-12-07T13:40:17.577Z",
       "completedAt": null,
@@ -906,6 +906,10 @@
         {
           "status": "triggering",
           "at": "2026-12-07T13:40:19.225Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-07T13:40:21.111Z"
         }
       ]
     }
@@ -4941,13 +4945,17 @@
         ],
         "limit": 8,
         "id": "instagram-reels:2026-12-07:niziu",
-        "snapshotId": null,
+        "snapshotId": "sd_mxdbidw82p3sgugqos",
         "createdAt": "2026-12-07T13:40:19.225Z",
-        "status": "triggering",
+        "status": "running",
         "history": [
           {
             "status": "triggering",
             "at": "2026-12-07T13:40:19.225Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-07T13:40:21.111Z"
           }
         ]
       }
