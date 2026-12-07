@@ -1,5 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { isInstant } from "../../data/schemas/social.schema.ts";
+import { validateTask } from "../brightdata-pipeline.mjs";
 import {
   BRIGHTDATA_MONTHLY_LIMIT,
   BRIGHTDATA_DATASET,
@@ -16,6 +17,11 @@ export function safeBrightDataError(e) {
   return e instanceof BrightDataError && /^[A-Z0-9_]{3,80}$/.test(e.code)
     ? e.code
     : "BRIGHTDATA_OPERATION_FAILED";
+}
+// Accounting reservations remain held even when their result has expired.
+// Lifecycle status is separate so older deployed readers stay compatible.
+export function isPendingReservation(reservation) {
+  return reservation.state === "reserved" && reservation.status !== "expired_404";
 }
 export function parseLedger(raw) {
   if (
@@ -60,7 +66,7 @@ export function parseLedger(raw) {
       (r.creditLimit !== undefined &&
         (!Number.isFinite(r.creditLimit) ||
           r.creditLimit <= 0 ||
-          !["itzy-probe-once", "scheduled-free-only"].includes(r.purpose))) ||
+          !["itzy-probe-once", "scheduled-free-only", "acceptance-direct-single-record"].includes(r.purpose))) ||
       (r.purpose !== undefined && r.creditLimit === undefined) ||
       (r.purpose === "itzy-probe-once" &&
         (r.artistId !== "itzy" ||
@@ -69,6 +75,32 @@ export function parseLedger(raw) {
     )
       throw new BrightDataError("INVALID_BUDGET_LEDGER");
     ids.add(r.id);
+    if (r.purpose === "acceptance-direct-single-record" &&
+        (r.limit !== 1 || r.creditLimit !== 1 || r.maxPostRequests !== 1 ||
+         r.authorizationSource !== "explicit-user-five-gates-2026-12-07" ||
+         !["tiktok", "instagram"].includes(r.platform) || typeof r.datasetId !== "string" ||
+         typeof r.inputUrl !== "string" || !r.slot.startsWith("acceptance:")))
+      throw new BrightDataError("INVALID_ACCEPTANCE_RESERVATION");
+    if (r.purpose === "acceptance-direct-single-record") {
+      try {
+        validateTask({ type: r.taskType, datasetId: r.datasetId, inputKind: "post_url", urls: [r.inputUrl], limit: r.limit });
+        if ((r.taskType === "tiktok_posts") !== (r.platform === "tiktok")) throw Error("platform");
+      } catch { throw new BrightDataError("INVALID_ACCEPTANCE_DATASET_ROUTE"); }
+    }
+    if (r.status === "expired_404" &&
+        (r.state !== "reserved" || !r.snapshotId || r.rawStatus !== 404 ||
+         !isInstant(r.closedAt) || typeof r.expiryReason !== "string" || !r.expiryReason.trim() ||
+         typeof r.expiryEvidence !== "string" || !r.expiryEvidence.trim()))
+      throw new BrightDataError("INVALID_EXPIRED_404_EVIDENCE");
+    if (r.recoveryReceipt !== undefined) {
+      const receipt = r.recoveryReceipt;
+      if (r.state !== "complete" || receipt?.schemaVersion !== 1 ||
+          !isInstant(receipt.checkedAt) || receipt.returnedCount !== r.recordCount ||
+          !Array.isArray(receipt.items) || receipt.items.length > r.limit ||
+          receipt.items.some(item => item?.platform !== "tiktok" || item.artistId !== r.artistId ||
+            item.acquisitionMethod !== "third-party-api" || item.thirdPartyEvidence?.snapshotId !== r.snapshotId))
+        throw new BrightDataError("INVALID_RECOVERY_RECEIPT");
+    }
     slots.add(slot);
     totals.set(r.month, (totals.get(r.month) ?? 0) + r.limit);
   }
@@ -143,7 +175,7 @@ export function checkPermissionAndBudget(
   const fingerprint = createHash("sha256").update(p.accountRef).digest("hex");
   if (ledger.accountFingerprint && ledger.accountFingerprint !== fingerprint)
     throw new BrightDataError("BUDGET_ACCOUNT_MISMATCH");
-  if (ledger.reservations.some((r) => r.state === "reserved"))
+  if (ledger.reservations.some(isPendingReservation))
     throw new BrightDataError("UNRESOLVED_PROVIDER_JOB");
   if (
     context.mode === "probe" &&
@@ -276,7 +308,7 @@ function checkScopedFreeOnly(p, ledger, now, requested, context) {
   const fingerprint = createHash("sha256").update(p.accountRef).digest("hex");
   if (ledger.accountFingerprint && ledger.accountFingerprint !== fingerprint)
     throw new BrightDataError("BUDGET_ACCOUNT_MISMATCH");
-  if (ledger.reservations.some((r) => r.state === "reserved"))
+  if (ledger.reservations.some(isPendingReservation))
     throw new BrightDataError("UNRESOLVED_PROVIDER_JOB");
   if (
     a.scope === "itzy-probe-once" &&

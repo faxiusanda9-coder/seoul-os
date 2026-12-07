@@ -324,7 +324,7 @@
   "media.loadEmbed": "在站内播放",
   "media.closeEmbed": "关闭播放器",
   "media.embedHelp": "播放器由原平台提供，请点击播放器中的播放按钮开始。",
-  "media.embedFailed": "站内播放暂不可用，原视频可能仍可访问。",
+  "media.embedFailed": "官方嵌入暂不可用，可查看内容信息或前往原平台。",
   "media.openOriginal": "打开原始内容",
   "media.evidence": "来源与核验记录",
   "media.evidenceLink": "查看核验依据",
@@ -370,7 +370,7 @@
   "media.loadPost": "在站内查看",
   "media.postHelp": "帖子由 Instagram 官方嵌入呈现。",
   "media.sourceUnavailable": "原始内容已确认不可访问；核验依据见下方来源记录。",
-  "media.embedShellReady": "官方嵌入已加载，播放能力尚未确认。若仅显示封面或无法播放，请打开原始内容。",
+  "media.embedShellReady": "嵌入窗口已打开，播放能力尚未确认。若内容未显示或无法播放，请前往原平台查看。",
   "media.retryEmbed": "重试播放器",
   "discovery.library": "官方内容库",
   "discovery.libraryMeaning": "内容来自已核实的官方账号。自动发现状态见下方，人工清单保留独立核验记录。",
@@ -407,5 +407,8 @@
   "brightdata.reason": "暂停或失败原因",
   "brightdata.content": "Bright Data 第三方获取 · 作者匹配",
   "brightdata.evidence": "第三方视频 ID：{id} · 作者：@{author}；不是 TikTok 官方 API 授权数据。",
-  "brightdata.outOfScope": "本轮未纳入自动采集，仍保留已有内容与人工入口。"
+  "brightdata.outOfScope": "本轮未纳入自动采集，仍保留已有内容与人工入口。",
+  "media.embedPlaying": "官方播放器已开始播放。",
+  "media.coverUnavailable": "暂无可长期使用的封面 · 可前往原平台查看",
+  "media.invalidSource": "原始链接格式无效，暂时无法嵌入。"
 }

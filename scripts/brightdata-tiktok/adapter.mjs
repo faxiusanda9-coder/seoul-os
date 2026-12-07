@@ -9,6 +9,7 @@ import {
   safeHttps,
 } from "../../data/schemas/social.schema.ts";
 import { BrightDataError } from "./budget.mjs";
+import { pollExistingSnapshot, PipelineError } from "../brightdata-pipeline.mjs";
 
 const origin = "https://api.brightdata.com";
 const snapshotId = (value) =>
@@ -201,6 +202,22 @@ export async function collectProfile(
       await sleep(Math.min(5000, Math.max(1, deadline - Date.now())));
   }
   throw new BrightDataError("BRIGHTDATA_JOB_TIMEOUT");
+}
+// Resume only the known provider job. No path in this function creates a job.
+export async function resumeProfile(account, {
+  snapshotId: id, limit = 8, token, fetcher = fetch, sleep, maxPolls,
+  onTerminal = async () => {},
+} = {}) {
+  triggerRequest(account, limit); // Reuse verified target validation, without sending it.
+  try {
+    return await pollExistingSnapshot({
+      snapshotId: id, datasetId: BRIGHTDATA_DATASET, limit, sleep, maxPolls,
+      request: (path) => providerJson(path, { token, fetcher }), onTerminal,
+    });
+  } catch (error) {
+    if (error instanceof PipelineError) throw new BrightDataError(error.code);
+    throw error;
+  }
 }
 export function normalizeRows(
   rows,

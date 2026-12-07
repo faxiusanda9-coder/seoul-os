@@ -295,7 +295,7 @@ test("reconciliation records actual credit and balance changes and preserves unk
 test("reconcile workflow excludes Bright Data secrets, budget writes and deployment", async () => {
   const w = await readFile(".github/workflows/brightdata-tiktok.yml", "utf8");
   assert.match(w, /default: plan/);
-  assert.match(w, /mode != 'plan' && steps.launch.outputs.mode != 'reconcile'/);
+  assert.match(w, /mode == 'probe' \|\| steps.launch.outputs.mode == 'sync'/);
   const block = w.slice(
     w.indexOf("- name: Download previous"),
     w.indexOf("- name: Upload sanitized"),

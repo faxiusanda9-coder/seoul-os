@@ -430,7 +430,7 @@ test("workflow removes all PR live triggers, gates secret-bearing steps and publ
   );
   assert.match(
     collect,
-    /if: steps.launch.outputs.execute == 'true' && steps.launch.outputs.mode != 'plan'/,
+    /if: steps.launch.outputs.execute == 'true' && \(steps.launch.outputs.mode == 'probe' \|\| steps.launch.outputs.mode == 'sync'\)/,
   );
   assert.match(collect, /--artist=itzy --limit=1/);
   assert.match(collect, /--persist-git/);

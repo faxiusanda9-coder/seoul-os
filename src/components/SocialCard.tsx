@@ -8,162 +8,100 @@ import { useArchive } from "../store/ArchiveContext";
 import { useI18n } from "../locales/i18n";
 import { artistById } from "../data/artists";
 import { useSocial } from "../store/SocialContext";
-declare global {
-  interface Window {
-    instgrm?: { Embeds: { process: () => void } };
-  }
-}
-let instagramScript: Promise<void> | null = null;
-function loadInstagram() {
-  if (typeof window.instgrm?.Embeds?.process === "function")
-    return Promise.resolve();
-  if (!instagramScript)
-    instagramScript = new Promise<void>((resolve, reject) => {
-      const script = document.createElement("script");
-      script.src = "https://www.instagram.com/embed.js";
-      script.async = true;
-      const timer = setTimeout(() => {
-        script.remove();
-        reject(Error("Embed timeout"));
-      }, 12000);
-      script.onload = () => {
-        clearTimeout(timer);
-        if (typeof window.instgrm?.Embeds?.process === "function") resolve();
-        else {
-          script.remove();
-          reject(Error("Instagram embed SDK unavailable"));
-        }
-      };
-      script.onerror = () => {
-        clearTimeout(timer);
-        script.remove();
-        reject(Error("Embed failed"));
-      };
-      document.body.appendChild(script);
-    }).catch((e) => {
-      instagramScript = null;
-      throw e;
-    });
-  return instagramScript;
-}
+import { officialEmbed } from "../utils/official-embed";
+import cachedMetadata from "../../data/social/embed-metadata.json";
+
 function OfficialEmbed({ item }: { item: SocialContent }) {
   const { t } = useI18n();
+  const embed = officialEmbed(item.platform, item.sourceUrl);
   const frame = useRef<HTMLIFrameElement>(null);
-  const container = useRef<HTMLDivElement>(null);
-  const [failed, setFailed] = useState(false);
-  const [ready, setReady] = useState(false);
-  const knownRestriction = ["restricted", "failed"].includes(
-    socialAvailability(item).embed,
-  );
+  const [state, setState] = useState<
+    "loading" | "loaded" | "ready" | "playing" | "unavailable"
+  >("loading");
+  const [frameLoaded, setFrameLoaded] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(() => {
-    let active = true;
-    setFailed(false);
-    setReady(false);
-    const timer = setTimeout(() => {
-      if (active) setFailed(true);
-    }, 15000);
-    if (item.platform === "instagram")
-      loadInstagram()
-        .then(() => {
-          if (active) window.instgrm?.Embeds.process();
-        })
-        .catch(() => {
-          if (active) setFailed(true);
-        });
+    timer.current = setTimeout(() => setState("unavailable"), 15000);
     const receive = (event: MessageEvent) => {
       if (
+        item.platform !== "tiktok" ||
         event.origin !== "https://www.tiktok.com" ||
         event.source !== frame.current?.contentWindow ||
         !event.data?.["x-tiktok-player"]
       )
         return;
-      if (event.data.type === "onPlayerReady") {
-        clearTimeout(timer);
-        setFailed(false);
-        setReady(true);
-      }
       if (
-        event.data.type === "onPlayerError" ||
-        event.data.type === "onError"
+        event.data.type === "onPlayerReady" ||
+        (event.data.type === "onStateChange" && event.data.value === 1)
       ) {
-        clearTimeout(timer);
-        setFailed(true);
+        if (timer.current) clearTimeout(timer.current);
+        setState(event.data.type === "onStateChange" ? "playing" : "ready");
+      }
+      if (["onPlayerError", "onError"].includes(event.data.type)) {
+        if (timer.current) clearTimeout(timer.current);
+        setState("unavailable");
       }
     };
     window.addEventListener("message", receive);
-    const observed = new Set<HTMLIFrameElement>();
-    const observeFrame = () => {
-      if (item.platform !== "instagram") return;
-      for (const embedded of container.current?.querySelectorAll("iframe") ??
-        []) {
-        if (observed.has(embedded)) continue;
-        observed.add(embedded);
-        embedded.addEventListener(
-          "load",
-          () => {
-            if (active) {
-              clearTimeout(timer);
-              setFailed(false);
-              setReady(true);
-            }
-          },
-          { once: true },
-        );
-        embedded.addEventListener(
-          "error",
-          () => {
-            if (active) setFailed(true);
-          },
-          { once: true },
-        );
-      }
-    };
-    const observer = new MutationObserver(observeFrame);
-    if (container.current)
-      observer.observe(container.current, { subtree: true, childList: true });
-    observeFrame();
     return () => {
-      active = false;
-      clearTimeout(timer);
-      observer.disconnect();
+      if (timer.current) clearTimeout(timer.current);
       window.removeEventListener("message", receive);
     };
-  }, [item]);
+  }, [item.platform]);
+  const unavailable = !embed || state === "unavailable";
   return (
-    <div ref={container} className={`official-embed embed-${item.platform}`}>
-      {item.platform === "tiktok" ? (
+    <div
+      className={"official-embed embed-" + item.platform}
+      data-state={unavailable ? "unavailable" : state}
+      data-frame-loaded={frameLoaded}
+    >
+      {embed && (
+        <a
+          className="text-link embed-fallback"
+          href={embed.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {t("media.openOriginal")} <ArrowUpRight size={16} />
+        </a>
+      )}
+      {embed && (
         <iframe
           ref={frame}
-          src={`${item.embedUrl}?controls=1&description=1&music_info=1&autoplay=0`}
-          title={`TikTok · ${item.title ?? item.id}`}
-          allow="fullscreen; encrypted-media"
+          src={embed.embedUrl}
+          title={
+            (item.platform === "tiktok" ? "TikTok" : "Instagram") +
+            " · " +
+            (item.title ?? item.id)
+          }
+          allow="fullscreen; encrypted-media; picture-in-picture"
           allowFullScreen
-          onError={() => setFailed(true)}
+          onLoad={() => {
+            setFrameLoaded(true);
+            // A cross-origin load event proves neither a successful HTTP status
+            // nor playback. TikTok supplies a separate player-ready message.
+            if (item.platform === "instagram") {
+              if (timer.current) clearTimeout(timer.current);
+              setState("loaded");
+            }
+          }}
+          onError={() => {
+            if (timer.current) clearTimeout(timer.current);
+            setState("unavailable");
+          }}
         />
-      ) : (
-        <blockquote
-          className="instagram-media"
-          data-instgrm-permalink={item.sourceUrl}
-          data-instgrm-version="14"
-        >
-          <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">
-            {t("media.openOriginal")}
-          </a>
-        </blockquote>
       )}
       <p className="tiny-note" role="status">
         {t(
-          failed ||
-            (knownRestriction && item.platform === "instagram") ||
-            (knownRestriction && !ready)
+          unavailable
             ? "media.embedFailed"
-            : ready
-              ? item.contentType === "post"
-                ? "media.postHelp"
-                : item.platform === "instagram"
+            : state === "playing"
+              ? "media.embedPlaying"
+              : state === "ready"
+                ? "media.embedHelp"
+                : state === "loaded"
                   ? "media.embedShellReady"
-                  : "media.embedHelp"
-              : "media.embedLoading",
+                  : "media.embedLoading",
         )}
       </p>
     </div>
@@ -176,9 +114,19 @@ export function SocialCard({ item }: { item: SocialContent }) {
   const loaded = activePlayerId === item.id;
   const [attempt, setAttempt] = useState(0);
   const availability = socialAvailability(item);
+  const embed = officialEmbed(item.platform, item.sourceUrl);
+  const metadata = cachedMetadata.items.find(
+    (entry) =>
+      entry.id === item.id &&
+      entry.platform === item.platform &&
+      entry.sourceUrl === embed?.sourceUrl,
+  );
+  const description = item.description ?? metadata?.description;
+  const author = item.officialAccountUrl.split("/").filter(Boolean).at(-1);
   useEffect(() => () => closePlayer(item.id), [item.id, closePlayer]);
   const label =
     item.title ??
+    description?.split("\n")[0]?.slice(0, 160) ??
     t(
       item.contentType === "reels"
         ? "media.reel"
@@ -212,6 +160,10 @@ export function SocialCard({ item }: { item: SocialContent }) {
         </button>
       </div>
       <h3>{label}</h3>
+      <p className="tiny-note social-author">@{author?.replace(/^@/, "")}</p>
+      <div className="social-cover-placeholder">
+        <span>{t("media.coverUnavailable")}</span>
+      </div>
       <p className="social-type-label">
         {t(
           item.contentType === "reels"
@@ -231,7 +183,7 @@ export function SocialCard({ item }: { item: SocialContent }) {
               : "media.manual",
         )}
       </p>
-      {item.description && <p>{item.description}</p>}
+      {description && <p>{description}</p>}
       <p className="tiny-note">
         {item.publishedAt
           ? new Intl.DateTimeFormat(locale, {
@@ -241,7 +193,7 @@ export function SocialCard({ item }: { item: SocialContent }) {
             }).format(new Date(item.publishedAt)) + " · UTC+8"
           : t("media.unknownDate")}
       </p>
-      {availability.source !== "unavailable" ? (
+      {availability.source !== "unavailable" && embed ? (
         loaded ? (
           <OfficialEmbed key={attempt} item={item} />
         ) : (
@@ -269,7 +221,9 @@ export function SocialCard({ item }: { item: SocialContent }) {
           </div>
         )
       ) : (
-        <p role="status">{t("media.sourceUnavailable")}</p>
+        <p role="status">
+          {t(!embed ? "media.invalidSource" : "media.sourceUnavailable")}
+        </p>
       )}
       {loaded && (
         <div className="official-source-actions">
@@ -290,14 +244,16 @@ export function SocialCard({ item }: { item: SocialContent }) {
         </div>
       )}
       <div className="official-source-actions">
-        <a
-          className="text-link"
-          href={item.sourceUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {t("media.openOriginal")} <ArrowUpRight size={16} />
-        </a>
+        {embed && (
+          <a
+            className="text-link"
+            href={embed.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t("media.openOriginal")} <ArrowUpRight size={16} />
+          </a>
+        )}
         <a
           className="text-link"
           href={item.officialAccountUrl}

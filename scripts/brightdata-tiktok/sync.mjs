@@ -23,6 +23,7 @@ import {
   checkPermissionAndBudget,
   reserve,
   checkSlot,
+  isPendingReservation,
 } from "./budget.mjs";
 import {
   triggerRequest,
@@ -33,6 +34,7 @@ import {
 } from "./adapter.mjs";
 import { gitBudgetStore } from "./budget-store.mjs";
 import { emptyRunSummary } from "./launch.mjs";
+import { recoverReservations } from "./resume.mjs";
 
 export function emptyBrightDataStatus(accounts) {
   return {
@@ -134,7 +136,7 @@ export async function syncBrightData({
       used = reservedThisMonth(ledger, month),
       remaining = BRIGHTDATA_MONTHLY_LIMIT - used,
       requested = targets.length * limit,
-      unresolved = ledger.reservations.filter((r) => r.state === "reserved");
+      unresolved = ledger.reservations.filter(isPendingReservation);
     const reason = unresolved.length
       ? "UNRESOLVED_PROVIDER_JOB"
       : remaining < requested
@@ -221,6 +223,35 @@ export async function syncBrightData({
         ? await budgetStore.load(ledger)
         : await readJson(ledgerFile),
     );
+    let contentChanged = false;
+    if (mode === "sync" && env.BRIGHT_DATA_API_KEY &&
+        env.BRIGHTDATA_TIKTOK_ENABLED === "true" &&
+        ledger.reservations.some(isPendingReservation)) {
+      summary.recovery = await recoverReservations({
+        ledger, accounts, token: env.BRIGHT_DATA_API_KEY, apply: true,
+        persist: async () => {
+          if (budgetStore) await budgetStore.save(ledger);
+          await atomicJson(ledgerFile, ledger);
+          if (persistBudget) await persistBudget();
+        }, clock, sleep, maxPolls,
+        fetcher: async (url, options) => {
+          summary.requests++;
+          summary.liveValidation.requestSent = true;
+          return fetcher(url, options);
+        },
+      });
+    }
+    if (mode === "sync") {
+      for (const reservation of ledger.reservations) {
+        if (!reservation.recoveryReceipt) continue;
+        const recovered = reservation.recoveryReceipt.items;
+        if (!parseSocialSnapshot({ schemaVersion: 1, platform: "tiktok", items: recovered }, "tiktok", accounts))
+          throw new BrightDataError("INVALID_RECOVERED_INDEX");
+        const merged = mergeBrightData(snapshot, recovered, { onlyNew: true });
+        snapshot = merged.snapshot;
+        contentChanged ||= merged.newCount > 0 || merged.updatedCount > 0;
+      }
+    }
     const runSlot = checkSlot(now, mode, slot);
     const unreserved = targets.filter(
       (a) =>
@@ -229,8 +260,7 @@ export async function syncBrightData({
         ),
     );
     let permission,
-      stop = null,
-      contentChanged = false;
+      stop = null;
     try {
       permission = checkPermissionAndBudget(
         env,

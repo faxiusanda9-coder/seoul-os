@@ -65,11 +65,7 @@ const frameCount = async (n) => {
     n,
   );
 };
-const igScript = `window.instgrm={Embeds:{process(){document.querySelectorAll('blockquote.instagram-media').forEach(b=>{const f=document.createElement('iframe');f.src=b.dataset.instgrmPermalink+'embed/';f.title='Instagram official embed test fixture';f.style.width='100%';f.style.height='420px';b.replaceWith(f);});}}};`;
 try {
-  await page.route("https://www.instagram.com/embed.js", (r) =>
-    r.fulfill({ contentType: "text/javascript", body: igScript }),
-  );
   await page.route("https://www.instagram.com/**/embed/**", (r) =>
     r.fulfill({
       contentType: "text/html",
@@ -117,7 +113,7 @@ try {
   await play(igVideos[0]);
   await frameCount(1);
   await card(igVideos[0].id)
-    .getByText("官方嵌入已加载，播放能力尚未确认", { exact: false })
+    .getByText("嵌入窗口已打开，播放能力尚未确认", { exact: false })
     .waitFor();
   assert.equal(
     await card(igVideos[0].id)
@@ -174,11 +170,14 @@ try {
     .waitFor();
   await frame.getByRole("button", { name: "Error", exact: true }).click();
   await card(ttVideos[0].id)
-    .getByText("站内播放暂不可用，原视频可能仍可访问。", { exact: true })
+    .getByText("官方嵌入暂不可用，可查看内容信息或前往原平台。", {
+      exact: true,
+    })
     .waitFor();
   assert.ok(
     await card(ttVideos[0].id)
       .getByRole("link", { name: "打开原始内容", exact: false })
+      .last()
       .isVisible(),
   );
   for (const width of [375, 390, 412]) {
@@ -197,7 +196,9 @@ try {
   );
   await page
     .getByRole("button", { name: "Instagram Reels / 帖子", exact: true })
-    .click();
+    .focus();
+  await page.keyboard.press("Enter");
+  await page.waitForURL(/platform=instagram/);
   await frameCount(0);
   await page.goto(`${site}#/archive`, { waitUntil: "networkidle" });
   await page.waitForSelector("[data-content-id]");
@@ -310,7 +311,7 @@ try {
     });
   await frameCount(1);
   await target
-    .getByText("站内播放暂不可用，原视频可能仍可访问。", { exact: true })
+    .getByText("嵌入窗口已打开，播放能力尚未确认", { exact: false })
     .waitFor();
   for (let n = 0; n < 2; n++) {
     await target
@@ -340,45 +341,54 @@ try {
   await play(itzy[2]);
   await frameCount(1);
   await card(itzy[2].id)
-    .getByText("官方嵌入已加载，播放能力尚未确认", { exact: false })
+    .getByText("嵌入窗口已打开，播放能力尚未确认", { exact: false })
     .waitFor();
   checks.push(
     "ITZY restricted embed can be attempted/retried; source unavailable blocked; unknown legacy accepted; duplicate clicks, mobile widths, evidence links",
   );
   await page.unroute("**/data/social/instagram/items.json");
-  await page.unroute("https://www.instagram.com/embed.js");
-  let sdkFailed = true;
-  await page.route("https://www.instagram.com/embed.js", (r) =>
-    r.fulfill(
-      sdkFailed
-        ? { status: 503, body: "unavailable" }
-        : { contentType: "text/javascript", body: igScript },
-    ),
+  await page.unroute("https://www.instagram.com/**/embed/**");
+  let blocked = true;
+  await page.route("https://www.instagram.com/**/embed/**", (route) =>
+    route.fulfill({
+      status: blocked ? 403 : 200,
+      contentType: "text/html",
+      body: blocked ? "Embedding disabled" : "Official shell fixture",
+    }),
   );
   await goto();
-  await page.reload({ waitUntil: "networkidle" });
   await play(igVideos[0]);
-  await card(igVideos[0].id)
-    .getByText("站内播放暂不可用，原视频可能仍可访问。", { exact: true })
-    .waitFor();
-  assert.ok(
-    await card(igVideos[0].id)
-      .getByRole("link", { name: "打开原始内容", exact: false })
-      .last()
-      .isVisible(),
-  );
-  checks.push("Instagram script HTTP 503 keeps usable card and original link");
-  sdkFailed = false;
-  await card(igVideos[0].id)
-    .getByRole("button", { name: "重试播放器", exact: true })
-    .focus();
-  await page.keyboard.press("Enter");
   await frameCount(1);
-  await card(igVideos[0].id)
-    .getByText("官方嵌入已加载，播放能力尚未确认", { exact: false })
+  const fallbackCard = card(igVideos[0].id);
+  await fallbackCard
+    .getByRole("link", { name: "打开原始内容", exact: false })
+    .last()
+    .waitFor();
+  assert.ok(await fallbackCard.locator("h3").isVisible());
+  assert.ok(await fallbackCard.locator(".social-author").isVisible());
+  assert.ok(
+    await fallbackCard.locator(".social-cover-placeholder").isVisible(),
+  );
+  assert.equal(await fallbackCard.locator("video").count(), 0);
+  assert.equal(
+    await fallbackCard
+      .getByText("官方播放器已开始播放。", { exact: true })
+      .count(),
+    0,
+  );
+  checks.push(
+    "Instagram HTTP 403 preserves metadata, cover placeholder and safe original link; cross-origin load never proves playback",
+  );
+  blocked = false;
+  await fallbackCard
+    .getByRole("button", { name: "重试播放器", exact: true })
+    .click();
+  await frameCount(1);
+  await fallbackCard
+    .getByText("嵌入窗口已打开，播放能力尚未确认", { exact: false })
     .waitFor();
   checks.push(
-    "failed Instagram SDK retries successfully without duplicate frames; shell success is never labelled video playback",
+    "Instagram iframe retry succeeds without SDK or duplicate frames",
   );
   await page.route("**/data/social/tiktok/items.json", (r) =>
     r.fulfill({ status: 503, body: "unavailable" }),

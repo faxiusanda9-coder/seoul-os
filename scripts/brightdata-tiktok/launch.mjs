@@ -46,10 +46,14 @@ export function selectLaunch({
   if (!["schedule", "workflow_dispatch"].includes(event))
     return stopped("plan", "UNSUPPORTED_EVENT", "此事件不能启动采集。");
   const mode = event === "schedule" ? "sync" : requestedMode;
-  if (!["plan", "probe", "sync", "reconcile"].includes(mode))
+  if (!["plan", "probe", "sync", "reconcile", "resume", "acceptance"].includes(mode))
     return stopped("plan", "INVALID_MODE", "未知运行模式，未执行采集。");
   if (mode === "plan")
     return { execute: true, mode, reason: null, message: "仅生成离线计划。" };
+  if (mode === "resume")
+    return { execute: true, mode, reason: null, message: "只读查询共享账本中的已有任务，不触发采集、不修改账本或发布。" };
+  if (mode === "acceptance")
+    return { execute: true, mode, reason: null, message: "按显式指令顺序执行验收门禁；前两关禁止触发采集。" };
   if (!defaultBranch || ref !== `refs/heads/${defaultBranch}`)
     return stopped(mode, "DEFAULT_BRANCH_REQUIRED", "真实采集仅允许默认分支。");
   if (mode === "reconcile")

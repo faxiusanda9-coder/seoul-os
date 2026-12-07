@@ -88,7 +88,7 @@ npm run calendar:pilot:youtube -- --channel=twice
 
 - `data/social/accounts.json` 记录 14 个 Instagram、8 个 TikTok 官方账号及逐条证据。其他 TikTok 账号保持待核验，不推测用户名。
 - Phase 3.1 实际清单：Instagram 78 条（47 视频、31 图片／轮播帖子），TikTok 35 条单条视频。18 条 Instagram 视频真实站内播放、29 条标记受限、31 条帖子确认站内显示；TikTok 35 条真实站内播放。Instagram 默认显示全部内容，可筛选视频／帖子。官方账号预览位于单条库下方，不计入清单；未确认的标题、缩略图、发布时间留空。
-- 视频播放器和 Instagram 官方 `embed.js`、TikTok 官方账号 `embed.js` 均需主动同意后加载。单条 TikTok 使用官方 `/player/v1/<id>`。失败时保留外链。Instagram/TikTok 收藏沿用 Archive 的 `Watch Later`，只存稳定 ID、艺人、分类，不缓存社交视频或全文。
+- 单条视频需主动同意后加载官方 iframe：TikTok 使用 `/player/v1/<id>`，Instagram 使用 `/reel/<shortcode>/embed/` 或 `/p/<shortcode>/embed/`，不再依赖单条 Instagram `embed.js` 或已采集的 MP4 直链。TikTok 官方账号预览仍使用官方脚本。加载失败时保留元数据和安全外链；没有稳定封面时明确显示占位。Instagram/TikTok 收藏沿用 Archive 的 `Watch Later`，只存稳定 ID、艺人、分类，不缓存社交视频。
 - `data/status/{youtube,instagram,tiktok}.json` 区分 `lastAttemptAt`、`lastSuccessAt`、`lastContentChangeAt`、本次新增/更新、条数及失败来源。YouTube 用 `mode=api`；社交平台当前用 `mode=manual-validation`，成功只意味着本地清单校验，不代表访问原平台或发现新内容。没有历史检查记录时显示“暂无记录”，不伪填历史成功时间。
 - Phase 3.2 的 `.github/workflows/social-sync.yml` 计划在北京时间 08:00、12:00、20:00 读取有条件授权的官方 API，并单独校验本地清单。`data/status/social-discovery.json` 记录真实远程发现状态；目前均为 not-configured。`freshness.yml` 在 09:45、13:45、21:45 检查应完成的自动发现窗口，本地清单校验仍单独监控。原 YouTube 三次计划、Calendar 两次计划保留；配置已合并，但真正发现内容仍须平台授权。
 

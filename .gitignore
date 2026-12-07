@@ -10,3 +10,7 @@ dist
 /test-results/
 /data/calendar/ticketmaster-candidates.json
 /data/usage/*.lock
+/jobs-state.json
+/jobs-state.json.*
+/scraped-results.json
+/scraped-results.json.*
