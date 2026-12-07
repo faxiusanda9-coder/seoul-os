@@ -300,6 +300,34 @@
           "platform": "instagram"
         }
       ]
+    },
+    {
+      "id": "8d46b22e-d45b-4faf-9097-ab3bd3b10f81",
+      "artistId": "twice",
+      "slot": "2026-12-07T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxd60bv4ojnjwvg8z",
+      "recordCount": 8,
+      "createdAt": "2026-12-07T11:06:18.832Z",
+      "completedAt": "2026-12-07T11:11:24.179Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
+    },
+    {
+      "id": "ec84805a-c14c-4fb7-919e-b284b34e99b9",
+      "artistId": "stray-kids",
+      "slot": "2026-12-07T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxd66vyu1mki7so45i",
+      "recordCount": 8,
+      "createdAt": "2026-12-07T11:11:25.339Z",
+      "completedAt": "2026-12-07T11:14:35.547Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
