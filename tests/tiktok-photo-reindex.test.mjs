@@ -23,7 +23,7 @@ const row = (id, type = "video") => ({
   post_type: type,
 });
 test("known photo posts are filtered after identity validation; missing types and forged authors remain fatal", () => {
-  const photo = row("7710000000000000001", "image"),
+    const photo = row("7710000000000000001", "images"),
     video = row("7710000000000000002");
   assert.throws(
     () => normalizeRows([photo], account, { snapshotId, now }),
