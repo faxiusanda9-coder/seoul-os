@@ -1263,11 +1263,11 @@
       "slot": "2026-12-08T00:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxe0ao5n2hbjt1tqnc",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-08T01:14:09.417Z",
-      "completedAt": null,
+      "completedAt": "2026-12-08T01:17:16.236Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
