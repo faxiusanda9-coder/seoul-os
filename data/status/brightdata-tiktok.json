@@ -6,85 +6,85 @@
   "budget": {
     "month": "2026-12",
     "recordLimit": 4000,
-    "reservedRecords": 220,
+    "reservedRecords": 222,
     "deliveredRecords": 213,
-    "remainingRecords": 3780,
+    "remainingRecords": null,
     "paidSpendLimitUsd": 0,
     "paidSpendUsd": null,
-    "confirmationValidUntil": "2027-01-01T00:00:00.000Z"
+    "confirmationValidUntil": null
   },
   "sources": [
     {
       "artistId": "twice",
       "accountUrl": "https://www.tiktok.com/@twice_tiktok_official/",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-08T01:14:09.417Z",
+      "state": "blocked",
+      "lastAttemptAt": "2026-12-08T23:05:22.714Z",
       "lastSuccessAt": "2026-12-08T01:17:16.236Z",
       "lastContentChangeAt": "2026-12-07T11:11:24.179Z",
-      "newCount": 0,
-      "updatedCount": 0,
-      "returnedCount": 8,
-      "error": null
+      "newCount": null,
+      "updatedCount": null,
+      "returnedCount": null,
+      "error": "UNRESOLVED_PROVIDER_JOB"
     },
     {
       "artistId": "stray-kids",
       "accountUrl": "https://www.tiktok.com/@jypestraykids/",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-08T01:17:18.128Z",
+      "state": "blocked",
+      "lastAttemptAt": "2026-12-08T23:05:22.714Z",
       "lastSuccessAt": "2026-12-08T01:24:02.708Z",
       "lastContentChangeAt": "2026-12-07T14:11:29.663Z",
-      "newCount": 0,
-      "updatedCount": 0,
-      "returnedCount": 8,
-      "error": null
+      "newCount": null,
+      "updatedCount": null,
+      "returnedCount": null,
+      "error": "UNRESOLVED_PROVIDER_JOB"
     },
     {
       "artistId": "nmixx",
       "accountUrl": "https://www.tiktok.com/@nmixx_official/",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-08T01:24:04.351Z",
+      "state": "blocked",
+      "lastAttemptAt": "2026-12-08T23:05:22.714Z",
       "lastSuccessAt": "2026-12-08T01:31:04.516Z",
       "lastContentChangeAt": "2026-12-07T14:13:19.945Z",
-      "newCount": 0,
-      "updatedCount": 0,
-      "returnedCount": 8,
-      "error": null
+      "newCount": null,
+      "updatedCount": null,
+      "returnedCount": null,
+      "error": "UNRESOLVED_PROVIDER_JOB"
     },
     {
       "artistId": "itzy",
       "accountUrl": "https://www.tiktok.com/@itzyofficial/",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-08T01:34:50.655Z",
+      "state": "blocked",
+      "lastAttemptAt": "2026-12-08T23:05:22.714Z",
       "lastSuccessAt": "2026-12-08T01:54:50.602Z",
       "lastContentChangeAt": "2026-12-07T14:19:33.257Z",
-      "newCount": 0,
-      "updatedCount": 0,
-      "returnedCount": 8,
-      "error": null
+      "newCount": null,
+      "updatedCount": null,
+      "returnedCount": null,
+      "error": "UNRESOLVED_PROVIDER_JOB"
     },
     {
       "artistId": "niziu",
       "accountUrl": "https://www.tiktok.com/@niziu_official/",
-      "state": "failed",
-      "lastAttemptAt": "2026-12-08T01:54:52.257Z",
+      "state": "blocked",
+      "lastAttemptAt": "2026-12-08T23:05:22.714Z",
       "lastSuccessAt": "2026-12-08T02:04:54.670Z",
       "lastContentChangeAt": "2026-12-07T14:22:52.052Z",
-      "newCount": 0,
-      "updatedCount": 0,
-      "returnedCount": 8,
-      "error": "BRIGHTDATA_PARTIAL_RESULT"
+      "newCount": null,
+      "updatedCount": null,
+      "returnedCount": null,
+      "error": "UNRESOLVED_PROVIDER_JOB"
     },
     {
       "artistId": "nexz",
       "accountUrl": "https://www.tiktok.com/@nexz_official/",
-      "state": "ok",
-      "lastAttemptAt": "2026-12-08T01:31:06.173Z",
+      "state": "blocked",
+      "lastAttemptAt": "2026-12-08T23:05:22.714Z",
       "lastSuccessAt": "2026-12-08T01:34:48.996Z",
       "lastContentChangeAt": "2026-12-07T14:15:52.043Z",
-      "newCount": 0,
-      "updatedCount": 0,
-      "returnedCount": 8,
-      "error": null
+      "newCount": null,
+      "updatedCount": null,
+      "returnedCount": null,
+      "error": "UNRESOLVED_PROVIDER_JOB"
     }
   ]
 }
