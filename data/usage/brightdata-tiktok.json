@@ -1340,6 +1340,41 @@
       "completedAt": "2026-12-08T02:04:54.670Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "instagram-reels:2026-12-08:twice",
+      "artistId": "twice",
+      "platform": "instagram",
+      "datasetId": "gd_lyclm20il4r5helnj",
+      "taskType": "ins_reels",
+      "inputUrl": "https://www.instagram.com/twicetagram/reels/",
+      "slot": "instagram-reels:2026-12-08",
+      "month": "2026-12",
+      "limit": 2,
+      "state": "reserved",
+      "status": "running",
+      "snapshotId": "sd_mxenlvzn1ql9ruajct",
+      "recordCount": null,
+      "createdAt": "2026-12-08T12:06:42.408Z",
+      "completedAt": null,
+      "purpose": "instagram-free-refresh",
+      "creditLimit": 2,
+      "maxPostRequests": 1,
+      "authorizationSource": "explicit-user-free-refresh-2026-12-07",
+      "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/48056220347",
+      "billingVerified": false,
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-08T12:06:44.082Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-08T12:06:46.127Z"
+        }
+      ],
+      "lastError": "PROVIDER_NETWORK_OR_TIMEOUT"
     }
   ],
   "acceptance": {
@@ -7815,6 +7850,32 @@
           }
         ],
         "settledAt": "2026-12-07T13:50:30.809Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-08:twice",
+        "artistId": "twice",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/twicetagram/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-08:twice",
+        "snapshotId": "sd_mxenlvzn1ql9ruajct",
+        "createdAt": "2026-12-08T12:06:44.082Z",
+        "status": "running",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-08T12:06:44.082Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-08T12:06:46.127Z"
+          }
+        ],
+        "lastError": "PROVIDER_NETWORK_OR_TIMEOUT"
       }
     ]
   }
