@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-06T20:02:12.758Z",
+  "fetchedAt": "2026-12-08T01:33:30.551Z",
   "items": [
+    {
+      "id": "yt-byZLbbidFQc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "byZLbbidFQc",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "“Jolly Jolly”with #ハリセンボン #近藤春菜 さん🎄😆 #RIKU #NINA #NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/byZLbbidFQc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/byZLbbidFQc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/byZLbbidFQc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/byZLbbidFQc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/byZLbbidFQc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/byZLbbidFQc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-07T11:00:22.000Z",
+      "url": "https://www.youtube.com/watch?v=byZLbbidFQc",
+      "fetchedAt": "2026-12-08T01:33:30.551Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T01:33:30.551Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-8PDqZDKk5b0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "8PDqZDKk5b0",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "\"Jolly Jolly\" Winter Outfit🧣#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/8PDqZDKk5b0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-07T09:00:18.000Z",
+      "url": "https://www.youtube.com/watch?v=8PDqZDKk5b0",
+      "fetchedAt": "2026-12-08T01:33:30.551Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T01:33:30.551Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-9mFE9lEWxr8",
       "source": {
@@ -2929,126 +3049,6 @@
       "fetchedAt": "2026-11-26T21:07:30.028Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-26T21:07:30.028Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-gFumTvZHtwA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "gFumTvZHtwA",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "♥️( ᴗ ̫ ᴗ ).｡oO( ｼﾞｮﾘｼﾞｮﾘｯ )🤍#AYAKA #MAYUKA#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/gFumTvZHtwA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/gFumTvZHtwA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/gFumTvZHtwA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/gFumTvZHtwA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/gFumTvZHtwA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/gFumTvZHtwA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T08:00:00.000Z",
-      "url": "https://www.youtube.com/watch?v=gFumTvZHtwA",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-OHWqxtA-jZU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "OHWqxtA-jZU",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "お昼休みにもJolly Jolly ᐠ( ᐢ ᵕ ᐢ )ᐟ #MIIHI #RIMA#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/OHWqxtA-jZU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/OHWqxtA-jZU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/OHWqxtA-jZU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/OHWqxtA-jZU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/OHWqxtA-jZU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/OHWqxtA-jZU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T03:00:14.000Z",
-      "url": "https://www.youtube.com/watch?v=OHWqxtA-jZU",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
       "type": "other",
       "category": "other",
       "classification": {

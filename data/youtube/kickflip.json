@@ -4,8 +4,189 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-06T20:02:12.758Z",
+  "fetchedAt": "2026-12-08T01:33:30.551Z",
   "items": [
+    {
+      "id": "yt-9kySClk8-X8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "9kySClk8-X8",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "gogo!",
+      "description": "#KickFlip #킥플립\n#케이주 #Keiju",
+      "thumbnail": "https://i.ytimg.com/vi/9kySClk8-X8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/9kySClk8-X8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/9kySClk8-X8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/9kySClk8-X8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/9kySClk8-X8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/9kySClk8-X8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-07T14:00:24.000Z",
+      "url": "https://www.youtube.com/watch?v=9kySClk8-X8",
+      "fetchedAt": "2026-12-08T01:33:30.551Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T01:33:30.551Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-Ozogr1vEfy0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "Ozogr1vEfy0",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "Twilight Glitch Remix 🌅",
+      "description": "#KickFlip #킥플립 \n#KickOffTheWall #TwilightGlitchRemix",
+      "thumbnail": "https://i.ytimg.com/vi/Ozogr1vEfy0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/Ozogr1vEfy0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/Ozogr1vEfy0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/Ozogr1vEfy0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/Ozogr1vEfy0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/Ozogr1vEfy0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-07T10:00:00.000Z",
+      "url": "https://www.youtube.com/watch?v=Ozogr1vEfy0",
+      "fetchedAt": "2026-12-08T01:33:30.551Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T01:33:30.551Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-2CjG50CEJ6k",
+      "source": {
+        "platform": "youtube",
+        "videoId": "2CjG50CEJ6k",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "KickFlip(킥플립) 2026 AAA Dance Practice “Kick Off The Wall (Twilight Glitch Remix)”",
+      "description": "#KickFlip #킥플립\n#KickOffTheWall",
+      "thumbnail": "https://i.ytimg.com/vi/2CjG50CEJ6k/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-07T09:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=2CjG50CEJ6k",
+      "fetchedAt": "2026-12-08T01:33:30.551Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T01:33:30.551Z",
+      "type": "performance",
+      "category": "music",
+      "subcategory": "performance-video",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.91,
+        "ruleId": "music-performance"
+      }
+    },
     {
       "id": "yt-EbOFduBMM90",
       "source": {
@@ -2092,9 +2273,9 @@
       ],
       "publishedAt": "2026-11-22T11:00:24.000Z",
       "url": "https://www.youtube.com/watch?v=4Ld2Ttqvp04",
-      "fetchedAt": "2026-11-22T19:12:48.991Z",
+      "fetchedAt": "2026-12-08T01:33:30.551Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-22T19:12:48.991Z",
+      "lastValidatedAt": "2026-12-08T01:33:30.551Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2889,186 +3070,6 @@
       "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-02T20:43:45.604Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-9MZnkgkmHZk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9MZnkgkmHZk",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "민듀 and 민듀",
-      "description": "#Minje #Donghyeon\n#KickFlip #킥플립",
-      "thumbnail": "https://i.ytimg.com/vi/9MZnkgkmHZk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9MZnkgkmHZk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9MZnkgkmHZk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9MZnkgkmHZk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9MZnkgkmHZk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9MZnkgkmHZk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-16T14:00:30.000Z",
-      "url": "https://www.youtube.com/watch?v=9MZnkgkmHZk",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-h_ymlAJAirA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "h_ymlAJAirA",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "여름이 끝나가네요",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/h_ymlAJAirA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/h_ymlAJAirA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/h_ymlAJAirA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/h_ymlAJAirA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/h_ymlAJAirA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/h_ymlAJAirA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-16T11:00:42.000Z",
-      "url": "https://www.youtube.com/watch?v=h_ymlAJAirA",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-49QHvy6lYHQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "49QHvy6lYHQ",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "👖💙",
-      "description": "#KickFlip #킥플립\n#동현 #Donghyeon",
-      "thumbnail": "https://i.ytimg.com/vi/49QHvy6lYHQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/49QHvy6lYHQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/49QHvy6lYHQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/49QHvy6lYHQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/49QHvy6lYHQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/49QHvy6lYHQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-16T10:00:22.000Z",
-      "url": "https://www.youtube.com/watch?v=49QHvy6lYHQ",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
