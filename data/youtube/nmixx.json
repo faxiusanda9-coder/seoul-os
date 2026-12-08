@@ -4,8 +4,248 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-06T20:02:12.758Z",
+  "fetchedAt": "2026-12-08T15:15:52.190Z",
   "items": [
+    {
+      "id": "yt-GPuDPE-sL-M",
+      "source": {
+        "platform": "youtube",
+        "videoId": "GPuDPE-sL-M",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "봤니? shOOg shOOg shOOg 👀 #NMIXX #JIWOO #KYUJIN #OO #NMIXX_Winter_Special_Album",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/GPuDPE-sL-M/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/GPuDPE-sL-M/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/GPuDPE-sL-M/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/GPuDPE-sL-M/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/GPuDPE-sL-M/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/GPuDPE-sL-M/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-08T12:30:18.000Z",
+      "url": "https://www.youtube.com/watch?v=GPuDPE-sL-M",
+      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-VPaWCwHskRQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "VPaWCwHskRQ",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "0과 1의 미래가 보여? 👀 #NMIXX #SULLYOON #BAE #OO #NMIXX_Winter_Special_Album",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/VPaWCwHskRQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/VPaWCwHskRQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/VPaWCwHskRQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/VPaWCwHskRQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/VPaWCwHskRQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/VPaWCwHskRQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-08T12:00:37.000Z",
+      "url": "https://www.youtube.com/watch?v=VPaWCwHskRQ",
+      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-eiwmi7KmwHc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "eiwmi7KmwHc",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "현실같은 Dream은 이제 지겹지 않니? 👀 #NMIXX #LILY #HAEWON #OO  #NMIXX_Winter_Special_Album",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/eiwmi7KmwHc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/eiwmi7KmwHc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/eiwmi7KmwHc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/eiwmi7KmwHc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/eiwmi7KmwHc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/eiwmi7KmwHc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-08T11:30:30.000Z",
+      "url": "https://www.youtube.com/watch?v=eiwmi7KmwHc",
+      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-KUAytzNIIhg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "KUAytzNIIhg",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "O.O Reboot 👀 #NMIXX #엔믹스 #OO #NMIXX_WinterSpecialAlbum #NMIXX_Winter_Special_Album",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/KUAytzNIIhg/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/KUAytzNIIhg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/KUAytzNIIhg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/KUAytzNIIhg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/KUAytzNIIhg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/KUAytzNIIhg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-08T11:00:24.000Z",
+      "url": "https://www.youtube.com/watch?v=KUAytzNIIhg",
+      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-tduXcD9fXXI",
       "source": {
@@ -2817,247 +3057,6 @@
       ],
       "publishedAt": "2026-10-28T10:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=9p-NaJicJ0U",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-8VhblKF8o4M",
-      "source": {
-        "platform": "youtube",
-        "videoId": "8VhblKF8o4M",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "NMIXX(엔믹스) 6th EP \"Strange Muse\" MV Behind | Making MIXX",
-      "description": "NMIXX(엔믹스) 6th EP \"Strange Muse\" MV Behind | Making MIXX\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmix",
-      "thumbnail": "https://i.ytimg.com/vi/8VhblKF8o4M/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/8VhblKF8o4M/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/8VhblKF8o4M/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/8VhblKF8o4M/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/8VhblKF8o4M/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/8VhblKF8o4M/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-28T09:00:21.000Z",
-      "url": "https://www.youtube.com/watch?v=8VhblKF8o4M",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-mlAte5NfohQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "mlAte5NfohQ",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#에릭남 위한 긴 소원을 빌게 🎂 #NMIXX #LILY #긴소원_BirthdayWish",
-      "description": "#에릭남 위한 긴 소원을 빌게 🎂 #NMIXX #LILY #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_offi",
-      "thumbnail": "https://i.ytimg.com/vi/mlAte5NfohQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/mlAte5NfohQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/mlAte5NfohQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/mlAte5NfohQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/mlAte5NfohQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/mlAte5NfohQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-28T02:00:37.000Z",
-      "url": "https://www.youtube.com/watch?v=mlAte5NfohQ",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-rigIjD_DXAU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "rigIjD_DXAU",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#CHUU 위한 긴 소원을 빌게 ⒿⒿⓎⓊ♥ (📹 by #SULLYOON) #NMIXX #JIWOO #긴소원_BirthdayWish",
-      "description": "#CHUU 위한 긴 소원을 빌게 ⒿⒿⓎⓊ♥ (📹 by #SULLYOON) #NMIXX #JIWOO #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.i",
-      "thumbnail": "https://i.ytimg.com/vi/rigIjD_DXAU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/rigIjD_DXAU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/rigIjD_DXAU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/rigIjD_DXAU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/rigIjD_DXAU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/rigIjD_DXAU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-27T12:00:11.000Z",
-      "url": "https://www.youtube.com/watch?v=rigIjD_DXAU",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-w3qZOGMb9bc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "w3qZOGMb9bc",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#CHUU 위한 긴 소원을 빌게 😘ˏˋ°⁀♡  #NMIXX #SULLYOON #긴소원_BirthdayWish",
-      "description": "#CHUU 위한 긴 소원을 빌게 😘ˏˋ°⁀♡  #NMIXX #SULLYOON #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com",
-      "thumbnail": "https://i.ytimg.com/vi/w3qZOGMb9bc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/w3qZOGMb9bc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/w3qZOGMb9bc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/w3qZOGMb9bc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/w3qZOGMb9bc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/w3qZOGMb9bc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-27T11:30:17.000Z",
-      "url": "https://www.youtube.com/watch?v=w3qZOGMb9bc",
       "fetchedAt": "2026-12-06T06:31:39.390Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-06T06:31:39.390Z",

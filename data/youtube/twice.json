@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-08T01:33:30.551Z",
+  "fetchedAt": "2026-12-08T15:15:52.190Z",
   "items": [
+    {
+      "id": "yt--5LZGQNR_Ow",
+      "source": {
+        "platform": "youtube",
+        "videoId": "-5LZGQNR_Ow",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Yes, I am MOMO. Making Film",
+      "description": "Yes, I am MOMO. Making Film\n\nONLINE PRE-ORDER\n26.12.4 FRI 14:00 (KST) ~\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter): http://www.twitter.",
+      "thumbnail": "https://i.ytimg.com/vi/-5LZGQNR_Ow/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/-5LZGQNR_Ow/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/-5LZGQNR_Ow/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/-5LZGQNR_Ow/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/-5LZGQNR_Ow/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/-5LZGQNR_Ow/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-08T09:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=-5LZGQNR_Ow",
+      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-5a_5kV7OuqQ",
       "source": {
@@ -2517,9 +2578,9 @@
       ],
       "publishedAt": "2026-11-23T06:00:37.000Z",
       "url": "https://www.youtube.com/watch?v=uIR0WEbB-z8",
-      "fetchedAt": "2026-11-23T06:31:43.347Z",
+      "fetchedAt": "2026-12-08T15:15:52.190Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T06:31:43.347Z",
+      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2577,9 +2638,9 @@
       ],
       "publishedAt": "2026-11-23T05:00:20.000Z",
       "url": "https://www.youtube.com/watch?v=x5CR_pCtLdI",
-      "fetchedAt": "2026-11-23T06:31:43.347Z",
+      "fetchedAt": "2026-12-08T15:15:52.190Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T06:31:43.347Z",
+      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2937,66 +2998,6 @@
       ],
       "publishedAt": "2026-11-21T06:00:27.000Z",
       "url": "https://www.youtube.com/watch?v=PfO0qRdgGfw",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-W8aMWB6D5d0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "W8aMWB6D5d0",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "베베베베베베 베이비 엔젤🩵 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "베베베베베베 베이비 엔젤🩵\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/W8aMWB6D5d0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/W8aMWB6D5d0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/W8aMWB6D5d0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/W8aMWB6D5d0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/W8aMWB6D5d0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/W8aMWB6D5d0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-21T05:00:26.000Z",
-      "url": "https://www.youtube.com/watch?v=W8aMWB6D5d0",
       "fetchedAt": "2026-12-06T06:31:39.390Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-06T06:31:39.390Z",
