@@ -1298,6 +1298,20 @@
       "completedAt": "2026-12-08T01:31:04.516Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "23d4774f-df65-4f45-a6af-5fa30ced953f",
+      "artistId": "nexz",
+      "slot": "2026-12-08T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-08T01:31:06.173Z",
+      "completedAt": null,
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
