@@ -1373,7 +1373,8 @@
           "status": "running",
           "at": "2026-12-08T12:06:46.127Z"
         }
-      ]
+      ],
+      "lastError": "PROVIDER_NETWORK_OR_TIMEOUT"
     }
   ],
   "acceptance": {
@@ -7873,7 +7874,8 @@
             "status": "running",
             "at": "2026-12-08T12:06:46.127Z"
           }
-        ]
+        ],
+        "lastError": "PROVIDER_NETWORK_OR_TIMEOUT"
       }
     ]
   }
