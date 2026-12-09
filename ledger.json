@@ -1773,8 +1773,8 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxfk0d7m2mgxv5ssry",
       "recordCount": null,
       "createdAt": "2026-12-09T03:13:46.146Z",
       "completedAt": null,
@@ -1789,6 +1789,10 @@
         {
           "status": "triggering",
           "at": "2026-12-09T03:13:47.550Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-09T03:13:49.324Z"
         }
       ]
     }
@@ -9568,13 +9572,17 @@
         ],
         "limit": 2,
         "id": "instagram-reels:2026-12-09:jy-park",
-        "snapshotId": null,
+        "snapshotId": "sd_mxfk0d7m2mgxv5ssry",
         "createdAt": "2026-12-09T03:13:47.550Z",
-        "status": "triggering",
+        "status": "running",
         "history": [
           {
             "status": "triggering",
             "at": "2026-12-09T03:13:47.550Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-09T03:13:49.324Z"
           }
         ]
       }
