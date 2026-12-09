@@ -4,8 +4,136 @@
   "uploadsPlaylistId": "UUSskmnvIhEy3nSZxxVKTeIg",
   "artistId": "girlset",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-08T15:15:52.190Z",
+  "fetchedAt": "2026-12-09T10:22:11.721Z",
   "items": [
+    {
+      "id": "yt-T-62VrXUnq8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "T-62VrXUnq8",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "“young & dumb” performance video out now #GIRLSET #younganddumb",
+      "description": "Listen to “young & dumb”: https://girlset.lnk.to/YoungAndDumb\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.co",
+      "thumbnail": "https://i.ytimg.com/vi/T-62VrXUnq8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/T-62VrXUnq8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/T-62VrXUnq8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/T-62VrXUnq8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/T-62VrXUnq8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/T-62VrXUnq8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T02:09:24.000Z",
+      "url": "https://www.youtube.com/watch?v=T-62VrXUnq8",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "type": "performance",
+      "category": "music",
+      "subcategory": "performance-video",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.91,
+        "ruleId": "music-performance"
+      }
+    },
+    {
+      "id": "yt-QzCOoqwWGYo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "QzCOoqwWGYo",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "GIRLSET \"young & dumb\" Performance Video",
+      "description": "GIRLSET \"young & dumb\" Performance Video\n\nListen to \"young & dumb\" on Spotify: https://girlset.lnk.to/younganddumb/spotify\n\nGIRLSET Official Website: https://girlset.com\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://www.twitter.com/GIRLSET",
+      "thumbnail": "https://i.ytimg.com/vi/QzCOoqwWGYo/uhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/QzCOoqwWGYo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/QzCOoqwWGYo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/QzCOoqwWGYo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/QzCOoqwWGYo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/QzCOoqwWGYo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "uhd",
+          "url": "https://i.ytimg.com/vi/QzCOoqwWGYo/uhddefault.jpg",
+          "width": 3840,
+          "height": 2160
+        }
+      ],
+      "publishedAt": "2026-12-09T02:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=QzCOoqwWGYo",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "type": "performance",
+      "category": "music",
+      "subcategory": "performance-video",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.91,
+        "ruleId": "music-performance"
+      }
+    },
     {
       "id": "yt-wfJGZO3t9GA",
       "source": {
@@ -183,9 +311,9 @@
       ],
       "publishedAt": "2026-11-23T17:20:05.000Z",
       "url": "https://www.youtube.com/watch?v=X-caXXayCrY",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -250,9 +378,9 @@
       ],
       "publishedAt": "2026-11-23T17:08:56.000Z",
       "url": "https://www.youtube.com/watch?v=FbDMEOFsxx0",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -1117,9 +1245,9 @@
       ],
       "publishedAt": "2026-11-09T02:05:40.000Z",
       "url": "https://www.youtube.com/watch?v=ffLeFpVdNUY",
-      "fetchedAt": "2026-11-24T09:00:20.717Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T09:00:20.717Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1177,9 +1305,9 @@
       ],
       "publishedAt": "2026-11-08T17:12:48.000Z",
       "url": "https://www.youtube.com/watch?v=PjScBWbPzGw",
-      "fetchedAt": "2026-11-24T09:00:20.717Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T09:00:20.717Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2955,134 +3083,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-47TXLR-hza0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "47TXLR-hza0",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "halloween horror nights vlog part 1 out now #GIRLSET #CHAT",
-      "description": "Listen to “CHAT”: https://girlset.lnk.to/CHAT/Spotify\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.com/@GIRLS",
-      "thumbnail": "https://i.ytimg.com/vi/47TXLR-hza0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/47TXLR-hza0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/47TXLR-hza0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/47TXLR-hza0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/47TXLR-hza0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/47TXLR-hza0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-16T17:37:41.000Z",
-      "url": "https://www.youtube.com/watch?v=47TXLR-hza0",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-A21uqRdvJDY",
-      "source": {
-        "platform": "youtube",
-        "videoId": "A21uqRdvJDY",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "GIRLSET Halloween Horror Nights Vlog Part 1",
-      "description": "GIRLSET \"CHAT\" Spotify: https://girlset.lnk.to/CHAT/Spotify\n\nGIRLSET Official Website: https://girlset.com\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://www.twitter.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/",
-      "thumbnail": "https://i.ytimg.com/vi/A21uqRdvJDY/uhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/A21uqRdvJDY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/A21uqRdvJDY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/A21uqRdvJDY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/A21uqRdvJDY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/A21uqRdvJDY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "uhd",
-          "url": "https://i.ytimg.com/vi/A21uqRdvJDY/uhddefault.jpg",
-          "width": 3840,
-          "height": 2160
-        }
-      ],
-      "publishedAt": "2026-10-16T17:30:05.000Z",
-      "url": "https://www.youtube.com/watch?v=A21uqRdvJDY",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

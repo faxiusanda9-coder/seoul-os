@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-08T15:15:52.190Z",
+  "fetchedAt": "2026-12-09T10:22:11.721Z",
   "items": [
+    {
+      "id": "yt-g-6ePMMn3zA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "g-6ePMMn3zA",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "🪞🖤💥 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/g-6ePMMn3zA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/g-6ePMMn3zA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/g-6ePMMn3zA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/g-6ePMMn3zA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/g-6ePMMn3zA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/g-6ePMMn3zA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T05:00:02.000Z",
+      "url": "https://www.youtube.com/watch?v=g-6ePMMn3zA",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt--5LZGQNR_Ow",
       "source": {
@@ -2218,9 +2278,9 @@
       ],
       "publishedAt": "2026-11-24T08:00:13.000Z",
       "url": "https://www.youtube.com/watch?v=z784zh5ZZfM",
-      "fetchedAt": "2026-11-24T09:00:20.717Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T09:00:20.717Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2278,9 +2338,9 @@
       ],
       "publishedAt": "2026-11-24T07:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=BiWpVljSsL0",
-      "fetchedAt": "2026-11-24T09:00:20.717Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T09:00:20.717Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2338,9 +2398,9 @@
       ],
       "publishedAt": "2026-11-24T06:02:29.000Z",
       "url": "https://www.youtube.com/watch?v=aQPb-CTuqA0",
-      "fetchedAt": "2026-11-24T09:00:20.717Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T09:00:20.717Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2398,9 +2458,9 @@
       ],
       "publishedAt": "2026-11-24T05:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=hONQL8WyqGs",
-      "fetchedAt": "2026-11-24T09:00:20.717Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T09:00:20.717Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2458,9 +2518,9 @@
       ],
       "publishedAt": "2026-11-23T11:00:21.000Z",
       "url": "https://www.youtube.com/watch?v=iASC_MUgUtc",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2518,9 +2578,9 @@
       ],
       "publishedAt": "2026-11-23T07:03:45.000Z",
       "url": "https://www.youtube.com/watch?v=cTH3TsdReeo",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2941,66 +3001,6 @@
       "fetchedAt": "2026-12-06T20:02:12.758Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-06T20:02:12.758Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-PfO0qRdgGfw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "PfO0qRdgGfw",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "You can't escape from every ANGLE🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "You can't escape from every ANGLE🪽\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/PfO0qRdgGfw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/PfO0qRdgGfw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/PfO0qRdgGfw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/PfO0qRdgGfw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/PfO0qRdgGfw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/PfO0qRdgGfw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-21T06:00:27.000Z",
-      "url": "https://www.youtube.com/watch?v=PfO0qRdgGfw",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
       "type": "other",
       "category": "other",
       "classification": {

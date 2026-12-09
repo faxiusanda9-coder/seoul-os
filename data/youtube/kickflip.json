@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-08T15:15:52.190Z",
+  "fetchedAt": "2026-12-09T10:22:11.721Z",
   "items": [
+    {
+      "id": "yt-DN9yAPPD8fA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "DN9yAPPD8fA",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "さくらんぼ 🍒",
+      "description": "#KickFlip #킥플립 \n#케이주 #Keiju",
+      "thumbnail": "https://i.ytimg.com/vi/DN9yAPPD8fA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/DN9yAPPD8fA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/DN9yAPPD8fA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/DN9yAPPD8fA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/DN9yAPPD8fA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/DN9yAPPD8fA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T10:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=DN9yAPPD8fA",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-qDMHfpR-UeQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "qDMHfpR-UeQ",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "기본기 유산소 2탄도 같이해요",
+      "description": "#KickFlip #킥플립 \n#KickOffTheWall #TwilightGlitchRemix",
+      "thumbnail": "https://i.ytimg.com/vi/qDMHfpR-UeQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/qDMHfpR-UeQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/qDMHfpR-UeQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/qDMHfpR-UeQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/qDMHfpR-UeQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/qDMHfpR-UeQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T08:00:14.000Z",
+      "url": "https://www.youtube.com/watch?v=qDMHfpR-UeQ",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-fLhzuMUeeys",
       "source": {
@@ -2272,9 +2392,9 @@
       ],
       "publishedAt": "2026-11-23T11:00:36.000Z",
       "url": "https://www.youtube.com/watch?v=vOJp9T9FQCc",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "stage",
       "subcategory": "live-stage",
@@ -2333,9 +2453,9 @@
       ],
       "publishedAt": "2026-11-23T09:30:11.000Z",
       "url": "https://www.youtube.com/watch?v=vVHpn_pwiCI",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2947,126 +3067,6 @@
       ],
       "publishedAt": "2026-11-18T10:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=_Obxn5Jo1Js",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-7xMPt0uLgAE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "7xMPt0uLgAE",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "Cheer up WeFlip! ♡",
-      "description": "#KickFlip #킥플립",
-      "thumbnail": "https://i.ytimg.com/vi/7xMPt0uLgAE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/7xMPt0uLgAE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/7xMPt0uLgAE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/7xMPt0uLgAE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/7xMPt0uLgAE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/7xMPt0uLgAE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T09:00:38.000Z",
-      "url": "https://www.youtube.com/watch?v=7xMPt0uLgAE",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-EZ7RtfkWsNg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "EZ7RtfkWsNg",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "KickFlip(킥플립) 2027학년도 수능 응원 메시지 💌",
-      "description": "#KickFlip #킥플립",
-      "thumbnail": "https://i.ytimg.com/vi/EZ7RtfkWsNg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/EZ7RtfkWsNg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/EZ7RtfkWsNg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/EZ7RtfkWsNg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/EZ7RtfkWsNg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/EZ7RtfkWsNg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T06:00:31.000Z",
-      "url": "https://www.youtube.com/watch?v=EZ7RtfkWsNg",
       "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-04T00:21:15.055Z",

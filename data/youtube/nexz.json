@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-08T15:15:52.190Z",
+  "fetchedAt": "2026-12-09T10:22:11.721Z",
   "items": [
+    {
+      "id": "yt-Jmplw511OjU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "Jmplw511OjU",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "​@ITZY #ITZY #채령 선배님과 Take your Shot 🍒📷 | #TOMOYA",
+      "description": "#NEXZ #TOMOYA\n#있지 #CHAERYEONG\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/Jmplw511OjU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/Jmplw511OjU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/Jmplw511OjU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/Jmplw511OjU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/Jmplw511OjU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/Jmplw511OjU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "url": "https://www.youtube.com/watch?v=Jmplw511OjU",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-ly88I6CBNrE",
       "source": {
@@ -2162,9 +2222,9 @@
       ],
       "publishedAt": "2026-11-23T14:07:21.000Z",
       "url": "https://www.youtube.com/watch?v=JKOaJY0e0M0",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2222,9 +2282,9 @@
       ],
       "publishedAt": "2026-11-23T12:00:07.000Z",
       "url": "https://www.youtube.com/watch?v=iXVt9nqhIMg",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2282,9 +2342,9 @@
       ],
       "publishedAt": "2026-11-23T11:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=Dro5zRiYc0k",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2343,9 +2403,9 @@
       ],
       "publishedAt": "2026-11-23T09:01:08.000Z",
       "url": "https://www.youtube.com/watch?v=rOHyYKoE8ME",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2956,66 +3016,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-E6A4NIrS2_E",
-      "source": {
-        "platform": "youtube",
-        "videoId": "E6A4NIrS2_E",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "Ride the Vibe 2026 ver. | #NEXZ",
-      "description": "#NEXZ\n#RidetheVibe #NEXZ_RidetheVibe\n#NEXZ_RTV #RTV\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/E6A4NIrS2_E/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/E6A4NIrS2_E/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/E6A4NIrS2_E/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/E6A4NIrS2_E/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/E6A4NIrS2_E/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/E6A4NIrS2_E/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T10:00:10.000Z",
-      "url": "https://www.youtube.com/watch?v=E6A4NIrS2_E",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

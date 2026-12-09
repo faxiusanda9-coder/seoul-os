@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-08T15:15:52.190Z",
+  "fetchedAt": "2026-12-09T10:22:11.721Z",
   "items": [
+    {
+      "id": "yt-58LdjNGJqvo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "58LdjNGJqvo",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "It’s YUNA day 🎂🥳 #ITZY #MIDZY #YUNA #유나 #HappyYunaDay #Shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/58LdjNGJqvo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/58LdjNGJqvo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/58LdjNGJqvo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/58LdjNGJqvo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/58LdjNGJqvo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/58LdjNGJqvo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T08:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=58LdjNGJqvo",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-bzuhN3er9GI",
       "source": {
@@ -1176,9 +1236,9 @@
       ],
       "publishedAt": "2026-11-24T08:59:56.000Z",
       "url": "https://www.youtube.com/watch?v=umm3FmL7wxQ",
-      "fetchedAt": "2026-11-24T09:00:20.717Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T09:00:20.717Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -1237,9 +1297,9 @@
       ],
       "publishedAt": "2026-11-23T12:00:12.000Z",
       "url": "https://www.youtube.com/watch?v=hawmxnby8X4",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1297,9 +1357,9 @@
       ],
       "publishedAt": "2026-11-23T11:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=HNvcMt08l-g",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1357,9 +1417,9 @@
       ],
       "publishedAt": "2026-11-23T09:10:39.000Z",
       "url": "https://www.youtube.com/watch?v=S_rh9KQR4yg",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1423,9 +1483,9 @@
       ],
       "publishedAt": "2026-11-23T09:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=u3v-Jx_bNa4",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "performance",
       "category": "behind",
       "subcategory": "making",
@@ -1484,9 +1544,9 @@
       ],
       "publishedAt": "2026-11-23T07:00:27.000Z",
       "url": "https://www.youtube.com/watch?v=0KV1FMD0E5Y",
-      "fetchedAt": "2026-11-23T23:35:15.951Z",
+      "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-23T23:35:15.951Z",
+      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3009,66 +3069,6 @@
       "fetchedAt": "2026-12-05T06:44:13.111Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-A3Mn9-xhi4o",
-      "source": {
-        "platform": "youtube",
-        "videoId": "A3Mn9-xhi4o",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "더 가까이와🌹🧲 ˎˊ- #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #LovesickChallenge #Shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/A3Mn9-xhi4o/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/A3Mn9-xhi4o/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/A3Mn9-xhi4o/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/A3Mn9-xhi4o/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/A3Mn9-xhi4o/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/A3Mn9-xhi4o/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T05:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=A3Mn9-xhi4o",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
       "type": "other",
       "category": "other",
       "classification": {
