@@ -1479,8 +1479,8 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxfjs0rcnd1k3pann",
       "recordCount": null,
       "createdAt": "2026-12-09T03:07:16.850Z",
       "completedAt": null,
@@ -1495,6 +1495,10 @@
         {
           "status": "triggering",
           "at": "2026-12-09T03:07:18.194Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-09T03:07:19.939Z"
         }
       ]
     }
@@ -8350,13 +8354,17 @@
         ],
         "limit": 2,
         "id": "instagram-reels:2026-12-09:itzy",
-        "snapshotId": null,
+        "snapshotId": "sd_mxfjs0rcnd1k3pann",
         "createdAt": "2026-12-09T03:07:18.194Z",
-        "status": "triggering",
+        "status": "running",
         "history": [
           {
             "status": "triggering",
             "at": "2026-12-09T03:07:18.194Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-09T03:07:19.939Z"
           }
         ]
       }
