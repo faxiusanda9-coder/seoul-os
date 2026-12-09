@@ -1731,8 +1731,8 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxfjzgu6qwapgawi1",
       "recordCount": null,
       "createdAt": "2026-12-09T03:13:03.566Z",
       "completedAt": null,
@@ -1747,6 +1747,10 @@
         {
           "status": "triggering",
           "at": "2026-12-09T03:13:05.152Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-09T03:13:07.371Z"
         }
       ]
     }
@@ -9394,13 +9398,17 @@
         ],
         "limit": 2,
         "id": "instagram-reels:2026-12-09:nexz",
-        "snapshotId": null,
+        "snapshotId": "sd_mxfjzgu6qwapgawi1",
         "createdAt": "2026-12-09T03:13:05.152Z",
-        "status": "triggering",
+        "status": "running",
         "history": [
           {
             "status": "triggering",
             "at": "2026-12-09T03:13:05.152Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-09T03:13:07.371Z"
           }
         ]
       }
