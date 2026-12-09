@@ -1437,8 +1437,8 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxfjqsv3b9tv8rgvo",
       "recordCount": null,
       "createdAt": "2026-12-09T03:06:19.825Z",
       "completedAt": null,
@@ -1453,6 +1453,10 @@
         {
           "status": "triggering",
           "at": "2026-12-09T03:06:21.306Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-09T03:06:23.062Z"
         }
       ]
     }
@@ -8206,13 +8210,17 @@
         ],
         "limit": 2,
         "id": "instagram-reels:2026-12-09:stray-kids",
-        "snapshotId": null,
+        "snapshotId": "sd_mxfjqsv3b9tv8rgvo",
         "createdAt": "2026-12-09T03:06:21.306Z",
-        "status": "triggering",
+        "status": "running",
         "history": [
           {
             "status": "triggering",
             "at": "2026-12-09T03:06:21.306Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-09T03:06:23.062Z"
           }
         ]
       }
