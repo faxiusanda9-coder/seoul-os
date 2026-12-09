@@ -1772,12 +1772,12 @@
       "slot": "instagram-reels:2026-12-09",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxfk0d7m2mgxv5ssry",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-09T03:13:46.146Z",
-      "completedAt": null,
+      "completedAt": "2026-12-09T03:15:37.730Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -1797,6 +1797,10 @@
         {
           "status": "ready",
           "at": "2026-12-09T03:15:35.686Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-09T03:15:37.730Z"
         }
       ]
     }
@@ -9578,7 +9582,7 @@
         "id": "instagram-reels:2026-12-09:jy-park",
         "snapshotId": "sd_mxfk0d7m2mgxv5ssry",
         "createdAt": "2026-12-09T03:13:47.550Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -9591,8 +9595,81 @@
           {
             "status": "ready",
             "at": "2026-12-09T03:15:35.686Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-09T03:15:37.730Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-DgkMzetRKcy",
+            "artistId": "jy-park",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-05T11:48:24.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DgkMzetRKcy/",
+            "embedUrl": "https://www.instagram.com/reel/DgkMzetRKcy/embed/",
+            "officialAccountUrl": "https://www.instagram.com/asiansoul_jyp/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-09T03:15:37.730Z",
+            "lastValidatedAt": "2026-12-09T03:15:37.730Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxfk0d7m2mgxv5ssry",
+              "videoId": "DgkMzetRKcy",
+              "authorHandle": "asiansoul_jyp",
+              "authorProfileUrl": "https://www.instagram.com/asiansoul_jyp/",
+              "originalUrl": "https://www.instagram.com/p/DgkMzetRKcy/",
+              "rawCreateTime": "2026-12-05T11:48:24.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-09T03:15:37.730Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "error": "INSTAGRAM_AUTHOR_MISMATCH",
+            "sourceUrl": "https://www.instagram.com/p/DgmzgpNPt11/",
+            "authorHandle": "fastpapermag",
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-09T03:15:37.730Z"
       }
     ]
   }
