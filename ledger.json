@@ -1992,11 +1992,11 @@
       "slot": "2026-12-09T00:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxfkda2ios3tcjetl",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-09T03:23:49.975Z",
-      "completedAt": null,
+      "completedAt": "2026-12-09T03:26:54.388Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
