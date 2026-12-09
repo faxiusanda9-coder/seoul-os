@@ -2006,11 +2006,11 @@
       "slot": "2026-12-09T00:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxfkh9gkp7862btio",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-09T03:26:55.945Z",
-      "completedAt": null,
+      "completedAt": "2026-12-09T03:31:43.711Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
