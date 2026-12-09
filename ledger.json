@@ -1761,6 +1761,30 @@
           "at": "2026-12-09T03:13:44.663Z"
         }
       ]
+    },
+    {
+      "id": "instagram-reels:2026-12-09:jy-park",
+      "artistId": "jy-park",
+      "platform": "instagram",
+      "datasetId": "gd_lyclm20il4r5helnj",
+      "taskType": "ins_reels",
+      "inputUrl": "https://www.instagram.com/asiansoul_jyp/reels/",
+      "slot": "instagram-reels:2026-12-09",
+      "month": "2026-12",
+      "limit": 2,
+      "state": "reserved",
+      "status": "authorized",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-09T03:13:46.146Z",
+      "completedAt": null,
+      "purpose": "instagram-free-refresh",
+      "creditLimit": 2,
+      "maxPostRequests": 1,
+      "authorizationSource": "explicit-user-free-refresh-2026-12-07",
+      "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/48218066947",
+      "billingVerified": false,
+      "actualCashSpendUsd": null
     }
   ],
   "acceptance": {
