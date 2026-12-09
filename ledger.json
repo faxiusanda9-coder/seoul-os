@@ -1773,7 +1773,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-09T03:13:46.146Z",
@@ -1784,7 +1784,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/48218066947",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-09T03:13:47.550Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -9550,6 +9556,27 @@
           }
         ],
         "settledAt": "2026-12-09T03:13:44.663Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-09:jy-park",
+        "artistId": "jy-park",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/asiansoul_jyp/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-09:jy-park",
+        "snapshotId": null,
+        "createdAt": "2026-12-09T03:13:47.550Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-09T03:13:47.550Z"
+          }
+        ]
       }
     ]
   }
