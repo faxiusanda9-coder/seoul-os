@@ -1479,7 +1479,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-09T03:07:16.850Z",
@@ -1490,7 +1490,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/48218066947",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-09T03:07:18.194Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -8332,6 +8338,27 @@
           }
         ],
         "settledAt": "2026-12-09T03:07:15.491Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-09:itzy",
+        "artistId": "itzy",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/itzy.all.in.us/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-09:itzy",
+        "snapshotId": null,
+        "createdAt": "2026-12-09T03:07:18.194Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-09T03:07:18.194Z"
+          }
+        ]
       }
     ]
   }
