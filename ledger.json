@@ -1978,11 +1978,11 @@
       "slot": "2026-12-09T00:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxfk9u0w2d04ko2xdf",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-09T03:21:08.995Z",
-      "completedAt": null,
+      "completedAt": "2026-12-09T03:23:48.466Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
