@@ -2234,12 +2234,12 @@
       "slot": "instagram-reels:2026-12-10",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxhqc0rh1laohzmsf7",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-10T15:46:20.089Z",
-      "completedAt": null,
+      "completedAt": "2026-12-10T15:48:12.370Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -2259,6 +2259,10 @@
         {
           "status": "ready",
           "at": "2026-12-10T15:48:10.750Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-10T15:48:12.370Z"
         }
       ]
     }
@@ -10886,7 +10890,7 @@
         "id": "instagram-reels:2026-12-10:itzy",
         "snapshotId": "sd_mxhqc0rh1laohzmsf7",
         "createdAt": "2026-12-10T15:46:21.489Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -10899,8 +10903,111 @@
           {
             "status": "ready",
             "at": "2026-12-10T15:48:10.750Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-10T15:48:12.370Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-Dgw49SBhn4A",
+            "artistId": "itzy",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-10T10:00:04.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Dgw49SBhn4A/",
+            "embedUrl": "https://www.instagram.com/reel/Dgw49SBhn4A/embed/",
+            "officialAccountUrl": "https://www.instagram.com/itzy.all.in.us/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-10T15:48:12.370Z",
+            "lastValidatedAt": "2026-12-10T15:48:12.370Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxhqc0rh1laohzmsf7",
+              "videoId": "Dgw49SBhn4A",
+              "authorHandle": "itzy.all.in.us",
+              "authorProfileUrl": "https://www.instagram.com/itzy.all.in.us/",
+              "originalUrl": "https://www.instagram.com/p/Dgw49SBhn4A/",
+              "rawCreateTime": "2026-12-10T10:00:04.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-10T15:48:12.370Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-DgwdeTPh8hx",
+            "artistId": "itzy",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-10T06:00:03.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DgwdeTPh8hx/",
+            "embedUrl": "https://www.instagram.com/reel/DgwdeTPh8hx/embed/",
+            "officialAccountUrl": "https://www.instagram.com/itzy.all.in.us/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-10T15:48:12.370Z",
+            "lastValidatedAt": "2026-12-10T15:48:12.370Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxhqc0rh1laohzmsf7",
+              "videoId": "DgwdeTPh8hx",
+              "authorHandle": "itzy.all.in.us",
+              "authorProfileUrl": "https://www.instagram.com/itzy.all.in.us/",
+              "originalUrl": "https://www.instagram.com/p/DgwdeTPh8hx/",
+              "rawCreateTime": "2026-12-10T06:00:03.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-10T15:48:12.370Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-10T15:48:12.370Z"
       }
     ]
   }
