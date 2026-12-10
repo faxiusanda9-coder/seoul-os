@@ -2069,6 +2069,20 @@
       "completedAt": "2026-12-10T02:30:08.974Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "1ffe4e91-2c68-459e-81d5-f6afd64eb68c",
+      "artistId": "stray-kids",
+      "slot": "2026-12-10T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-10T02:30:10.343Z",
+      "completedAt": null,
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
