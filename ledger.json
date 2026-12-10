@@ -2132,11 +2132,11 @@
       "slot": "2026-12-10T00:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxgyu4ywq5qia4sj0",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-10T02:56:37.510Z",
-      "completedAt": null,
+      "completedAt": "2026-12-10T03:07:33.953Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
