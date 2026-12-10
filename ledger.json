@@ -2550,7 +2550,8 @@
           "status": "running",
           "at": "2026-12-10T15:56:42.550Z"
         }
-      ]
+      ],
+      "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
     }
   ],
   "acceptance": {
@@ -12110,7 +12111,8 @@
             "status": "running",
             "at": "2026-12-10T15:56:42.550Z"
           }
-        ]
+        ],
+        "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
       }
     ]
   }
