@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-09T10:22:11.721Z",
+  "fetchedAt": "2026-12-10T02:37:53.878Z",
   "items": [
+    {
+      "id": "yt-YvkDwLX-bv0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "YvkDwLX-bv0",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "𝑆𝑝𝑒𝑐𝑖𝑎𝑙 𝐻𝑜𝑙𝑖𝑑𝑎𝑦 🎁🍪#NiziU #NiziU_JollyJolly#supportedbydior #diorholiday#スウィートアトリエオブドリームズ",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/YvkDwLX-bv0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/YvkDwLX-bv0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/YvkDwLX-bv0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/YvkDwLX-bv0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/YvkDwLX-bv0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/YvkDwLX-bv0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T11:14:25.000Z",
+      "url": "https://www.youtube.com/watch?v=YvkDwLX-bv0",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-ip1EL9WwC7o",
       "source": {
@@ -2995,66 +3055,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt--hEHuTnPQ4g",
-      "source": {
-        "platform": "youtube",
-        "videoId": "-hEHuTnPQ4g",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "“Jolly Jolly”with #FRUITSZIPPER #真中まな さん🎄🩵@fruitszipper3040 #MAYA #NiziU #NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/-hEHuTnPQ4g/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/-hEHuTnPQ4g/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/-hEHuTnPQ4g/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/-hEHuTnPQ4g/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/-hEHuTnPQ4g/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/-hEHuTnPQ4g/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T10:00:39.000Z",
-      "url": "https://www.youtube.com/watch?v=-hEHuTnPQ4g",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

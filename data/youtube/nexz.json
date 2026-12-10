@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-09T10:22:11.721Z",
+  "fetchedAt": "2026-12-10T02:37:53.878Z",
   "items": [
+    {
+      "id": "yt-gVb6lOZEdIQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "gVb6lOZEdIQ",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "Ｃｉｒｏ Ｃｉｒｏ | #HARU #SEITA",
+      "description": "#NEXZ #HARU #SEITA\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/gVb6lOZEdIQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T13:00:16.000Z",
+      "url": "https://www.youtube.com/watch?v=gVb6lOZEdIQ",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-Jmplw511OjU",
       "source": {
@@ -2102,9 +2162,9 @@
       ],
       "publishedAt": "2026-11-24T13:00:26.000Z",
       "url": "https://www.youtube.com/watch?v=U7W7EEfXRUc",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2162,9 +2222,9 @@
       ],
       "publishedAt": "2026-11-24T10:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=YDr26d-mlJA",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2945,67 +3005,6 @@
       ],
       "publishedAt": "2026-11-18T12:30:11.000Z",
       "url": "https://www.youtube.com/watch?v=9-6F0v-audM",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-R2gnoGC4NEw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "R2gnoGC4NEw",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "[REAL NEXZ(리얼 넥스지)] EP.66 한강에서 만나! #2",
-      "description": "[REAL NEXZ(리얼 넥스지)] EP.66 한강에서 만나! #2 \n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagram:",
-      "thumbnail": "https://i.ytimg.com/vi/R2gnoGC4NEw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/R2gnoGC4NEw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/R2gnoGC4NEw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/R2gnoGC4NEw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/R2gnoGC4NEw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/R2gnoGC4NEw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T12:00:37.000Z",
-      "url": "https://www.youtube.com/watch?v=R2gnoGC4NEw",
       "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-04T00:21:15.055Z",

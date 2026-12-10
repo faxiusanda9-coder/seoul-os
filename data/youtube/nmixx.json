@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-09T10:22:11.721Z",
+  "fetchedAt": "2026-12-10T02:37:53.878Z",
   "items": [
+    {
+      "id": "yt-VIx3t3omz8U",
+      "source": {
+        "platform": "youtube",
+        "videoId": "VIx3t3omz8U",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "We ate 🥄 #NMIXX #LILY #SULLYOON",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/VIx3t3omz8U/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/VIx3t3omz8U/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/VIx3t3omz8U/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/VIx3t3omz8U/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/VIx3t3omz8U/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/VIx3t3omz8U/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T11:00:23.000Z",
+      "url": "https://www.youtube.com/watch?v=VIx3t3omz8U",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-y1D01V1Q1VM",
       "source": {
@@ -1719,9 +1779,9 @@
       ],
       "publishedAt": "2026-11-09T09:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=yiXhwYIcdOI",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3013,66 +3073,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-L1wZ2GHWwvk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "L1wZ2GHWwvk",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "🐨⌒😺⌒🐻‍❄️⌒♡ #NMIXX #LILY #HAEWON #KYUJIN #긴소원_BirthdayWish",
-      "description": "🐨⌒😺⌒🐻‍❄️⌒♡ #NMIXX #LILY #HAEWON #KYUJIN #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/",
-      "thumbnail": "https://i.ytimg.com/vi/L1wZ2GHWwvk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/L1wZ2GHWwvk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/L1wZ2GHWwvk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/L1wZ2GHWwvk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/L1wZ2GHWwvk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/L1wZ2GHWwvk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-28T11:00:21.000Z",
-      "url": "https://www.youtube.com/watch?v=L1wZ2GHWwvk",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

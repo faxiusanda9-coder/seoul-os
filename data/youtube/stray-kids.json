@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-09T10:22:11.721Z",
+  "fetchedAt": "2026-12-10T02:37:53.878Z",
   "items": [
+    {
+      "id": "yt-DC5CtlMhktw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "DC5CtlMhktw",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay",
+      "description": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" no",
+      "thumbnail": "https://i.ytimg.com/vi/DC5CtlMhktw/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-09T10:59:44.000Z",
+      "url": "https://www.youtube.com/watch?v=DC5CtlMhktw",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-tFXToIDslY8",
       "source": {
@@ -1506,9 +1566,9 @@
       ],
       "publishedAt": "2026-11-24T11:00:55.000Z",
       "url": "https://www.youtube.com/watch?v=eEmR__QN86k",
-      "fetchedAt": "2026-11-24T22:04:29.375Z",
+      "fetchedAt": "2026-12-10T02:37:53.878Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-24T22:04:29.375Z",
+      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2962,66 +3022,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt--ehbW2WIOBw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "-ehbW2WIOBw",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "Love Me Like I Do...♥ #StrayKids #스트레이키즈 #창빈 #Changbin #YouMakeStrayKidsStay",
-      "description": "Love Me Like I Do...♥ #StrayKids #스트레이키즈 #창빈 #Changbin #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhtt",
-      "thumbnail": "https://i.ytimg.com/vi/-ehbW2WIOBw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/-ehbW2WIOBw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/-ehbW2WIOBw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/-ehbW2WIOBw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/-ehbW2WIOBw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/-ehbW2WIOBw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-28T09:00:06.000Z",
-      "url": "https://www.youtube.com/watch?v=-ehbW2WIOBw",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]
