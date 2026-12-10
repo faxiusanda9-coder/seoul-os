@@ -2125,6 +2125,20 @@
       "completedAt": "2026-12-10T02:56:36.163Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "1d5fac89-db8d-47e3-8084-5f93c0563a6c",
+      "artistId": "niziu",
+      "slot": "2026-12-10T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-10T02:56:37.510Z",
+      "completedAt": null,
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
