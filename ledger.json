@@ -2277,7 +2277,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-10T15:48:13.759Z",
@@ -2288,7 +2288,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/48583760041",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-10T15:48:15.133Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -11032,6 +11038,27 @@
           }
         ],
         "settledAt": "2026-12-10T15:48:12.370Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-10:nmixx",
+        "artistId": "nmixx",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/nmixx_official/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-10:nmixx",
+        "snapshotId": null,
+        "createdAt": "2026-12-10T15:48:15.133Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-10T15:48:15.133Z"
+          }
+        ]
       }
     ]
   }
