@@ -2276,12 +2276,12 @@
       "slot": "instagram-reels:2026-12-10",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxhqegja24y85wjkz6",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-10T15:48:13.759Z",
-      "completedAt": null,
+      "completedAt": "2026-12-10T15:49:39.141Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -2301,6 +2301,10 @@
         {
           "status": "ready",
           "at": "2026-12-10T15:49:37.437Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-10T15:49:39.141Z"
         }
       ]
     }
@@ -11060,7 +11064,7 @@
         "id": "instagram-reels:2026-12-10:nmixx",
         "snapshotId": "sd_mxhqegja24y85wjkz6",
         "createdAt": "2026-12-10T15:48:15.133Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -11073,8 +11077,111 @@
           {
             "status": "ready",
             "at": "2026-12-10T15:49:37.437Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-10T15:49:39.141Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-Dgua-m5NEou",
+            "artistId": "nmixx",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-09T11:00:05.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Dgua-m5NEou/",
+            "embedUrl": "https://www.instagram.com/reel/Dgua-m5NEou/embed/",
+            "officialAccountUrl": "https://www.instagram.com/nmixx_official/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-10T15:49:39.140Z",
+            "lastValidatedAt": "2026-12-10T15:49:39.140Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxhqegja24y85wjkz6",
+              "videoId": "Dgua-m5NEou",
+              "authorHandle": "nmixx_official",
+              "authorProfileUrl": "https://www.instagram.com/nmixx_official/",
+              "originalUrl": "https://www.instagram.com/p/Dgua-m5NEou/",
+              "rawCreateTime": "2026-12-09T11:00:05.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-10T15:49:39.140Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-Dgw_y1vNjie",
+            "artistId": "nmixx",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-10T11:00:04.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Dgw_y1vNjie/",
+            "embedUrl": "https://www.instagram.com/reel/Dgw_y1vNjie/embed/",
+            "officialAccountUrl": "https://www.instagram.com/nmixx_official/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-10T15:49:39.141Z",
+            "lastValidatedAt": "2026-12-10T15:49:39.141Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxhqegja24y85wjkz6",
+              "videoId": "Dgw_y1vNjie",
+              "authorHandle": "nmixx_official",
+              "authorProfileUrl": "https://www.instagram.com/nmixx_official/",
+              "originalUrl": "https://www.instagram.com/p/Dgw_y1vNjie/",
+              "rawCreateTime": "2026-12-10T11:00:04.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-10T15:49:39.141Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-10T15:49:39.141Z"
       }
     ]
   }
