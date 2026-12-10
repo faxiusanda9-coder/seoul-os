@@ -4,8 +4,249 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-10T02:37:53.878Z",
+  "fetchedAt": "2026-12-10T19:21:39.604Z",
   "items": [
+    {
+      "id": "yt-UOc7fbI1nKg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "UOc7fbI1nKg",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "웃음 참기 챌린지 😄 | #NEXZ",
+      "description": "#NEXZ\n#TOMOYA #HARU #SEITA #HYUI\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/UOc7fbI1nKg/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/UOc7fbI1nKg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/UOc7fbI1nKg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/UOc7fbI1nKg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/UOc7fbI1nKg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/UOc7fbI1nKg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-10T13:00:23.000Z",
+      "url": "https://www.youtube.com/watch?v=UOc7fbI1nKg",
+      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-P4d8AEI1dJI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "P4d8AEI1dJI",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEXZ(넥스지) 1ST ASIA TOUR “SAUCIN’ THE WORLD” in SEOUL Behind The Scenes",
+      "description": "NEXZ(넥스지) 1ST ASIA TOUR “SAUCIN’ THE WORLD” in SEOUL Behind The Scenes\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_o",
+      "thumbnail": "https://i.ytimg.com/vi/P4d8AEI1dJI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/P4d8AEI1dJI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/P4d8AEI1dJI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/P4d8AEI1dJI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/P4d8AEI1dJI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/P4d8AEI1dJI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-10T11:00:12.000Z",
+      "url": "https://www.youtube.com/watch?v=P4d8AEI1dJI",
+      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
+    {
+      "id": "yt-8DyL_JrUCLQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "8DyL_JrUCLQ",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "𝙹𝚊𝚜𝚖𝚒𝚗𝚎, 𝚠𝚒𝚝𝚑𝚘𝚞𝚝 𝚢𝚘𝚞🌼 | #TOMOYA",
+      "description": "#NEXZ #TOMOYA\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/8DyL_JrUCLQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/8DyL_JrUCLQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/8DyL_JrUCLQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/8DyL_JrUCLQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/8DyL_JrUCLQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/8DyL_JrUCLQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-10T10:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=8DyL_JrUCLQ",
+      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-NB0aciBqZT4",
+      "source": {
+        "platform": "youtube",
+        "videoId": "NB0aciBqZT4",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "#음문석 님도 '음'츠크 '음'츠크 🤭 | #NEXZ ​‪@UMbelievable",
+      "description": "#NEXZ\n#UMMUNSUK\n#Mmchk #NEXZ_Mmchk\n#Mmchk_Challenge\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/NB0aciBqZT4/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/NB0aciBqZT4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/NB0aciBqZT4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/NB0aciBqZT4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/NB0aciBqZT4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/NB0aciBqZT4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-10T09:00:15.000Z",
+      "url": "https://www.youtube.com/watch?v=NB0aciBqZT4",
+      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-gVb6lOZEdIQ",
       "source": {
@@ -2773,248 +3014,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-cFp5HdxFgtE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "cFp5HdxFgtE",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "넥대 동아리 브이로그 🐣 | #NEXZ",
-      "description": "#NEXZ\n#REALNEXZ #리얼넥스지\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/cFp5HdxFgtE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/cFp5HdxFgtE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/cFp5HdxFgtE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/cFp5HdxFgtE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/cFp5HdxFgtE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/cFp5HdxFgtE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T14:00:14.000Z",
-      "url": "https://www.youtube.com/watch?v=cFp5HdxFgtE",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-rkOe2-zKRSs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "rkOe2-zKRSs",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "Basketball Lesson 🏀 | #SOGEON #HYUI #YUKI",
-      "description": "#NEXZ\n#SOGEON #HYUI #YUKI\n#REALNEXZ #리얼넥스지\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/rkOe2-zKRSs/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/rkOe2-zKRSs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/rkOe2-zKRSs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/rkOe2-zKRSs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/rkOe2-zKRSs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/rkOe2-zKRSs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T13:00:10.000Z",
-      "url": "https://www.youtube.com/watch?v=rkOe2-zKRSs",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-RzpIPVBmLd8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "RzpIPVBmLd8",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "'T는 시청 주의' 노을 보고 촉촉해지는 인프피즈 | REAL NEXZ EP.66",
-      "description": "#NEXZ\n#REALNEXZ #리얼넥스지\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/RzpIPVBmLd8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/RzpIPVBmLd8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/RzpIPVBmLd8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/RzpIPVBmLd8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/RzpIPVBmLd8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/RzpIPVBmLd8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T12:30:23.000Z",
-      "url": "https://www.youtube.com/watch?v=RzpIPVBmLd8",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-9-6F0v-audM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9-6F0v-audM",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "유키... 왜 잘해? 모두를 놀라게 한 어떤 종이 인형 | REAL NEXZ EP.66",
-      "description": "#NEXZ\n#REALNEXZ #리얼넥스지\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/9-6F0v-audM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9-6F0v-audM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9-6F0v-audM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9-6F0v-audM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9-6F0v-audM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9-6F0v-audM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T12:30:11.000Z",
-      "url": "https://www.youtube.com/watch?v=9-6F0v-audM",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

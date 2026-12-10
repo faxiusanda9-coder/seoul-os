@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-10T02:37:53.878Z",
+  "fetchedAt": "2026-12-10T19:21:39.604Z",
   "items": [
+    {
+      "id": "yt-uXm_dq0zcIY",
+      "source": {
+        "platform": "youtube",
+        "videoId": "uXm_dq0zcIY",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "🐤🐕𓂃༞♡✌🏻#NMIXX #BAE #JIWOO",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/uXm_dq0zcIY/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/uXm_dq0zcIY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/uXm_dq0zcIY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/uXm_dq0zcIY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/uXm_dq0zcIY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/uXm_dq0zcIY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-10T11:00:40.000Z",
+      "url": "https://www.youtube.com/watch?v=uXm_dq0zcIY",
+      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-VIx3t3omz8U",
       "source": {
@@ -3005,67 +3065,6 @@
       "fetchedAt": "2026-11-28T19:42:36.199Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-28T19:42:36.199Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-ZhHechN9-Ao",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ZhHechN9-Ao",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#긴소원 (Vocal Challenge ver.) with #김재환 🎂 #NMIXX #HAEWON #긴소원_BirthdayWish",
-      "description": "#긴소원 (Vocal Challenge ver.) with #김재환 🎂 #NMIXX #HAEWON #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.i",
-      "thumbnail": "https://i.ytimg.com/vi/ZhHechN9-Ao/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ZhHechN9-Ao/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ZhHechN9-Ao/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ZhHechN9-Ao/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ZhHechN9-Ao/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ZhHechN9-Ao/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-29T05:00:14.000Z",
-      "url": "https://www.youtube.com/watch?v=ZhHechN9-Ao",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",

@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-10T02:37:53.878Z",
+  "fetchedAt": "2026-12-10T19:21:39.604Z",
   "items": [
+    {
+      "id": "yt-YIIqq7V0d3I",
+      "source": {
+        "platform": "youtube",
+        "videoId": "YIIqq7V0d3I",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "킥플립이 귀여운 이유 타래",
+      "description": "#KickFlip #킥플립 \n#KickOffTheWall #TwilightGlitchRemix",
+      "thumbnail": "https://i.ytimg.com/vi/YIIqq7V0d3I/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/YIIqq7V0d3I/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/YIIqq7V0d3I/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/YIIqq7V0d3I/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/YIIqq7V0d3I/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/YIIqq7V0d3I/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-10T09:00:36.000Z",
+      "url": "https://www.youtube.com/watch?v=YIIqq7V0d3I",
+      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-rCp36bwhdIw",
       "source": {
@@ -3009,73 +3069,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-8IYeZAPYqyM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "8IYeZAPYqyM",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "[KickFlip B-roll] “a-nation 2026” Behind",
-      "description": "#KickFlip #킥플립\n#anation #anation2026",
-      "thumbnail": "https://i.ytimg.com/vi/8IYeZAPYqyM/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/8IYeZAPYqyM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/8IYeZAPYqyM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/8IYeZAPYqyM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/8IYeZAPYqyM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/8IYeZAPYqyM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/8IYeZAPYqyM/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-18T11:00:19.000Z",
-      "url": "https://www.youtube.com/watch?v=8IYeZAPYqyM",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
       }
     }
   ]

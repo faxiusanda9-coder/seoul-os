@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-10T02:37:53.878Z",
+  "fetchedAt": "2026-12-10T19:21:39.604Z",
   "items": [
+    {
+      "id": "yt-RJH4BDN2Lcg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "RJH4BDN2Lcg",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "🐈멍냥대전🐕 #StrayKids #스트레이키즈 #리노 #LeeKnow #승민 #Seungmin #YouMakeStrayKidsStay",
+      "description": "🐈멍냥대전🐕 #StrayKids #스트레이키즈 #리노 #LeeKnow #승민 #Seungmin #YouMakeStrayKidsStay\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttp",
+      "thumbnail": "https://i.ytimg.com/vi/RJH4BDN2Lcg/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/RJH4BDN2Lcg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/RJH4BDN2Lcg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/RJH4BDN2Lcg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/RJH4BDN2Lcg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/RJH4BDN2Lcg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-10T10:59:38.000Z",
+      "url": "https://www.youtube.com/watch?v=RJH4BDN2Lcg",
+      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-DC5CtlMhktw",
       "source": {
@@ -2961,67 +3021,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-iDbB16wFG98",
-      "source": {
-        "platform": "youtube",
-        "videoId": "iDbB16wFG98",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "[Stray Kids  SKZ-TALKER GO! Season 6] Ep.03 BOGOTÁ",
-      "description": "[Stray Kids(스트레이 키즈) : SKZ-TALKER GO! Season 6 (슼즈토커 고! 시즌 6)] Ep.03 BOGOTÁ\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps:/",
-      "thumbnail": "https://i.ytimg.com/vi/iDbB16wFG98/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/iDbB16wFG98/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/iDbB16wFG98/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/iDbB16wFG98/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/iDbB16wFG98/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/iDbB16wFG98/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-28T11:01:02.000Z",
-      "url": "https://www.youtube.com/watch?v=iDbB16wFG98",
-      "fetchedAt": "2026-11-27T20:51:09.730Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-27T20:51:09.730Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]
