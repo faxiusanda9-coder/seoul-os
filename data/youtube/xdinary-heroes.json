@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-10T19:21:39.604Z",
+  "fetchedAt": "2026-12-11T14:11:44.441Z",
   "items": [
+    {
+      "id": "yt-5AX3Ncn293g",
+      "source": {
+        "platform": "youtube",
+        "videoId": "5AX3Ncn293g",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "[XH’s Rock The World 4] Ep. 0 Teaser 엑디즈 유니버스에 오신 것을 환영합니다",
+      "description": "[XH’s Rock The World 4] Ep. 0 Teaser 엑디즈 유니버스에 오신 것을 환영합니다\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.facebook.",
+      "thumbnail": "https://i.ytimg.com/vi/5AX3Ncn293g/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/5AX3Ncn293g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/5AX3Ncn293g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/5AX3Ncn293g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/5AX3Ncn293g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/5AX3Ncn293g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-11T10:00:14.000Z",
+      "url": "https://www.youtube.com/watch?v=5AX3Ncn293g",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "type": "teaser",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-B7jO_t-_NP0",
       "source": {
@@ -664,9 +725,9 @@
       ],
       "publishedAt": "2026-11-26T07:00:37.000Z",
       "url": "https://www.youtube.com/watch?v=JRLaX_2murM",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -724,9 +785,9 @@
       ],
       "publishedAt": "2026-11-25T09:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=HI6mdd4si1U",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -784,9 +845,9 @@
       ],
       "publishedAt": "2026-11-25T08:00:09.000Z",
       "url": "https://www.youtube.com/watch?v=sXhJvHWMOAc",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1266,9 +1327,9 @@
       ],
       "publishedAt": "2026-11-10T09:05:10.000Z",
       "url": "https://www.youtube.com/watch?v=lBKHmQDXFWY",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2773,9 +2834,9 @@
       ],
       "publishedAt": "2026-10-27T04:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=wOmP3jNWjJ8",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2833,9 +2894,9 @@
       ],
       "publishedAt": "2026-10-26T09:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=Dc2q2epEhZE",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "stage",
       "subcategory": "live-stage",
@@ -2894,9 +2955,9 @@
       ],
       "publishedAt": "2026-10-26T08:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=ttohkfRmnZI",
-      "fetchedAt": "2026-11-26T07:28:35.103Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T07:28:35.103Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2954,69 +3015,9 @@
       ],
       "publishedAt": "2026-10-26T04:00:14.000Z",
       "url": "https://www.youtube.com/watch?v=tUpWf1nZQwA",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-MLXLpW8BeSg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "MLXLpW8BeSg",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "DIMO REX - SAY MY NAME Cover by #Ode",
-      "description": "DIMO REX - SAY MY NAME\nCover by #Ode\n\n#XdinaryHeroes #엑스디너리히어로즈\n#Ode #오드\n@BANGYEDAMOFFICIAL",
-      "thumbnail": "https://i.ytimg.com/vi/MLXLpW8BeSg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/MLXLpW8BeSg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/MLXLpW8BeSg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/MLXLpW8BeSg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/MLXLpW8BeSg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/MLXLpW8BeSg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-25T13:00:14.000Z",
-      "url": "https://www.youtube.com/watch?v=MLXLpW8BeSg",
-      "fetchedAt": "2026-12-10T19:21:39.604Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "other",
       "classification": {

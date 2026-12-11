@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-10T19:21:39.604Z",
+  "fetchedAt": "2026-12-11T14:11:44.441Z",
   "items": [
+    {
+      "id": "yt-RMpxSRmauVM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "RMpxSRmauVM",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "[데식이들] 성진&도운 X 노브레인 ＜여전히 소란스럽게 Vol.04＞ 비하인드",
+      "description": "[데식이들] 성진&도운 X 노브레인 ＜여전히 소란스럽게 Vol.04＞ 비하인드\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6Of",
+      "thumbnail": "https://i.ytimg.com/vi/RMpxSRmauVM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/RMpxSRmauVM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/RMpxSRmauVM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/RMpxSRmauVM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/RMpxSRmauVM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/RMpxSRmauVM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-11T09:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=RMpxSRmauVM",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-HrR_sxpEsdo",
       "source": {
@@ -298,9 +359,9 @@
       ],
       "publishedAt": "2026-11-25T10:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=sREdDHoTn4M",
-      "fetchedAt": "2026-11-25T21:20:26.149Z",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-25T21:20:26.149Z",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
       "type": "other",
       "category": "fan",
       "subcategory": "fan-content",
@@ -2960,66 +3021,6 @@
       ],
       "publishedAt": "2026-09-28T10:00:20.000Z",
       "url": "https://www.youtube.com/watch?v=fsHh9-jCSqM",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-osXbq8zESW0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "osXbq8zESW0",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[LIVE] Drivin′ into Hell｜Young K Solo Tour ＜YOUNGEST＞",
-      "description": "[LIVE] Drivin′ into Hell｜Young K Solo Tour ＜YOUNGEST＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.",
-      "thumbnail": "https://i.ytimg.com/vi/osXbq8zESW0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/osXbq8zESW0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/osXbq8zESW0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/osXbq8zESW0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/osXbq8zESW0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/osXbq8zESW0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-09-28T10:00:15.000Z",
-      "url": "https://www.youtube.com/watch?v=osXbq8zESW0",
       "fetchedAt": "2026-11-29T06:21:45.897Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-11-29T06:21:45.897Z",

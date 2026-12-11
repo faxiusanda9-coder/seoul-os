@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-10T19:21:39.604Z",
+  "fetchedAt": "2026-12-11T14:11:44.441Z",
   "items": [
+    {
+      "id": "yt-tLKGzLaTh60",
+      "source": {
+        "platform": "youtube",
+        "videoId": "tLKGzLaTh60",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "다른 강아지 안 만날거지? | #SOGEON",
+      "description": "#NEXZ #SOGEON\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/tLKGzLaTh60/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/tLKGzLaTh60/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/tLKGzLaTh60/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/tLKGzLaTh60/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/tLKGzLaTh60/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/tLKGzLaTh60/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-11T09:00:26.000Z",
+      "url": "https://www.youtube.com/watch?v=tLKGzLaTh60",
+      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-UOc7fbI1nKg",
       "source": {
@@ -2945,66 +3005,6 @@
       ],
       "publishedAt": "2026-11-19T13:00:00.000Z",
       "url": "https://www.youtube.com/watch?v=VPxw7JM3cPc",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-jZmxTH85AtI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "jZmxTH85AtI",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "어디든 달려 갈게 🏃‍♂️ | #NEXZ",
-      "description": "#NEXZ\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/jZmxTH85AtI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/jZmxTH85AtI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/jZmxTH85AtI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/jZmxTH85AtI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/jZmxTH85AtI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/jZmxTH85AtI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T11:00:37.000Z",
-      "url": "https://www.youtube.com/watch?v=jZmxTH85AtI",
       "fetchedAt": "2026-12-05T06:44:13.111Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-05T06:44:13.111Z",
