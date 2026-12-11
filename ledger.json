@@ -2613,12 +2613,12 @@
       "slot": "instagram-reels:2026-12-12",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxj87ffav6e1ahq6v",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-11T16:54:24.571Z",
-      "completedAt": null,
+      "completedAt": "2026-12-11T16:55:57.857Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -2638,6 +2638,10 @@
         {
           "status": "ready",
           "at": "2026-12-11T16:55:56.169Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-11T16:55:57.857Z"
         }
       ]
     }
@@ -12423,7 +12427,7 @@
         "id": "instagram-reels:2026-12-12:stray-kids",
         "snapshotId": "sd_mxj87ffav6e1ahq6v",
         "createdAt": "2026-12-11T16:54:25.940Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -12436,8 +12440,111 @@
           {
             "status": "ready",
             "at": "2026-12-11T16:55:56.169Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-11T16:55:57.857Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-DguasukTuDV",
+            "artistId": "stray-kids",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-09T10:58:18.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DguasukTuDV/",
+            "embedUrl": "https://www.instagram.com/reel/DguasukTuDV/embed/",
+            "officialAccountUrl": "https://www.instagram.com/realstraykids/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-11T16:55:57.857Z",
+            "lastValidatedAt": "2026-12-11T16:55:57.857Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxj87ffav6e1ahq6v",
+              "videoId": "DguasukTuDV",
+              "authorHandle": "realstraykids",
+              "authorProfileUrl": "https://www.instagram.com/realstraykids/",
+              "originalUrl": "https://www.instagram.com/p/DguasukTuDV/",
+              "rawCreateTime": "2026-12-09T10:58:18.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-11T16:55:57.857Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-Dgw_kb3zIzC",
+            "artistId": "stray-kids",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-10T10:58:53.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Dgw_kb3zIzC/",
+            "embedUrl": "https://www.instagram.com/reel/Dgw_kb3zIzC/embed/",
+            "officialAccountUrl": "https://www.instagram.com/realstraykids/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-11T16:55:57.857Z",
+            "lastValidatedAt": "2026-12-11T16:55:57.857Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxj87ffav6e1ahq6v",
+              "videoId": "Dgw_kb3zIzC",
+              "authorHandle": "realstraykids",
+              "authorProfileUrl": "https://www.instagram.com/realstraykids/",
+              "originalUrl": "https://www.instagram.com/p/Dgw_kb3zIzC/",
+              "rawCreateTime": "2026-12-10T10:58:53.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-11T16:55:57.857Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-11T16:55:57.857Z"
       }
     ]
   }
