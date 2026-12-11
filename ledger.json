@@ -2698,8 +2698,8 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxj8c2778ism9ryi7",
       "recordCount": null,
       "createdAt": "2026-12-11T16:58:01.015Z",
       "completedAt": null,
@@ -2714,6 +2714,10 @@
         {
           "status": "triggering",
           "at": "2026-12-11T16:58:02.504Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-11T16:58:04.245Z"
         }
       ]
     }
@@ -12761,13 +12765,17 @@
         ],
         "limit": 2,
         "id": "instagram-reels:2026-12-12:nmixx",
-        "snapshotId": null,
+        "snapshotId": "sd_mxj8c2778ism9ryi7",
         "createdAt": "2026-12-11T16:58:02.504Z",
-        "status": "triggering",
+        "status": "running",
         "history": [
           {
             "status": "triggering",
             "at": "2026-12-11T16:58:02.504Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-11T16:58:04.245Z"
           }
         ]
       }
