@@ -2529,7 +2529,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "running",
+      "status": "ready",
       "snapshotId": "sd_mxhqpaqg26ji10eygl",
       "recordCount": null,
       "createdAt": "2026-12-10T15:56:38.821Z",
@@ -2549,6 +2549,10 @@
         {
           "status": "running",
           "at": "2026-12-10T15:56:42.550Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-11T16:52:56.051Z"
         }
       ],
       "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
@@ -12101,7 +12105,7 @@
         "id": "instagram-reels:2026-12-10:jy-park",
         "snapshotId": "sd_mxhqpaqg26ji10eygl",
         "createdAt": "2026-12-10T15:56:40.793Z",
-        "status": "running",
+        "status": "ready",
         "history": [
           {
             "status": "triggering",
@@ -12110,6 +12114,10 @@
           {
             "status": "running",
             "at": "2026-12-10T15:56:42.550Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-11T16:52:56.051Z"
           }
         ],
         "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
