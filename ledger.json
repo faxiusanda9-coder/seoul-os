@@ -2866,12 +2866,12 @@
       "slot": "instagram-reels:2026-12-12",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxkljlwu15zs1bstly",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-12T15:55:34.513Z",
-      "completedAt": null,
+      "completedAt": "2026-12-12T15:56:57.316Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -2891,6 +2891,10 @@
         {
           "status": "ready",
           "at": "2026-12-12T15:56:55.440Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-12T15:56:57.316Z"
         }
       ]
     }
@@ -13438,7 +13442,7 @@
         "id": "instagram-reels:2026-12-12:niziu",
         "snapshotId": "sd_mxkljlwu15zs1bstly",
         "createdAt": "2026-12-12T15:55:35.886Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -13451,8 +13455,111 @@
           {
             "status": "ready",
             "at": "2026-12-12T15:56:55.440Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-12T15:56:57.316Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-DgaQmgdy3A4",
+            "artistId": "niziu",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-01T15:05:13.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DgaQmgdy3A4/",
+            "embedUrl": "https://www.instagram.com/reel/DgaQmgdy3A4/embed/",
+            "officialAccountUrl": "https://www.instagram.com/niziu_info_official/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-12T15:56:57.316Z",
+            "lastValidatedAt": "2026-12-12T15:56:57.316Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxkljlwu15zs1bstly",
+              "videoId": "DgaQmgdy3A4",
+              "authorHandle": "niziu_info_official",
+              "authorProfileUrl": "https://www.instagram.com/niziu_info_official/",
+              "originalUrl": "https://www.instagram.com/p/DgaQmgdy3A4/",
+              "rawCreateTime": "2026-12-01T15:05:13.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-12T15:56:57.316Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-DgaQzn6PplY",
+            "artistId": "niziu",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-01T15:07:49.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DgaQzn6PplY/",
+            "embedUrl": "https://www.instagram.com/reel/DgaQzn6PplY/embed/",
+            "officialAccountUrl": "https://www.instagram.com/niziu_info_official/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-12T15:56:57.316Z",
+            "lastValidatedAt": "2026-12-12T15:56:57.316Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxkljlwu15zs1bstly",
+              "videoId": "DgaQzn6PplY",
+              "authorHandle": "niziu_info_official",
+              "authorProfileUrl": "https://www.instagram.com/niziu_info_official/",
+              "originalUrl": "https://www.instagram.com/p/DgaQzn6PplY/",
+              "rawCreateTime": "2026-12-01T15:07:49.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-12T15:56:57.316Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-12T15:56:57.316Z"
       }
     ]
   }
