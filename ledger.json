@@ -2992,12 +2992,12 @@
       "slot": "instagram-reels:2026-12-12",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxklodoa2ppmtapfsa",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-12T15:59:16.936Z",
-      "completedAt": null,
+      "completedAt": "2026-12-12T16:00:06.615Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -3017,6 +3017,10 @@
         {
           "status": "ready",
           "at": "2026-12-12T16:00:04.822Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-12T16:00:06.615Z"
         }
       ]
     }
@@ -13930,7 +13934,7 @@
         "id": "instagram-reels:2026-12-12:2pm",
         "snapshotId": "sd_mxklodoa2ppmtapfsa",
         "createdAt": "2026-12-12T15:59:18.446Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -13943,8 +13947,111 @@
           {
             "status": "ready",
             "at": "2026-12-12T16:00:04.822Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-12T16:00:06.615Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-DgewgZ-hCzl",
+            "artistId": "2pm",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-03T09:00:51.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DgewgZ-hCzl/",
+            "embedUrl": "https://www.instagram.com/reel/DgewgZ-hCzl/embed/",
+            "officialAccountUrl": "https://www.instagram.com/real_2pmstagram/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-12T16:00:06.615Z",
+            "lastValidatedAt": "2026-12-12T16:00:06.615Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxklodoa2ppmtapfsa",
+              "videoId": "DgewgZ-hCzl",
+              "authorHandle": "real_2pmstagram",
+              "authorProfileUrl": "https://www.instagram.com/real_2pmstagram/",
+              "originalUrl": "https://www.instagram.com/p/DgewgZ-hCzl/",
+              "rawCreateTime": "2026-12-03T09:00:51.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-12T16:00:06.615Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-DgbwQ_6RXXv",
+            "artistId": "2pm",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-02T05:00:05.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DgbwQ_6RXXv/",
+            "embedUrl": "https://www.instagram.com/reel/DgbwQ_6RXXv/embed/",
+            "officialAccountUrl": "https://www.instagram.com/real_2pmstagram/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-12T16:00:06.615Z",
+            "lastValidatedAt": "2026-12-12T16:00:06.615Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxklodoa2ppmtapfsa",
+              "videoId": "DgbwQ_6RXXv",
+              "authorHandle": "real_2pmstagram",
+              "authorProfileUrl": "https://www.instagram.com/real_2pmstagram/",
+              "originalUrl": "https://www.instagram.com/p/DgbwQ_6RXXv/",
+              "rawCreateTime": "2026-12-02T05:00:05.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-12T16:00:06.615Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-12T16:00:06.615Z"
       }
     ]
   }
