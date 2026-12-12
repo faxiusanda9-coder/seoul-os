@@ -2783,7 +2783,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "running",
+      "status": "ready",
       "snapshotId": "sd_mxklfsh3j92jdar0v",
       "recordCount": null,
       "createdAt": "2026-12-12T15:52:36.521Z",
@@ -2803,6 +2803,10 @@
         {
           "status": "running",
           "at": "2026-12-12T15:52:39.448Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-12T15:53:48.410Z"
         }
       ]
     }
@@ -13116,7 +13120,7 @@
         "id": "instagram-reels:2026-12-12:xdinary-heroes",
         "snapshotId": "sd_mxklfsh3j92jdar0v",
         "createdAt": "2026-12-12T15:52:37.821Z",
-        "status": "running",
+        "status": "ready",
         "history": [
           {
             "status": "triggering",
@@ -13125,6 +13129,10 @@
           {
             "status": "running",
             "at": "2026-12-12T15:52:39.448Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-12T15:53:48.410Z"
           }
         ]
       }
