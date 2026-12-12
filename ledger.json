@@ -2993,7 +2993,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-12T15:59:16.936Z",
@@ -3004,7 +3004,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/48994023032",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-12T15:59:18.446Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -13902,6 +13908,27 @@
           }
         ],
         "settledAt": "2026-12-12T15:59:15.558Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-12:2pm",
+        "artistId": "2pm",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/real_2pmstagram/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-12:2pm",
+        "snapshotId": null,
+        "createdAt": "2026-12-12T15:59:18.446Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-12T15:59:18.446Z"
+          }
+        ]
       }
     ]
   }
