@@ -2825,7 +2825,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-12T15:53:51.531Z",
@@ -2836,7 +2836,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/48994023032",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-12T15:53:52.944Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -13236,6 +13242,27 @@
           }
         ],
         "settledAt": "2026-12-12T15:53:50.106Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-12:kickflip",
+        "artistId": "kickflip",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/kickflip_jype/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-12:kickflip",
+        "snapshotId": null,
+        "createdAt": "2026-12-12T15:53:52.944Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-12T15:53:52.944Z"
+          }
+        ]
       }
     ]
   }
