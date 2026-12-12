@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-11T14:11:44.441Z",
+  "fetchedAt": "2026-12-12T14:05:59.349Z",
   "items": [
+    {
+      "id": "yt-NsO3yfpEdNs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "NsO3yfpEdNs",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "하지하지마",
+      "description": "#KickFlip #킥플립",
+      "thumbnail": "https://i.ytimg.com/vi/NsO3yfpEdNs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/NsO3yfpEdNs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/NsO3yfpEdNs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/NsO3yfpEdNs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/NsO3yfpEdNs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/NsO3yfpEdNs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-12T13:30:27.000Z",
+      "url": "https://www.youtube.com/watch?v=NsO3yfpEdNs",
+      "fetchedAt": "2026-12-12T14:05:59.349Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt--MfIejqzPCU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "-MfIejqzPCU",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "ℒ𝑜𝓋𝑒 𝒾𝓈 ℬ𝓁𝒾𝓃𝒹",
+      "description": "#KickFlip #킥플립\n#Donghwa #Minje #Keiju",
+      "thumbnail": "https://i.ytimg.com/vi/-MfIejqzPCU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/-MfIejqzPCU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/-MfIejqzPCU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/-MfIejqzPCU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/-MfIejqzPCU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/-MfIejqzPCU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-12T08:00:24.000Z",
+      "url": "https://www.youtube.com/watch?v=-MfIejqzPCU",
+      "fetchedAt": "2026-12-12T14:05:59.349Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-mHmcoYyta0w",
       "source": {
@@ -2332,9 +2452,9 @@
       ],
       "publishedAt": "2026-11-26T11:00:23.000Z",
       "url": "https://www.youtube.com/watch?v=r7JLKLeBcms",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
+      "fetchedAt": "2026-12-12T14:05:59.349Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
+      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2392,9 +2512,9 @@
       ],
       "publishedAt": "2026-11-26T10:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=Zrkk7uKpQjE",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
+      "fetchedAt": "2026-12-12T14:05:59.349Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
+      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2452,9 +2572,9 @@
       ],
       "publishedAt": "2026-11-26T09:00:38.000Z",
       "url": "https://www.youtube.com/watch?v=fxJqWBNO4As",
-      "fetchedAt": "2026-11-26T21:07:30.028Z",
+      "fetchedAt": "2026-12-12T14:05:59.349Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-26T21:07:30.028Z",
+      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2949,126 +3069,6 @@
       "fetchedAt": "2026-12-05T20:03:26.708Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-05T20:03:26.708Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-xwcb1rW9xdc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "xwcb1rW9xdc",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "미야옹",
-      "description": "#KickFlip #킥플립\n#Kyehoon #Keiju",
-      "thumbnail": "https://i.ytimg.com/vi/xwcb1rW9xdc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/xwcb1rW9xdc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/xwcb1rW9xdc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/xwcb1rW9xdc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/xwcb1rW9xdc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/xwcb1rW9xdc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-20T10:00:21.000Z",
-      "url": "https://www.youtube.com/watch?v=xwcb1rW9xdc",
-      "fetchedAt": "2026-12-05T20:03:26.708Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-FlzCg9HEZj8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "FlzCg9HEZj8",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "KickFlip trip vibe✨",
-      "description": "#KickFlip #킥플립\n#KICKOFFTHELA",
-      "thumbnail": "https://i.ytimg.com/vi/FlzCg9HEZj8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/FlzCg9HEZj8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/FlzCg9HEZj8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/FlzCg9HEZj8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/FlzCg9HEZj8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/FlzCg9HEZj8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T11:00:00.000Z",
-      "url": "https://www.youtube.com/watch?v=FlzCg9HEZj8",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
       "type": "other",
       "category": "other",
       "classification": {
