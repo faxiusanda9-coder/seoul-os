@@ -2825,7 +2825,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "running",
+      "status": "ready",
       "snapshotId": "sd_mxklhek7bkbsck2wq",
       "recordCount": null,
       "createdAt": "2026-12-12T15:53:51.531Z",
@@ -2845,6 +2845,10 @@
         {
           "status": "running",
           "at": "2026-12-12T15:53:54.724Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-12T15:55:31.271Z"
         }
       ]
     }
@@ -13260,7 +13264,7 @@
         "id": "instagram-reels:2026-12-12:kickflip",
         "snapshotId": "sd_mxklhek7bkbsck2wq",
         "createdAt": "2026-12-12T15:53:52.944Z",
-        "status": "running",
+        "status": "ready",
         "history": [
           {
             "status": "triggering",
@@ -13269,6 +13273,10 @@
           {
             "status": "running",
             "at": "2026-12-12T15:53:54.724Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-12T15:55:31.271Z"
           }
         ]
       }
