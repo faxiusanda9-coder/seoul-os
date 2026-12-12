@@ -3119,7 +3119,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "running",
+      "status": "ready",
       "snapshotId": "sd_mxklsun21c1jilb1ng",
       "recordCount": null,
       "createdAt": "2026-12-12T16:02:45.686Z",
@@ -3139,6 +3139,10 @@
         {
           "status": "running",
           "at": "2026-12-12T16:02:48.777Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-12T16:04:13.174Z"
         }
       ]
     }
@@ -14400,7 +14404,7 @@
         "id": "instagram-reels:2026-12-12:girlset",
         "snapshotId": "sd_mxklsun21c1jilb1ng",
         "createdAt": "2026-12-12T16:02:47.037Z",
-        "status": "running",
+        "status": "ready",
         "history": [
           {
             "status": "triggering",
@@ -14409,6 +14413,10 @@
           {
             "status": "running",
             "at": "2026-12-12T16:02:48.777Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-12T16:04:13.174Z"
           }
         ]
       }
