@@ -3329,7 +3329,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "running",
+      "status": "ready",
       "snapshotId": "sd_mxlynj6t16cfaqbayj",
       "recordCount": null,
       "createdAt": "2026-12-13T14:50:18.885Z",
@@ -3349,6 +3349,10 @@
         {
           "status": "running",
           "at": "2026-12-13T14:50:21.825Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-13T14:54:59.888Z"
         }
       ]
     }
@@ -15006,7 +15010,7 @@
         "id": "instagram-reels:2026-12-13:itzy",
         "snapshotId": "sd_mxlynj6t16cfaqbayj",
         "createdAt": "2026-12-13T14:50:20.141Z",
-        "status": "running",
+        "status": "ready",
         "history": [
           {
             "status": "triggering",
@@ -15015,6 +15019,10 @@
           {
             "status": "running",
             "at": "2026-12-13T14:50:21.825Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-13T14:54:59.888Z"
           }
         ]
       }
