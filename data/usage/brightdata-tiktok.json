@@ -3149,6 +3149,90 @@
           "at": "2026-12-12T16:04:14.838Z"
         }
       ]
+    },
+    {
+      "id": "29ed281e-ff07-40af-9377-f40162d2d689",
+      "artistId": "twice",
+      "slot": "2026-12-13T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxlb92im1jq7sqjxvr",
+      "recordCount": 8,
+      "createdAt": "2026-12-13T03:55:14.008Z",
+      "completedAt": "2026-12-13T03:57:43.382Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
+    },
+    {
+      "id": "f2a84c4b-34cd-4a13-873f-27270bfbaf96",
+      "artistId": "stray-kids",
+      "slot": "2026-12-13T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxlbcas0w0vjoi915",
+      "recordCount": 8,
+      "createdAt": "2026-12-13T03:57:44.844Z",
+      "completedAt": "2026-12-13T04:06:07.842Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
+    },
+    {
+      "id": "8b37c72c-4678-4b10-ae44-e3460ad72214",
+      "artistId": "nmixx",
+      "slot": "2026-12-13T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxlbn3zi2kmgpck6hn",
+      "recordCount": 8,
+      "createdAt": "2026-12-13T04:06:09.309Z",
+      "completedAt": "2026-12-13T04:11:35.040Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
+    },
+    {
+      "id": "87c656db-d0bd-4052-bec8-02edaf1da232",
+      "artistId": "nexz",
+      "slot": "2026-12-13T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxlbu4fywfm01dg5w",
+      "recordCount": 8,
+      "createdAt": "2026-12-13T04:11:36.470Z",
+      "completedAt": "2026-12-13T04:18:15.293Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
+    },
+    {
+      "id": "52a73e1e-b3aa-4218-a738-cdbf3e4c528e",
+      "artistId": "itzy",
+      "slot": "2026-12-13T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxlc2p7w268q73ra46",
+      "recordCount": 8,
+      "createdAt": "2026-12-13T04:18:16.661Z",
+      "completedAt": "2026-12-13T04:20:56.222Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
+    },
+    {
+      "id": "879bcd2b-5e75-4fc0-84e7-0ffb31af39a0",
+      "artistId": "niziu",
+      "slot": "2026-12-13T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "complete",
+      "snapshotId": "sd_mxlc65g1glt6lkfrs",
+      "recordCount": 8,
+      "createdAt": "2026-12-13T04:20:57.581Z",
+      "completedAt": "2026-12-13T04:27:26.044Z",
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
