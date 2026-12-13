@@ -3245,7 +3245,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-13T14:47:53.647Z",
@@ -3256,7 +3256,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/49123595202",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-13T14:47:55.030Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -14634,6 +14640,27 @@
           }
         ],
         "settledAt": "2026-12-12T16:04:14.838Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-13:twice",
+        "artistId": "twice",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/twicetagram/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-13:twice",
+        "snapshotId": null,
+        "createdAt": "2026-12-13T14:47:55.030Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-13T14:47:55.030Z"
+          }
+        ]
       }
     ]
   }
