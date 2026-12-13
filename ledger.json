@@ -3749,8 +3749,8 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "triggering",
-      "snapshotId": null,
+      "status": "running",
+      "snapshotId": "sd_mxlzc82d1amb2z8m3x",
       "recordCount": null,
       "createdAt": "2026-12-13T15:09:30.864Z",
       "completedAt": null,
@@ -3765,6 +3765,10 @@
         {
           "status": "triggering",
           "at": "2026-12-13T15:09:32.260Z"
+        },
+        {
+          "status": "running",
+          "at": "2026-12-13T15:09:33.810Z"
         }
       ]
     }
@@ -16680,13 +16684,17 @@
         ],
         "limit": 2,
         "id": "instagram-reels:2026-12-13:yaochen",
-        "snapshotId": null,
+        "snapshotId": "sd_mxlzc82d1amb2z8m3x",
         "createdAt": "2026-12-13T15:09:32.260Z",
-        "status": "triggering",
+        "status": "running",
         "history": [
           {
             "status": "triggering",
             "at": "2026-12-13T15:09:32.260Z"
+          },
+          {
+            "status": "running",
+            "at": "2026-12-13T15:09:33.810Z"
           }
         ]
       }
