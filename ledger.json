@@ -3244,12 +3244,12 @@
       "slot": "instagram-reels:2026-12-13",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxlykf7p1eskvdmyyj",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-13T14:47:53.647Z",
-      "completedAt": null,
+      "completedAt": "2026-12-13T14:49:12.579Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -3269,6 +3269,10 @@
         {
           "status": "ready",
           "at": "2026-12-13T14:49:11.019Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-13T14:49:12.579Z"
         }
       ]
     }
@@ -14662,7 +14666,7 @@
         "id": "instagram-reels:2026-12-13:twice",
         "snapshotId": "sd_mxlykf7p1eskvdmyyj",
         "createdAt": "2026-12-13T14:47:55.030Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -14675,8 +14679,111 @@
           {
             "status": "ready",
             "at": "2026-12-13T14:49:11.019Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-13T14:49:12.579Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-Dg2hg_zSENx",
+            "artistId": "twice",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-12T14:32:17.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Dg2hg_zSENx/",
+            "embedUrl": "https://www.instagram.com/reel/Dg2hg_zSENx/embed/",
+            "officialAccountUrl": "https://www.instagram.com/twicetagram/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-13T14:49:12.578Z",
+            "lastValidatedAt": "2026-12-13T14:49:12.578Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxlykf7p1eskvdmyyj",
+              "videoId": "Dg2hg_zSENx",
+              "authorHandle": "twicetagram",
+              "authorProfileUrl": "https://www.instagram.com/twicetagram/",
+              "originalUrl": "https://www.instagram.com/p/Dg2hg_zSENx/",
+              "rawCreateTime": "2026-12-12T14:32:17.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-13T14:49:12.578Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-Df826O5y7rV",
+            "artistId": "twice",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-11-20T05:03:12.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Df826O5y7rV/",
+            "embedUrl": "https://www.instagram.com/reel/Df826O5y7rV/embed/",
+            "officialAccountUrl": "https://www.instagram.com/twicetagram/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-13T14:49:12.579Z",
+            "lastValidatedAt": "2026-12-13T14:49:12.579Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxlykf7p1eskvdmyyj",
+              "videoId": "Df826O5y7rV",
+              "authorHandle": "twicetagram",
+              "authorProfileUrl": "https://www.instagram.com/twicetagram/",
+              "originalUrl": "https://www.instagram.com/p/Df826O5y7rV/",
+              "rawCreateTime": "2026-11-20T05:03:12.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-13T14:49:12.579Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-13T14:49:12.579Z"
       }
     ]
   }
