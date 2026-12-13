@@ -3412,12 +3412,12 @@
       "slot": "instagram-reels:2026-12-13",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxlyv79t21pm260s04",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-13T14:56:16.333Z",
-      "completedAt": null,
+      "completedAt": "2026-12-13T14:58:14.800Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -3437,6 +3437,10 @@
         {
           "status": "ready",
           "at": "2026-12-13T14:58:13.349Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-13T14:58:14.800Z"
         }
       ]
     }
@@ -15358,7 +15362,7 @@
         "id": "instagram-reels:2026-12-13:day6",
         "snapshotId": "sd_mxlyv79t21pm260s04",
         "createdAt": "2026-12-13T14:56:17.842Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -15371,8 +15375,111 @@
           {
             "status": "ready",
             "at": "2026-12-13T14:58:13.349Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-13T14:58:14.800Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-DbSmllqP-aQ",
+            "artistId": "day6",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-07-27T09:07:27.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DbSmllqP-aQ/",
+            "embedUrl": "https://www.instagram.com/reel/DbSmllqP-aQ/embed/",
+            "officialAccountUrl": "https://www.instagram.com/day6kilogram/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-13T14:58:14.800Z",
+            "lastValidatedAt": "2026-12-13T14:58:14.800Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxlyv79t21pm260s04",
+              "videoId": "DbSmllqP-aQ",
+              "authorHandle": "day6kilogram",
+              "authorProfileUrl": "https://www.instagram.com/day6kilogram/",
+              "originalUrl": "https://www.instagram.com/p/DbSmllqP-aQ/",
+              "rawCreateTime": "2026-07-27T09:07:27.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-13T14:58:14.800Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-DbSmRfMP4d_",
+            "artistId": "day6",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-07-27T09:05:07.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/DbSmRfMP4d_/",
+            "embedUrl": "https://www.instagram.com/reel/DbSmRfMP4d_/embed/",
+            "officialAccountUrl": "https://www.instagram.com/day6kilogram/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-13T14:58:14.800Z",
+            "lastValidatedAt": "2026-12-13T14:58:14.800Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxlyv79t21pm260s04",
+              "videoId": "DbSmRfMP4d_",
+              "authorHandle": "day6kilogram",
+              "authorProfileUrl": "https://www.instagram.com/day6kilogram/",
+              "originalUrl": "https://www.instagram.com/p/DbSmRfMP4d_/",
+              "rawCreateTime": "2026-07-27T09:05:07.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-13T14:58:14.800Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-13T14:58:14.800Z"
       }
     ]
   }
