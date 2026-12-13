@@ -3707,7 +3707,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-13T15:08:07.736Z",
@@ -3718,7 +3718,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/49123595202",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-13T15:08:09.053Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -16488,6 +16494,27 @@
           }
         ],
         "settledAt": "2026-12-13T15:08:06.063Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-13:boy-story",
+        "artistId": "boy-story",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/official_boystory/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-13:boy-story",
+        "snapshotId": null,
+        "createdAt": "2026-12-13T15:08:09.053Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-13T15:08:09.053Z"
+          }
+        ]
       }
     ]
   }
