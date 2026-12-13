@@ -3287,7 +3287,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "running",
+      "status": "ready",
       "snapshotId": "sd_mxlym510400tlard6",
       "recordCount": null,
       "createdAt": "2026-12-13T14:49:13.900Z",
@@ -3307,6 +3307,10 @@
         {
           "status": "running",
           "at": "2026-12-13T14:49:16.821Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-13T14:50:15.870Z"
         }
       ]
     }
@@ -14832,7 +14836,7 @@
         "id": "instagram-reels:2026-12-13:stray-kids",
         "snapshotId": "sd_mxlym510400tlard6",
         "createdAt": "2026-12-13T14:49:15.196Z",
-        "status": "running",
+        "status": "ready",
         "history": [
           {
             "status": "triggering",
@@ -14841,6 +14845,10 @@
           {
             "status": "running",
             "at": "2026-12-13T14:49:16.821Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-13T14:50:15.870Z"
           }
         ]
       }
