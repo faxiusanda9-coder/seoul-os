@@ -3581,7 +3581,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-13T15:03:36.162Z",
@@ -3592,7 +3592,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/49123595202",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-13T15:03:37.447Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -15996,6 +16002,27 @@
           }
         ],
         "settledAt": "2026-12-13T15:03:34.816Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-13:nexz",
+        "artistId": "nexz",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/real_nexz/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-13:nexz",
+        "snapshotId": null,
+        "createdAt": "2026-12-13T15:03:37.447Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-13T15:03:37.447Z"
+          }
+        ]
       }
     ]
   }
