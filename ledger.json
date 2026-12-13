@@ -3205,6 +3205,20 @@
       "completedAt": "2026-12-13T04:18:15.293Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "52a73e1e-b3aa-4218-a738-cdbf3e4c528e",
+      "artistId": "itzy",
+      "slot": "2026-12-13T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-13T04:18:16.661Z",
+      "completedAt": null,
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
