@@ -3212,11 +3212,11 @@
       "slot": "2026-12-13T00:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxlc2p7w268q73ra46",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-13T04:18:16.661Z",
-      "completedAt": null,
+      "completedAt": "2026-12-13T04:20:56.222Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
