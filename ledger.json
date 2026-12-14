@@ -4190,7 +4190,8 @@
           "status": "running",
           "at": "2026-12-14T16:12:36.487Z"
         }
-      ]
+      ],
+      "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
     }
   ],
   "acceptance": {
@@ -18094,7 +18095,8 @@
             "status": "running",
             "at": "2026-12-14T16:12:36.487Z"
           }
-        ]
+        ],
+        "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
       }
     ]
   }
