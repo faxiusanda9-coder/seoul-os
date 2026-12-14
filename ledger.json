@@ -3849,6 +3849,20 @@
       "completedAt": "2026-12-14T03:25:01.766Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
+    },
+    {
+      "id": "5b3c5ab0-0dfe-40ca-acb1-cef06ba28c2c",
+      "artistId": "nmixx",
+      "slot": "2026-12-14T00:00:00.000Z",
+      "month": "2026-12",
+      "limit": 8,
+      "state": "reserved",
+      "snapshotId": null,
+      "recordCount": null,
+      "createdAt": "2026-12-14T03:25:03.011Z",
+      "completedAt": null,
+      "purpose": "scheduled-free-only",
+      "creditLimit": 8
     }
   ],
   "acceptance": {
