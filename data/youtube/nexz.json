@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-13T12:21:52.898Z",
+  "fetchedAt": "2026-12-14T13:06:57.799Z",
   "items": [
+    {
+      "id": "yt-328jcch6-GY",
+      "source": {
+        "platform": "youtube",
+        "videoId": "328jcch6-GY",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "All I want is NEX2Y❆ ͙͛ ˚ | #NEXZ",
+      "description": "#NEXZ #NEX2Y\n#NEXZ_2ND_FANMEETING\n#MERRY_MERRY_NEX2Y\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/328jcch6-GY/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/328jcch6-GY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/328jcch6-GY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/328jcch6-GY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/328jcch6-GY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/328jcch6-GY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-14T09:00:18.000Z",
+      "url": "https://www.youtube.com/watch?v=328jcch6-GY",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-tLKGzLaTh60",
       "source": {
@@ -2042,9 +2102,9 @@
       ],
       "publishedAt": "2026-11-28T13:59:42.000Z",
       "url": "https://www.youtube.com/watch?v=3WljcEit6iA",
-      "fetchedAt": "2026-11-28T19:42:36.199Z",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2102,9 +2162,9 @@
       ],
       "publishedAt": "2026-11-28T12:28:46.000Z",
       "url": "https://www.youtube.com/watch?v=cCjfsaTtk04",
-      "fetchedAt": "2026-11-28T19:42:36.199Z",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2954,66 +3014,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-VPxw7JM3cPc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "VPxw7JM3cPc",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "filmed/edited by 𝓝𝓪𝓷𝓲, 𝓡𝓲𝓱𝓪𝓷 ❣️ | #TOMOYA  #YU",
-      "description": "#NEXZ #TOMOYA  #YU\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/VPxw7JM3cPc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/VPxw7JM3cPc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/VPxw7JM3cPc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/VPxw7JM3cPc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/VPxw7JM3cPc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/VPxw7JM3cPc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T13:00:00.000Z",
-      "url": "https://www.youtube.com/watch?v=VPxw7JM3cPc",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

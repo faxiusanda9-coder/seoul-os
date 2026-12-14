@@ -4,8 +4,188 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-13T12:21:52.898Z",
+  "fetchedAt": "2026-12-14T13:06:57.799Z",
   "items": [
+    {
+      "id": "yt-WbSnfkIB1qE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "WbSnfkIB1qE",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "#KIMCHAEWON 님과의 #LovesickChallenge 덕분에 𝙼𝚊𝚍𝚎 𝙼𝚢 𝙽𝚒𝚐𝚑𝚝✨ #ITZY #CHAERYEONG #채령 #LE_SSERAFIM",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/WbSnfkIB1qE/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/WbSnfkIB1qE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/WbSnfkIB1qE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/WbSnfkIB1qE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/WbSnfkIB1qE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/WbSnfkIB1qE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-14T10:30:31.000Z",
+      "url": "https://www.youtube.com/watch?v=WbSnfkIB1qE",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-gIoQZARXFCI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "gIoQZARXFCI",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "있지네 인내심 테스트 🐰🐶👊⁉️ #ITZY #MIDZY #YEJI #예지 #LIA #리아 #YUNA #유나 #shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/gIoQZARXFCI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/gIoQZARXFCI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/gIoQZARXFCI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/gIoQZARXFCI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/gIoQZARXFCI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/gIoQZARXFCI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-14T07:40:33.000Z",
+      "url": "https://www.youtube.com/watch?v=gIoQZARXFCI",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-f4ihnT0NhME",
+      "source": {
+        "platform": "youtube",
+        "videoId": "f4ihnT0NhME",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "흥칫뿡 ( ,,•̀⤙•́,, ) #ITZY #YEJI #예지 #YUNA #유나 #shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/f4ihnT0NhME/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/f4ihnT0NhME/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/f4ihnT0NhME/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/f4ihnT0NhME/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/f4ihnT0NhME/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/f4ihnT0NhME/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-13T13:15:25.000Z",
+      "url": "https://www.youtube.com/watch?v=f4ihnT0NhME",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-SuzFD0p_AoE",
       "source": {
@@ -2878,193 +3058,6 @@
       ],
       "publishedAt": "2026-11-19T12:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=ZAechq-bK-M",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-QvG0FcuT14E",
-      "source": {
-        "platform": "youtube",
-        "videoId": "QvG0FcuT14E",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "CHAERYEONG 'Lovesick' Dance Practice BEHIND",
-      "description": "CHAERYEONG 'Lovesick' Dance Practice BEHIND\n\nCHAERYEONG 'Lovesick'\nhttp://CHAERYEONG.lnk.to/Lovesick\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://",
-      "thumbnail": "https://i.ytimg.com/vi/QvG0FcuT14E/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/QvG0FcuT14E/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/QvG0FcuT14E/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/QvG0FcuT14E/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/QvG0FcuT14E/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/QvG0FcuT14E/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/QvG0FcuT14E/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-19T11:00:04.000Z",
-      "url": "https://www.youtube.com/watch?v=QvG0FcuT14E",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "performance",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-vyGkP0h6TJo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "vyGkP0h6TJo",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "#SUNGCHAN 님도 𝐬𝐭𝐚𝐲 𝐮𝐩 𝐚𝐥𝐥 𝐧𝐢𝐠𝐡𝐭 #LovesickChallenge 🦌🍿 #ITZY #CHAERYEONG #RIIZE",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/vyGkP0h6TJo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/vyGkP0h6TJo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/vyGkP0h6TJo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/vyGkP0h6TJo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/vyGkP0h6TJo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/vyGkP0h6TJo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T10:20:18.000Z",
-      "url": "https://www.youtube.com/watch?v=vyGkP0h6TJo",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-rJX7gN6_oFg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "rJX7gN6_oFg",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "( ˙꒳​˙ ≡ ˙꒳​˙ ) 🎶 #ITZY #수확여행 #ITZY_Harvestrip",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/rJX7gN6_oFg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/rJX7gN6_oFg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/rJX7gN6_oFg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/rJX7gN6_oFg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/rJX7gN6_oFg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/rJX7gN6_oFg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T09:35:20.000Z",
-      "url": "https://www.youtube.com/watch?v=rJX7gN6_oFg",
       "fetchedAt": "2026-12-05T06:44:13.111Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-05T06:44:13.111Z",

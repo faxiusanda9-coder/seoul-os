@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-13T12:21:52.898Z",
+  "fetchedAt": "2026-12-14T13:06:57.799Z",
   "items": [
+    {
+      "id": "yt-u7ZPfmUIVEc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "u7ZPfmUIVEc",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "🤭🥺emoji😊😉#RIKU #MIIHI #NiziU #니쥬 #WithU",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/u7ZPfmUIVEc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/u7ZPfmUIVEc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/u7ZPfmUIVEc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/u7ZPfmUIVEc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/u7ZPfmUIVEc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/u7ZPfmUIVEc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-14T07:00:28.000Z",
+      "url": "https://www.youtube.com/watch?v=u7ZPfmUIVEc",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-xFTW-IMUHm4",
       "source": {
@@ -2966,69 +3026,9 @@
       ],
       "publishedAt": "2026-11-29T03:00:09.000Z",
       "url": "https://www.youtube.com/watch?v=40HG6B2bl2g",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Eop3ueUSVqc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Eop3ueUSVqc",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "クリスマスまでいっぱい聴いてね🎁❤️‍🔥#MAYA #MIIHI#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/Eop3ueUSVqc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Eop3ueUSVqc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Eop3ueUSVqc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Eop3ueUSVqc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Eop3ueUSVqc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Eop3ueUSVqc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-28T13:30:25.000Z",
-      "url": "https://www.youtube.com/watch?v=Eop3ueUSVqc",
-      "fetchedAt": "2026-11-28T19:42:36.199Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-28T19:42:36.199Z",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
       "type": "other",
       "category": "other",
       "classification": {

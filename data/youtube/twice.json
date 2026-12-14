@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-13T12:21:52.898Z",
+  "fetchedAt": "2026-12-14T13:06:57.799Z",
   "items": [
+    {
+      "id": "yt-ASc8GmQRv-0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ASc8GmQRv-0",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "With BABY ANGEL #MOMO 🩵🩷 #TWICE #트와이스 #NAYEON #나연 #MOMO #모모#NA_sty #BABY_ANGEL",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ASc8GmQRv-0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ASc8GmQRv-0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ASc8GmQRv-0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ASc8GmQRv-0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ASc8GmQRv-0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ASc8GmQRv-0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-14T04:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=ASc8GmQRv-0",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-PeDt6zFRGVk",
       "source": {
@@ -1618,9 +1678,9 @@
       ],
       "publishedAt": "2026-11-29T05:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=gDsJBLRiNoQ",
-      "fetchedAt": "2026-11-29T06:21:45.897Z",
+      "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T06:21:45.897Z",
+      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2941,66 +3001,6 @@
       "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-09T10:22:11.721Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-uIR0WEbB-z8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "uIR0WEbB-z8",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "☀️☁️ #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "☀️☁️\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/uIR0WEbB-z8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/uIR0WEbB-z8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/uIR0WEbB-z8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/uIR0WEbB-z8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/uIR0WEbB-z8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/uIR0WEbB-z8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-23T06:00:37.000Z",
-      "url": "https://www.youtube.com/watch?v=uIR0WEbB-z8",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
       "type": "other",
       "category": "other",
       "classification": {
