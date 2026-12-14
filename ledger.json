@@ -3856,11 +3856,11 @@
       "slot": "2026-12-14T00:00:00.000Z",
       "month": "2026-12",
       "limit": 8,
-      "state": "reserved",
+      "state": "complete",
       "snapshotId": "sd_mxmpm3e21e7zb66um3",
-      "recordCount": null,
+      "recordCount": 8,
       "createdAt": "2026-12-14T03:25:03.011Z",
-      "completedAt": null,
+      "completedAt": "2026-12-14T03:27:32.305Z",
       "purpose": "scheduled-free-only",
       "creditLimit": 8
     }
