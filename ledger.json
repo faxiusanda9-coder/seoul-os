@@ -4463,12 +4463,12 @@
       "slot": "instagram-reels:2026-12-16",
       "month": "2026-12",
       "limit": 2,
-      "state": "reserved",
-      "status": "ready",
+      "state": "complete",
+      "status": "settled",
       "snapshotId": "sd_mxp6hi8l24l7t3rppx",
-      "recordCount": null,
+      "recordCount": 2,
       "createdAt": "2026-12-15T20:52:52.551Z",
-      "completedAt": null,
+      "completedAt": "2026-12-15T20:54:13.750Z",
       "purpose": "instagram-free-refresh",
       "creditLimit": 2,
       "maxPostRequests": 1,
@@ -4488,6 +4488,10 @@
         {
           "status": "ready",
           "at": "2026-12-15T20:54:11.949Z"
+        },
+        {
+          "status": "settled",
+          "at": "2026-12-15T20:54:13.750Z"
         }
       ]
     }
@@ -19277,7 +19281,7 @@
         "id": "instagram-reels:2026-12-16:kickflip",
         "snapshotId": "sd_mxp6hi8l24l7t3rppx",
         "createdAt": "2026-12-15T20:52:54.154Z",
-        "status": "ready",
+        "status": "settled",
         "history": [
           {
             "status": "triggering",
@@ -19290,8 +19294,111 @@
           {
             "status": "ready",
             "at": "2026-12-15T20:54:11.949Z"
+          },
+          {
+            "status": "settled",
+            "at": "2026-12-15T20:54:13.750Z"
           }
-        ]
+        ],
+        "results": [
+          {
+            "id": "ig-Dg9w661NTeE",
+            "artistId": "kickflip",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-15T10:00:12.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Dg9w661NTeE/",
+            "embedUrl": "https://www.instagram.com/reel/Dg9w661NTeE/embed/",
+            "officialAccountUrl": "https://www.instagram.com/kickflip_jype/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-15T20:54:13.750Z",
+            "lastValidatedAt": "2026-12-15T20:54:13.750Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxp6hi8l24l7t3rppx",
+              "videoId": "Dg9w661NTeE",
+              "authorHandle": "kickflip_jype",
+              "authorProfileUrl": "https://www.instagram.com/kickflip_jype/",
+              "originalUrl": "https://www.instagram.com/p/Dg9w661NTeE/",
+              "rawCreateTime": "2026-12-15T10:00:12.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-15T20:54:13.750Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          },
+          {
+            "id": "ig-Dg9qEG8NUJb",
+            "artistId": "kickflip",
+            "platform": "instagram",
+            "contentType": "reels",
+            "title": null,
+            "description": null,
+            "thumbnail": null,
+            "publishedAt": "2026-12-15T09:00:04.000Z",
+            "sourceUrl": "https://www.instagram.com/reel/Dg9qEG8NUJb/",
+            "embedUrl": "https://www.instagram.com/reel/Dg9qEG8NUJb/embed/",
+            "officialAccountUrl": "https://www.instagram.com/kickflip_jype/",
+            "verificationStatus": "account-matched",
+            "acquisitionMethod": "third-party-api",
+            "fetchedAt": "2026-12-15T20:54:13.750Z",
+            "lastValidatedAt": "2026-12-15T20:54:13.750Z",
+            "availabilityStatus": "unknown",
+            "sourceAvailability": "unknown",
+            "embedAvailability": "untested",
+            "evidenceUrl": "https://www.jype.com/en/Artist",
+            "evidenceNote": "账号归属依据已核实的官方交叉链接；Bright Data 返回的原帖、作者及时间逐条校验。只保存帖子索引，不保存视频、签名封面或互动统计；不代表 Instagram 官方 OAuth 授权或实际播放成功。",
+            "reviewedBy": "system:brightdata-instagram-author-match",
+            "thirdPartyEvidence": {
+              "provider": "brightdata-instagram-reels",
+              "datasetId": "gd_lyclm20il4r5helnj",
+              "snapshotId": "sd_mxp6hi8l24l7t3rppx",
+              "videoId": "Dg9qEG8NUJb",
+              "authorHandle": "kickflip_jype",
+              "authorProfileUrl": "https://www.instagram.com/kickflip_jype/",
+              "originalUrl": "https://www.instagram.com/p/Dg9qEG8NUJb/",
+              "rawCreateTime": "2026-12-15T09:00:04.000Z",
+              "accountEvidenceUrl": "https://www.jype.com/en/Artist",
+              "checkedAt": "2026-12-15T20:54:13.750Z"
+            },
+            "playbackCheck": {
+              "httpStatus": null,
+              "contentType": null,
+              "playable": null,
+              "browserPlaybackVerified": false,
+              "accessible": false,
+              "corsHeader": null,
+              "corsAllowsFetch": null,
+              "needProxyOrOss": false,
+              "riskFlags": [],
+              "reason": "NO_MEDIA_URL",
+              "suggestion": "No direct media URL was returned; verify the original platform player."
+            }
+          }
+        ],
+        "settledAt": "2026-12-15T20:54:13.750Z"
       }
     ]
   }
