@@ -4380,7 +4380,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "authorized",
+      "status": "triggering",
       "snapshotId": null,
       "recordCount": null,
       "createdAt": "2026-12-15T20:50:35.263Z",
@@ -4391,7 +4391,13 @@
       "authorizationSource": "explicit-user-free-refresh-2026-12-07",
       "authorizationEvidence": "https://github.com/faxiusanda9-coder/seoul-os/actions/runs/49642587860",
       "billingVerified": false,
-      "actualCashSpendUsd": null
+      "actualCashSpendUsd": null,
+      "history": [
+        {
+          "status": "triggering",
+          "at": "2026-12-15T20:50:36.746Z"
+        }
+      ]
     }
   ],
   "acceptance": {
@@ -18931,6 +18937,27 @@
           }
         ],
         "settledAt": "2026-12-15T20:50:33.743Z"
+      },
+      {
+        "taskId": "instagram-reels:2026-12-16:day6",
+        "artistId": "day6",
+        "type": "ins_reels",
+        "datasetId": "gd_lyclm20il4r5helnj",
+        "inputKind": "profile_url",
+        "urls": [
+          "https://www.instagram.com/day6kilogram/reels/"
+        ],
+        "limit": 2,
+        "id": "instagram-reels:2026-12-16:day6",
+        "snapshotId": null,
+        "createdAt": "2026-12-15T20:50:36.746Z",
+        "status": "triggering",
+        "history": [
+          {
+            "status": "triggering",
+            "at": "2026-12-15T20:50:36.746Z"
+          }
+        ]
       }
     ]
   }
