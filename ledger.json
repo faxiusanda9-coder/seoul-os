@@ -4169,7 +4169,7 @@
       "month": "2026-12",
       "limit": 2,
       "state": "reserved",
-      "status": "running",
+      "status": "ready",
       "snapshotId": "sd_mxnh15gh1ftsh32y7",
       "recordCount": null,
       "createdAt": "2026-12-14T16:12:32.964Z",
@@ -4189,6 +4189,10 @@
         {
           "status": "running",
           "at": "2026-12-14T16:12:36.487Z"
+        },
+        {
+          "status": "ready",
+          "at": "2026-12-15T20:42:28.027Z"
         }
       ],
       "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
@@ -18085,7 +18089,7 @@
         "id": "instagram-reels:2026-12-15:kickflip",
         "snapshotId": "sd_mxnh15gh1ftsh32y7",
         "createdAt": "2026-12-14T16:12:34.686Z",
-        "status": "running",
+        "status": "ready",
         "history": [
           {
             "status": "triggering",
@@ -18094,6 +18098,10 @@
           {
             "status": "running",
             "at": "2026-12-14T16:12:36.487Z"
+          },
+          {
+            "status": "ready",
+            "at": "2026-12-15T20:42:28.027Z"
           }
         ],
         "lastError": "UNKNOWN_PROVIDER_JOB_STATE"
