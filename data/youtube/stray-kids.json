@@ -4,8 +4,130 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-14T13:06:57.799Z",
+  "fetchedAt": "2026-12-15T18:56:02.612Z",
   "items": [
+    {
+      "id": "yt-Q0FMMsBZeRA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "Q0FMMsBZeRA",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "#에이핑크 #정은지 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @eunji3116",
+      "description": "#에이핑크 #정은지 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER  @eunji3116 \n\n Listen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-K",
+      "thumbnail": "https://i.ytimg.com/vi/Q0FMMsBZeRA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/Q0FMMsBZeRA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/Q0FMMsBZeRA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/Q0FMMsBZeRA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/Q0FMMsBZeRA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/Q0FMMsBZeRA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-15T13:00:38.000Z",
+      "url": "https://www.youtube.com/watch?v=Q0FMMsBZeRA",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
+    {
+      "id": "yt-tT-khGd37Oo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "tT-khGd37Oo",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "[SKZ VLOG] Felix : Sunshine Vlog 11",
+      "description": "[SKZ VLOG] 필릭스(Felix) : Sunshine Vlog 11\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nLi",
+      "thumbnail": "https://i.ytimg.com/vi/tT-khGd37Oo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/tT-khGd37Oo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/tT-khGd37Oo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/tT-khGd37Oo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/tT-khGd37Oo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/tT-khGd37Oo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-15T11:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=tT-khGd37Oo",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-rLG3Jrk5amM",
       "source": {
@@ -1867,9 +1989,9 @@
       ],
       "publishedAt": "2026-11-29T10:59:25.000Z",
       "url": "https://www.youtube.com/watch?v=6Zc4QOe6kyo",
-      "fetchedAt": "2026-11-29T20:07:36.101Z",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2896,126 +3018,6 @@
       "fetchedAt": "2026-12-01T22:21:32.073Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-01T22:21:32.073Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-M2A1hTv2WTQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "M2A1hTv2WTQ",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "댕냥스쿨 폐교 후 개학",
-      "description": "댕냥스쿨 폐교 후 개학\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.lnk.to/THAT_REMIXES \n\nStray Kids \"THIS & THAT\"\niT",
-      "thumbnail": "https://i.ytimg.com/vi/M2A1hTv2WTQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/M2A1hTv2WTQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/M2A1hTv2WTQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/M2A1hTv2WTQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/M2A1hTv2WTQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/M2A1hTv2WTQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-15T13:14:38.000Z",
-      "url": "https://www.youtube.com/watch?v=M2A1hTv2WTQ",
-      "fetchedAt": "2026-12-01T01:26:49.898Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T01:26:49.898Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-2yFY8ETwJnI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "2yFY8ETwJnI",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "중간이 없는 가을 남자🍂 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay",
-      "description": "중간이 없는 가을 남자🍂 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixe",
-      "thumbnail": "https://i.ytimg.com/vi/2yFY8ETwJnI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/2yFY8ETwJnI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/2yFY8ETwJnI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/2yFY8ETwJnI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/2yFY8ETwJnI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/2yFY8ETwJnI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-15T03:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=2yFY8ETwJnI",
-      "fetchedAt": "2026-11-30T07:01:19.812Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-30T07:01:19.812Z",
       "type": "other",
       "category": "other",
       "classification": {

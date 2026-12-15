@@ -4,8 +4,122 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-14T13:06:57.799Z",
+  "fetchedAt": "2026-12-15T18:56:02.612Z",
   "items": [
+    {
+      "id": "yt-bl9fEPoGxqE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "bl9fEPoGxqE",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "지우 라이부💗",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/bl9fEPoGxqE/sddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/bl9fEPoGxqE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/bl9fEPoGxqE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/bl9fEPoGxqE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/bl9fEPoGxqE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        }
+      ],
+      "publishedAt": "2026-12-15T12:14:07.000Z",
+      "url": "https://www.youtube.com/watch?v=bl9fEPoGxqE",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-ZR-q14HMnp8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ZR-q14HMnp8",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "𝐀𝐀𝐀 \"그 파트\" 🎼 #NMIXX #LILY #HeavySerenade #NMIXX_HeavySerenade",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ZR-q14HMnp8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ZR-q14HMnp8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ZR-q14HMnp8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ZR-q14HMnp8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ZR-q14HMnp8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ZR-q14HMnp8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-15T11:00:31.000Z",
+      "url": "https://www.youtube.com/watch?v=ZR-q14HMnp8",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-SSQr8WeamR4",
       "source": {
@@ -2949,126 +3063,6 @@
       ],
       "publishedAt": "2026-11-01T05:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=l5b5xf4IJgk",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ZqfkRwp8VJ0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ZqfkRwp8VJ0",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#적재 위한 긴 소원을 빌게 🎂 #NMIXX #SULLYOON #긴소원_BirthdayWish",
-      "description": "#적재 위한 긴 소원을 빌게 🎂 #NMIXX #SULLYOON #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_o",
-      "thumbnail": "https://i.ytimg.com/vi/ZqfkRwp8VJ0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ZqfkRwp8VJ0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ZqfkRwp8VJ0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ZqfkRwp8VJ0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ZqfkRwp8VJ0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ZqfkRwp8VJ0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-01T04:00:06.000Z",
-      "url": "https://www.youtube.com/watch?v=ZqfkRwp8VJ0",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-AaR0cxOhdt0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "AaR0cxOhdt0",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "Lᴏᴠᴇ ᴀɴᴅ ᴄᴏᴜɢʜ ᴄᴀɴ'ᴛ ʙᴇ ʜɪᴅᴅᴇɴ ♡ #NMIXX #LILY #SULLYOON #JIWOO #긴소원_BirthdayWish",
-      "description": "Lᴏᴠᴇ ᴀɴᴅ ᴄᴏᴜɢʜ ᴄᴀɴ'ᴛ ʙᴇ ʜɪᴅᴅᴇɴ ♡ #NMIXX #LILY #SULLYOON #JIWOO #긴소원_BirthdayWish\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https:/",
-      "thumbnail": "https://i.ytimg.com/vi/AaR0cxOhdt0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/AaR0cxOhdt0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/AaR0cxOhdt0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/AaR0cxOhdt0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/AaR0cxOhdt0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/AaR0cxOhdt0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-31T11:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=AaR0cxOhdt0",
       "fetchedAt": "2026-12-06T06:31:39.390Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-06T06:31:39.390Z",

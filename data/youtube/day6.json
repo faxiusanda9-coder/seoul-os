@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-14T13:06:57.799Z",
+  "fetchedAt": "2026-12-15T18:56:02.612Z",
   "items": [
+    {
+      "id": "yt-qu8LYvap3iM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "qu8LYvap3iM",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "2026 DAY6(데이식스) Special Concert 'The Present' | Spot Video",
+      "description": "2026 DAY6(데이식스) Special Concert 'The Present' | Spot Video\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twi",
+      "thumbnail": "https://i.ytimg.com/vi/qu8LYvap3iM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/qu8LYvap3iM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/qu8LYvap3iM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/qu8LYvap3iM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/qu8LYvap3iM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/qu8LYvap3iM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-14T15:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=qu8LYvap3iM",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-RMpxSRmauVM",
       "source": {
@@ -907,9 +967,9 @@
       ],
       "publishedAt": "2026-10-30T09:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=8THL9I375ok",
-      "fetchedAt": "2026-11-29T20:07:36.101Z",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-29T20:07:36.101Z",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2970,66 +3030,6 @@
         "method": "rule",
         "confidence": 0.95,
         "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-fsHh9-jCSqM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "fsHh9-jCSqM",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[LIVE] F world｜Young K Solo Tour ＜YOUNGEST＞",
-      "description": "[LIVE] F world｜Young K Solo Tour ＜YOUNGEST＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6Of",
-      "thumbnail": "https://i.ytimg.com/vi/fsHh9-jCSqM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/fsHh9-jCSqM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/fsHh9-jCSqM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/fsHh9-jCSqM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/fsHh9-jCSqM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/fsHh9-jCSqM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-09-28T10:00:20.000Z",
-      "url": "https://www.youtube.com/watch?v=fsHh9-jCSqM",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

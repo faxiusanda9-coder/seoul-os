@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-14T13:06:57.799Z",
+  "fetchedAt": "2026-12-15T18:56:02.612Z",
   "items": [
+    {
+      "id": "yt-eTAsw863bwE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "eTAsw863bwE",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Yes, I am MOMO. ASMR Interview",
+      "description": "Yes, I am MOMO. ASMR Interview\n\nONLINE PRE-ORDER\n26.12.4 FRI 14:00 (KST) ~\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter): http://www.twitt",
+      "thumbnail": "https://i.ytimg.com/vi/eTAsw863bwE/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/eTAsw863bwE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/eTAsw863bwE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/eTAsw863bwE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/eTAsw863bwE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/eTAsw863bwE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-15T09:00:35.000Z",
+      "url": "https://www.youtube.com/watch?v=eTAsw863bwE",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-ASc8GmQRv-0",
       "source": {
@@ -848,66 +909,6 @@
       }
     },
     {
-      "id": "yt-s-AkWtjrVD8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "s-AkWtjrVD8",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "Favorite Outfit?🩷 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
-      "description": "Favorite Outfit?\n\nYes, I am MOMO.\n1st photobook\n🩷\n\n#TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
-      "thumbnail": "https://i.ytimg.com/vi/s-AkWtjrVD8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/s-AkWtjrVD8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/s-AkWtjrVD8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/s-AkWtjrVD8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/s-AkWtjrVD8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/s-AkWtjrVD8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T10:00:19.000Z",
-      "url": "https://www.youtube.com/watch?v=s-AkWtjrVD8",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
       "id": "yt-XWWEhtiEdco",
       "source": {
         "platform": "youtube",
@@ -1557,9 +1558,9 @@
       ],
       "publishedAt": "2026-11-30T04:30:12.000Z",
       "url": "https://www.youtube.com/watch?v=XDytP-FWWQ4",
-      "fetchedAt": "2026-11-30T07:01:19.812Z",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-11-30T07:01:19.812Z",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,135 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-14T13:06:57.799Z",
+  "fetchedAt": "2026-12-15T18:56:02.612Z",
   "items": [
+    {
+      "id": "yt-tpr_l6wK2yo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "tpr_l6wK2yo",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "[ITZY?ITZY!] EP 280 | 2026 Asia Artist Awards",
+      "description": "[ITZY?ITZY!] EP 280 | 2026 Asia Artist Awards\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.co",
+      "thumbnail": "https://i.ytimg.com/vi/tpr_l6wK2yo/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/tpr_l6wK2yo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/tpr_l6wK2yo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/tpr_l6wK2yo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/tpr_l6wK2yo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/tpr_l6wK2yo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/tpr_l6wK2yo/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-15T08:59:58.000Z",
+      "url": "https://www.youtube.com/watch?v=tpr_l6wK2yo",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
+    {
+      "id": "yt-32Rf_o9QTHo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "32Rf_o9QTHo",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "𝙄𝙏𝙕𝙔 𝙒𝙖𝙨𝙨𝙪𝙥 😎 #ITZY #MIDZY #YEJI #예지 #LIA #리아 #RYUJIN #류진 #shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/32Rf_o9QTHo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/32Rf_o9QTHo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/32Rf_o9QTHo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/32Rf_o9QTHo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/32Rf_o9QTHo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/32Rf_o9QTHo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-15T08:00:12.000Z",
+      "url": "https://www.youtube.com/watch?v=32Rf_o9QTHo",
+      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-WbSnfkIB1qE",
       "source": {
@@ -2938,126 +3065,6 @@
       ],
       "publishedAt": "2026-11-20T06:00:18.000Z",
       "url": "https://www.youtube.com/watch?v=-dDvJ62wpw0",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-wJqPzHrMdwc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "wJqPzHrMdwc",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "Gimme that K팝스타 #LovesickChallenge ❤️‍🔥#ITZY #CHAERYEONG #P1Harmony #종섭 #shorts @P1Harmonyofficial",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/wJqPzHrMdwc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/wJqPzHrMdwc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/wJqPzHrMdwc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/wJqPzHrMdwc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/wJqPzHrMdwc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/wJqPzHrMdwc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T13:00:19.000Z",
-      "url": "https://www.youtube.com/watch?v=wJqPzHrMdwc",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ZAechq-bK-M",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ZAechq-bK-M",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "𝓐𝓭𝓭𝓲𝓬𝓽𝓮𝓭 𝓽𝓸 #LovesickChallenge 🪄 #ITZY #CHAERYEONG #TWICE #JIHYO",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/ZAechq-bK-M/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ZAechq-bK-M/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ZAechq-bK-M/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ZAechq-bK-M/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ZAechq-bK-M/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ZAechq-bK-M/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T12:00:06.000Z",
-      "url": "https://www.youtube.com/watch?v=ZAechq-bK-M",
       "fetchedAt": "2026-12-05T06:44:13.111Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-05T06:44:13.111Z",
