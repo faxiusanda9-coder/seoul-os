@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-15T18:56:02.612Z",
+  "fetchedAt": "2026-12-16T11:22:21.986Z",
   "items": [
+    {
+      "id": "yt-0IL2L-zPwV8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "0IL2L-zPwV8",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "𝙂𝙤𝙤𝙙 𝙗𝙤𝙮 #FUMA 님과의 #LovesickChallenge 🐺 #ITZY #CHAERYEONG #채령 #andTEAM #shorts ​⁠",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/0IL2L-zPwV8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/0IL2L-zPwV8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/0IL2L-zPwV8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/0IL2L-zPwV8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/0IL2L-zPwV8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/0IL2L-zPwV8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-16T08:00:18.000Z",
+      "url": "https://www.youtube.com/watch?v=0IL2L-zPwV8",
+      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-tpr_l6wK2yo",
       "source": {
@@ -3014,66 +3074,6 @@
         "method": "rule",
         "confidence": 0.84,
         "ruleId": "tour-log"
-      }
-    },
-    {
-      "id": "yt--dDvJ62wpw0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "-dDvJ62wpw0",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "사랑에 빠지는 코디 모음.zip 👗💗#ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/-dDvJ62wpw0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/-dDvJ62wpw0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/-dDvJ62wpw0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/-dDvJ62wpw0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/-dDvJ62wpw0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/-dDvJ62wpw0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-20T06:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=-dDvJ62wpw0",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]
