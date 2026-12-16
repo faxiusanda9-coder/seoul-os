@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-16T11:22:21.986Z",
+  "fetchedAt": "2026-12-16T20:53:59.543Z",
   "items": [
+    {
+      "id": "yt-hOonubMSZR0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "hOonubMSZR0",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "🩵",
+      "description": "#KickFlip #킥플립\n#동현 #Donghyeon",
+      "thumbnail": "https://i.ytimg.com/vi/hOonubMSZR0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/hOonubMSZR0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/hOonubMSZR0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/hOonubMSZR0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/hOonubMSZR0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/hOonubMSZR0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-16T14:00:21.000Z",
+      "url": "https://www.youtube.com/watch?v=hOonubMSZR0",
+      "fetchedAt": "2026-12-16T20:53:59.543Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-16T20:53:59.543Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-kImYEvX__WQ",
       "source": {
@@ -2992,66 +3052,6 @@
       ],
       "publishedAt": "2026-11-26T11:00:23.000Z",
       "url": "https://www.youtube.com/watch?v=r7JLKLeBcms",
-      "fetchedAt": "2026-12-12T14:05:59.349Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Zrkk7uKpQjE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Zrkk7uKpQjE",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "나는 키를 원하지 안습니다 ✌︎('ω')✌︎",
-      "description": "#KickFlip #킥플립\n#Minje #Keiju",
-      "thumbnail": "https://i.ytimg.com/vi/Zrkk7uKpQjE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Zrkk7uKpQjE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Zrkk7uKpQjE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Zrkk7uKpQjE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Zrkk7uKpQjE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Zrkk7uKpQjE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T10:00:03.000Z",
-      "url": "https://www.youtube.com/watch?v=Zrkk7uKpQjE",
       "fetchedAt": "2026-12-12T14:05:59.349Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-12T14:05:59.349Z",
