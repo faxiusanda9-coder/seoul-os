@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-17T05:06:46.202Z",
+  "fetchedAt": "2026-12-17T17:46:33.636Z",
   "items": [
+    {
+      "id": "yt-zHz1pqETO0g",
+      "source": {
+        "platform": "youtube",
+        "videoId": "zHz1pqETO0g",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "Kiss my lips",
+      "description": "#KickFlip #킥플립\n#계훈 #Kyehoon",
+      "thumbnail": "https://i.ytimg.com/vi/zHz1pqETO0g/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/zHz1pqETO0g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/zHz1pqETO0g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/zHz1pqETO0g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/zHz1pqETO0g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/zHz1pqETO0g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-17T12:00:02.000Z",
+      "url": "https://www.youtube.com/watch?v=zHz1pqETO0g",
+      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-crgEqDt9RCE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "crgEqDt9RCE",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "恋の前ならえ",
+      "description": "#KickFlip #킥플립\n#Juwang #Minje",
+      "thumbnail": "https://i.ytimg.com/vi/crgEqDt9RCE/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/crgEqDt9RCE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/crgEqDt9RCE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/crgEqDt9RCE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/crgEqDt9RCE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/crgEqDt9RCE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-17T09:00:29.000Z",
+      "url": "https://www.youtube.com/watch?v=crgEqDt9RCE",
+      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-hOonubMSZR0",
       "source": {
@@ -2941,126 +3061,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-shQCgVvHFsU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "shQCgVvHFsU",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "냥 아니고 🐮",
-      "description": "#KickFlip #킥플립\n#케이주 #Keiju",
-      "thumbnail": "https://i.ytimg.com/vi/shQCgVvHFsU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/shQCgVvHFsU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/shQCgVvHFsU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/shQCgVvHFsU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/shQCgVvHFsU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/shQCgVvHFsU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-27T10:00:03.000Z",
-      "url": "https://www.youtube.com/watch?v=shQCgVvHFsU",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-r7JLKLeBcms",
-      "source": {
-        "platform": "youtube",
-        "videoId": "r7JLKLeBcms",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "위플립 말고는 바라는 거 없어요~~",
-      "description": "#KickFlip #킥플립\n#동현 #Donghyeon",
-      "thumbnail": "https://i.ytimg.com/vi/r7JLKLeBcms/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/r7JLKLeBcms/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/r7JLKLeBcms/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/r7JLKLeBcms/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/r7JLKLeBcms/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/r7JLKLeBcms/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T11:00:23.000Z",
-      "url": "https://www.youtube.com/watch?v=r7JLKLeBcms",
-      "fetchedAt": "2026-12-12T14:05:59.349Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

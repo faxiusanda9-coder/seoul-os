@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-17T05:06:46.202Z",
+  "fetchedAt": "2026-12-17T17:46:33.636Z",
   "items": [
+    {
+      "id": "yt-80CiCk4oHBI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "80CiCk4oHBI",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEX2Y, 난 그거면 돼 😄 | #TOMOYA #YU #SOGEON",
+      "description": "#NEXZ #NEX2Y\n#TOMOYA #YU #SOGEON\n#NEXZ_2ND_FANMEETING\n#MERRY_MERRY_NEX2Y\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/80CiCk4oHBI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/80CiCk4oHBI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/80CiCk4oHBI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/80CiCk4oHBI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/80CiCk4oHBI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/80CiCk4oHBI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-17T13:00:20.000Z",
+      "url": "https://www.youtube.com/watch?v=80CiCk4oHBI",
+      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-Z6jRKtGKi8U",
+      "source": {
+        "platform": "youtube",
+        "videoId": "Z6jRKtGKi8U",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "뀨이이잉 .. | #HARU #SEITA #HYUI",
+      "description": "#NEXZ #NEX2Y\n#HARU #SEITA #HYUI\n#NEXZ_2ND_FANMEETING\n#MERRY_MERRY_NEX2Y\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/Z6jRKtGKi8U/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/Z6jRKtGKi8U/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/Z6jRKtGKi8U/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/Z6jRKtGKi8U/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/Z6jRKtGKi8U/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/Z6jRKtGKi8U/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-17T09:00:21.000Z",
+      "url": "https://www.youtube.com/watch?v=Z6jRKtGKi8U",
+      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-EIEKZKSsLWk",
       "source": {
@@ -2893,126 +3013,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-rOHyYKoE8ME",
-      "source": {
-        "platform": "youtube",
-        "videoId": "rOHyYKoE8ME",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "恋の前ならえ🩷 | #TOMOYA #SOGEON #HYUI #YUKI",
-      "description": "#NEXZ #TOMOYA\n#SOGEON #HYUI #YUKI\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/rOHyYKoE8ME/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/rOHyYKoE8ME/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/rOHyYKoE8ME/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/rOHyYKoE8ME/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/rOHyYKoE8ME/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/rOHyYKoE8ME/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-23T09:01:08.000Z",
-      "url": "https://www.youtube.com/watch?v=rOHyYKoE8ME",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-9R6vvs2Sm88",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9R6vvs2Sm88",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "⊗ 𝐍𝐎 𝐑𝐄𝐓𝐔𝐑𝐍 ⊗ | #YUKI",
-      "description": "#NEXZ #YUKI\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/9R6vvs2Sm88/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9R6vvs2Sm88/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9R6vvs2Sm88/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9R6vvs2Sm88/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9R6vvs2Sm88/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9R6vvs2Sm88/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-22T09:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=9R6vvs2Sm88",
-      "fetchedAt": "2026-12-08T01:33:30.551Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T01:33:30.551Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

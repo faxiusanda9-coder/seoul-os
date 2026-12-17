@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-17T05:06:46.202Z",
+  "fetchedAt": "2026-12-17T17:46:33.636Z",
   "items": [
+    {
+      "id": "yt-ec53wGo-N-w",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ec53wGo-N-w",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "STAY와 함께한 순간, Irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay",
+      "description": "STAY와 함께한 순간, Irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2",
+      "thumbnail": "https://i.ytimg.com/vi/ec53wGo-N-w/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ec53wGo-N-w/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ec53wGo-N-w/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ec53wGo-N-w/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ec53wGo-N-w/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ec53wGo-N-w/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-17T09:00:40.000Z",
+      "url": "https://www.youtube.com/watch?v=ec53wGo-N-w",
+      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-7G-h8jEkRwY",
+      "source": {
+        "platform": "youtube",
+        "videoId": "7G-h8jEkRwY",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "Our memories are irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay",
+      "description": "Our memories are irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026P",
+      "thumbnail": "https://i.ytimg.com/vi/7G-h8jEkRwY/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/7G-h8jEkRwY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/7G-h8jEkRwY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/7G-h8jEkRwY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/7G-h8jEkRwY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/7G-h8jEkRwY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-17T05:32:01.000Z",
+      "url": "https://www.youtube.com/watch?v=7G-h8jEkRwY",
+      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-wgo4J1dxdYQ",
       "source": {
@@ -2899,126 +3019,6 @@
       "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-bpTbA5-A3a8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "bpTbA5-A3a8",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "You cannot return #StrayKids #스트레이키즈 #아이엔 #I_N #SKZ_PLAYER #슼즈플레이어 #YouMakeStrayKidsStay",
-      "description": "You cannot return #StrayKids #스트레이키즈 #아이엔 #I_N #SKZ_PLAYER #슼즈플레이어 #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes",
-      "thumbnail": "https://i.ytimg.com/vi/bpTbA5-A3a8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/bpTbA5-A3a8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/bpTbA5-A3a8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/bpTbA5-A3a8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/bpTbA5-A3a8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/bpTbA5-A3a8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-17T09:31:11.000Z",
-      "url": "https://www.youtube.com/watch?v=bpTbA5-A3a8",
-      "fetchedAt": "2026-12-02T20:43:45.604Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-GYmV7Kj6030",
-      "source": {
-        "platform": "youtube",
-        "videoId": "GYmV7Kj6030",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "I want it more #StrayKids #스트레이키즈 #아이엔 #I_N #SKZ_PLAYER #슼즈플레이어 #YouMakeStrayKidsStay",
-      "description": "I want it more #StrayKids #스트레이키즈 #아이엔 #I_N #SKZ_PLAYER #슼즈플레이어 #YouMakeStrayKidsStay\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" n",
-      "thumbnail": "https://i.ytimg.com/vi/GYmV7Kj6030/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/GYmV7Kj6030/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/GYmV7Kj6030/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/GYmV7Kj6030/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/GYmV7Kj6030/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/GYmV7Kj6030/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-17T09:29:55.000Z",
-      "url": "https://www.youtube.com/watch?v=GYmV7Kj6030",
-      "fetchedAt": "2026-12-02T20:43:45.604Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-02T20:43:45.604Z",
       "type": "other",
       "category": "other",
       "classification": {
