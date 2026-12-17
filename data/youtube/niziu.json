@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-16T11:22:21.986Z",
+  "fetchedAt": "2026-12-17T05:06:46.202Z",
   "items": [
+    {
+      "id": "yt-W6Q2o9fUrkI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "W6Q2o9fUrkI",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "ᯒᯎ″❤︎𝘾𝙝𝙪#RIMA #MIIHI#NiziU #니쥬 #WithU",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/W6Q2o9fUrkI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/W6Q2o9fUrkI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/W6Q2o9fUrkI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/W6Q2o9fUrkI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/W6Q2o9fUrkI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/W6Q2o9fUrkI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-17T04:00:38.000Z",
+      "url": "https://www.youtube.com/watch?v=W6Q2o9fUrkI",
+      "fetchedAt": "2026-12-17T05:06:46.202Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-17T05:06:46.202Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-gJDP-sjMH2M",
       "source": {
@@ -2955,66 +3015,6 @@
       "fetchedAt": "2026-12-02T20:43:45.604Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-02T20:43:45.604Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-9280DrCwOJo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9280DrCwOJo",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "🍽️ 𝑺𝑬𝑬 𝑼 𝑻𝑶𝑴𝑶𝑹𝑹𝑶𝑾 🧁#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/9280DrCwOJo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9280DrCwOJo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9280DrCwOJo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9280DrCwOJo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9280DrCwOJo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9280DrCwOJo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-01T10:00:25.000Z",
-      "url": "https://www.youtube.com/watch?v=9280DrCwOJo",
-      "fetchedAt": "2026-12-01T22:21:32.073Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-01T22:21:32.073Z",
       "type": "other",
       "category": "other",
       "classification": {
