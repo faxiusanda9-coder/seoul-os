@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-18T04:33:29.828Z",
+  "fetchedAt": "2026-12-18T17:29:57.310Z",
   "items": [
+    {
+      "id": "yt-vf7skgFvSMI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "vf7skgFvSMI",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Yes, I am MOMO. Behind the Scenes",
+      "description": "Yes, I am MOMO. Behind the Scenes\n\nONLINE PRE-ORDER\n26.12.4 FRI 14:00 (KST) ~\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter): http://www.tw",
+      "thumbnail": "https://i.ytimg.com/vi/vf7skgFvSMI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/vf7skgFvSMI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/vf7skgFvSMI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/vf7skgFvSMI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/vf7skgFvSMI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/vf7skgFvSMI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T09:00:28.000Z",
+      "url": "https://www.youtube.com/watch?v=vf7skgFvSMI",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-eTAsw863bwE",
       "source": {
@@ -2939,66 +3000,6 @@
       ],
       "publishedAt": "2026-11-24T05:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=hONQL8WyqGs",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-iASC_MUgUtc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "iASC_MUgUtc",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "BABY ANGEL at MAMA 🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "BABY ANGEL at MAMA 🪽\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/iASC_MUgUtc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/iASC_MUgUtc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/iASC_MUgUtc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/iASC_MUgUtc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/iASC_MUgUtc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/iASC_MUgUtc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-23T11:00:21.000Z",
-      "url": "https://www.youtube.com/watch?v=iASC_MUgUtc",
       "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-09T10:22:11.721Z",

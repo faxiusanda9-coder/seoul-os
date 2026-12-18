@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-17T05:06:46.202Z",
+  "fetchedAt": "2026-12-18T17:29:57.310Z",
   "items": [
+    {
+      "id": "yt-l_433zOtK1E",
+      "source": {
+        "platform": "youtube",
+        "videoId": "l_433zOtK1E",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "🖤🍬🦊🎄❤️ #ITZY #MIDZY #YEJI #예지 #RYUJIN #류진 #CHAERYEONG #채령 #shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/l_433zOtK1E/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/l_433zOtK1E/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/l_433zOtK1E/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/l_433zOtK1E/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/l_433zOtK1E/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/l_433zOtK1E/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T10:00:23.000Z",
+      "url": "https://www.youtube.com/watch?v=l_433zOtK1E",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-0IL2L-zPwV8",
       "source": {
@@ -3007,73 +3067,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-GNBFtWEaGxs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "GNBFtWEaGxs",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "[TOUR-LOG] EP14 (FINAL) #ITZY #SINGAPORE | ITZY 3RD WORLD TOUR ‘TUNNEL VISION’",
-      "description": "[TOUR-LOG] EP14 (FINAL) #ITZY #SINGAPORE | ITZY 3RD WORLD TOUR ‘TUNNEL VISION’\n\nCHAERYEONG 'Lovesick'\nhttp://CHAERYEONG.lnk.to/Lovesick\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www",
-      "thumbnail": "https://i.ytimg.com/vi/GNBFtWEaGxs/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/GNBFtWEaGxs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/GNBFtWEaGxs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/GNBFtWEaGxs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/GNBFtWEaGxs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/GNBFtWEaGxs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/GNBFtWEaGxs/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-20T06:59:59.000Z",
-      "url": "https://www.youtube.com/watch?v=GNBFtWEaGxs",
-      "fetchedAt": "2026-12-05T20:03:26.708Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T20:03:26.708Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "tour-log",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.84,
-        "ruleId": "tour-log"
       }
     }
   ]

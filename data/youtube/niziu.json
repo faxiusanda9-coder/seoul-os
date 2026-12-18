@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-17T17:46:33.636Z",
+  "fetchedAt": "2026-12-18T17:29:57.310Z",
   "items": [
+    {
+      "id": "yt-1z7OK8ok8tQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "1z7OK8ok8tQ",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "NiziU「Jolly Jolly」from NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”",
+      "description": "NiziU「Jolly Jolly」from NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”\n\n💝 https://youtu.be/1z7OK8ok8tQ\n\n🎧「Jolly Jolly」配信サイトはコチラ\nhttps://NiziU.lnk.to/RVS1za\n\n⛄“Who? U! NiziU Fes.”特設サイトはコチラ\nhttps://niziu.com/s/n123/page/livewithu2026_2027\n\nNiziU Official Homepage: https://niziu.",
+      "thumbnail": "https://i.ytimg.com/vi/1z7OK8ok8tQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/1z7OK8ok8tQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/1z7OK8ok8tQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/1z7OK8ok8tQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/1z7OK8ok8tQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/1z7OK8ok8tQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T11:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=1z7OK8ok8tQ",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-wDffyFdhBkg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "wDffyFdhBkg",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "“Jolly Jolly”with #櫻坂46 #山﨑天 さん 🎄🌸​⁠@sakurazaka46SMEJ  #MAKO #NiziU #NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/wDffyFdhBkg/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/wDffyFdhBkg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/wDffyFdhBkg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/wDffyFdhBkg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/wDffyFdhBkg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/wDffyFdhBkg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T10:00:22.000Z",
+      "url": "https://www.youtube.com/watch?v=wDffyFdhBkg",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-OCQVXwGTKhY",
       "source": {
@@ -2884,126 +3004,6 @@
       ],
       "publishedAt": "2026-12-03T08:05:38.000Z",
       "url": "https://www.youtube.com/watch?v=FMsMi6NhMQo",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-29eQkUE7WAs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "29eQkUE7WAs",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "\\ｳﾚｯｼｲ!!/ \\ｺｯｴ!!/#MAYA #RIKU#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/29eQkUE7WAs/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/29eQkUE7WAs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/29eQkUE7WAs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/29eQkUE7WAs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/29eQkUE7WAs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/29eQkUE7WAs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-03T04:00:28.000Z",
-      "url": "https://www.youtube.com/watch?v=29eQkUE7WAs",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-HuBqyyUoGAE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "HuBqyyUoGAE",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "Ring ding dong  ̨ ̨🔔#MAKO #AYAKA#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/HuBqyyUoGAE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/HuBqyyUoGAE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/HuBqyyUoGAE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/HuBqyyUoGAE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/HuBqyyUoGAE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/HuBqyyUoGAE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-03T03:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=HuBqyyUoGAE",
       "fetchedAt": "2026-12-04T00:21:15.055Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-04T00:21:15.055Z",

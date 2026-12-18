@@ -4,8 +4,195 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-18T04:33:29.828Z",
+  "fetchedAt": "2026-12-18T17:29:57.310Z",
   "items": [
+    {
+      "id": "yt-r3zEzBNJNis",
+      "source": {
+        "platform": "youtube",
+        "videoId": "r3zEzBNJNis",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "우따따 Serenade 🎼 #NMIXX #HAEWON #JIWOO #KYUJIN #NMIXX_HeavySerenade",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/r3zEzBNJNis/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/r3zEzBNJNis/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/r3zEzBNJNis/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/r3zEzBNJNis/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/r3zEzBNJNis/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/r3zEzBNJNis/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T14:10:30.000Z",
+      "url": "https://www.youtube.com/watch?v=r3zEzBNJNis",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-7nCPw2YpB48",
+      "source": {
+        "platform": "youtube",
+        "videoId": "7nCPw2YpB48",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "병아리 Serenade 🎼 #NMIXX #LILY  #SULLYOON #BAE #NMIXX_HeavySerenade",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/7nCPw2YpB48/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/7nCPw2YpB48/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/7nCPw2YpB48/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/7nCPw2YpB48/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/7nCPw2YpB48/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/7nCPw2YpB48/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T14:00:16.000Z",
+      "url": "https://www.youtube.com/watch?v=7nCPw2YpB48",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-rn9wJhGIkL0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "rn9wJhGIkL0",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "NMIXX(엔믹스) ‘너는 달 (Sing to the Moon)’ Live Clip @NMIXX 1ST WORLD TOUR EPISODE 1: ZERO FRONTIER FINALE",
+      "description": "NMIXX(엔믹스) ‘너는 달 (Sing to the Moon)’ Live Clip @NMIXX 1ST WORLD TOUR ‘EPISODE 1: ZERO FRONTIER’ FINALE IN INCHEON\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\n",
+      "thumbnail": "https://i.ytimg.com/vi/rn9wJhGIkL0/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/rn9wJhGIkL0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/rn9wJhGIkL0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/rn9wJhGIkL0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/rn9wJhGIkL0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/rn9wJhGIkL0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/rn9wJhGIkL0/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-18T09:00:11.000Z",
+      "url": "https://www.youtube.com/watch?v=rn9wJhGIkL0",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "stage",
+      "subcategory": "live-stage",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.94,
+        "ruleId": "stage"
+      }
+    },
     {
       "id": "yt-J7tY6xDiXTc",
       "source": {
@@ -2889,187 +3076,6 @@
       ],
       "publishedAt": "2026-11-04T10:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=5jkLt1qAuks",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-WS_eDQgtbyQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "WS_eDQgtbyQ",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "(긴)소원 음방 비하인드 (소)중하고 (원)해요🕯️| 'Strange Muse' 음악방송 1주차 비하인드 | Day MIXX",
-      "description": "(긴)소원 음방 비하인드 (소)중하고 (원)해요🕯️| 'Strange Muse' 음악방송 1주차 비하인드 | Day MIXX\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.inst",
-      "thumbnail": "https://i.ytimg.com/vi/WS_eDQgtbyQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/WS_eDQgtbyQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/WS_eDQgtbyQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/WS_eDQgtbyQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/WS_eDQgtbyQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/WS_eDQgtbyQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-04T09:00:04.000Z",
-      "url": "https://www.youtube.com/watch?v=WS_eDQgtbyQ",
-      "fetchedAt": "2026-12-05T06:44:13.111Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-05T06:44:13.111Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-pg4Pmgn_mAE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "pg4Pmgn_mAE",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "🏹 —̳͟͞͞🩵 + #NMIXX #엔믹스 #Strange_Muse #긴소원_BirthdayWish",
-      "description": "🏹 —̳͟͞͞🩵 + #NMIXX #엔믹스 #Strange_Muse #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmix",
-      "thumbnail": "https://i.ytimg.com/vi/pg4Pmgn_mAE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/pg4Pmgn_mAE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/pg4Pmgn_mAE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/pg4Pmgn_mAE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/pg4Pmgn_mAE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/pg4Pmgn_mAE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-03T11:00:20.000Z",
-      "url": "https://www.youtube.com/watch?v=pg4Pmgn_mAE",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-FLsTjIMkAlA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "FLsTjIMkAlA",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#BabyDONTCry #Yihyun 위한 긴 소원을 빌게 🍒↝♡︎🐕 #NMIXX #JIWOO #긴소원_BirthdayWish",
-      "description": "#BabyDONTCry #Yihyun 위한 긴 소원을 빌게 🍒↝♡︎🐕 #NMIXX #JIWOO #긴소원_BirthdayWish\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.ins",
-      "thumbnail": "https://i.ytimg.com/vi/FLsTjIMkAlA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/FLsTjIMkAlA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/FLsTjIMkAlA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/FLsTjIMkAlA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/FLsTjIMkAlA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/FLsTjIMkAlA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-03T08:00:38.000Z",
-      "url": "https://www.youtube.com/watch?v=FLsTjIMkAlA",
       "fetchedAt": "2026-12-06T06:31:39.390Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-06T06:31:39.390Z",

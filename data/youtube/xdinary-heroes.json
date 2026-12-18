@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-18T04:33:29.828Z",
+  "fetchedAt": "2026-12-18T17:29:57.310Z",
   "items": [
+    {
+      "id": "yt-90_KLAfYU30",
+      "source": {
+        "platform": "youtube",
+        "videoId": "90_KLAfYU30",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "[XH’s Rock The World 4] Ep. 1 u and me in AZIT 🏠 우리 아지트 방장님은 엑디즈임",
+      "description": "[XH’s Rock The World 4] Ep. 1 u and me in AZIT 🏠 우리 아지트 방장님은 엑디즈임\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.f",
+      "thumbnail": "https://i.ytimg.com/vi/90_KLAfYU30/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/90_KLAfYU30/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/90_KLAfYU30/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/90_KLAfYU30/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/90_KLAfYU30/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/90_KLAfYU30/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T10:00:22.000Z",
+      "url": "https://www.youtube.com/watch?v=90_KLAfYU30",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-ztq_NO2Lzio",
       "source": {
@@ -2954,66 +3015,6 @@
       ],
       "publishedAt": "2026-10-27T09:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=w5xJeZmwxNc",
-      "fetchedAt": "2026-12-12T14:05:59.349Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-lAdh69YqOwk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "lAdh69YqOwk",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "🎶 아로새겨 시작될 #XdinaryHeroes #정수",
-      "description": "🎶 아로새겨 시작될 #XdinaryHeroes #정수\n\n#EVAN\n#DEATH_OF_ME #DeathofMe",
-      "thumbnail": "https://i.ytimg.com/vi/lAdh69YqOwk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/lAdh69YqOwk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/lAdh69YqOwk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/lAdh69YqOwk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/lAdh69YqOwk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/lAdh69YqOwk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-27T06:00:17.000Z",
-      "url": "https://www.youtube.com/watch?v=lAdh69YqOwk",
       "fetchedAt": "2026-12-12T14:05:59.349Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-12T14:05:59.349Z",

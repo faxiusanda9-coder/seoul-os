@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-18T04:33:29.828Z",
+  "fetchedAt": "2026-12-18T17:29:57.310Z",
   "items": [
+    {
+      "id": "yt-IomCA-YBKPs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "IomCA-YBKPs",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "🐥.｡oO(🐈‍⬛) #StrayKids #스트레이키즈 #필릭스 #Felix #YouMakeStrayKidsStay",
+      "description": "🐥.｡oO(🐈‍⬛) #StrayKids #스트레이키즈 #필릭스 #Felix #YouMakeStrayKidsStay \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: http://",
+      "thumbnail": "https://i.ytimg.com/vi/IomCA-YBKPs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/IomCA-YBKPs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/IomCA-YBKPs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/IomCA-YBKPs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/IomCA-YBKPs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/IomCA-YBKPs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-18T11:00:13.000Z",
+      "url": "https://www.youtube.com/watch?v=IomCA-YBKPs",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-ec53wGo-N-w",
       "source": {
@@ -200,7 +260,7 @@
         "name": "Stray Kids"
       },
       "title": "Cause I want you back #StrayKids #스트레이키즈 #현진 #한 #YouMakeStrayKidsStay",
-      "description": "Cause I want you back #StrayKids #스트레이키즈 #현진 #한 #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://St",
+      "description": "Cause I want you back #StrayKids #스트레이키즈 #현진 #한 #YouMakeStrayKidsStay \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: htt",
       "thumbnail": "https://i.ytimg.com/vi/wy4NilefxD4/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -236,9 +296,9 @@
       ],
       "publishedAt": "2026-12-16T09:00:38.000Z",
       "url": "https://www.youtube.com/watch?v=wy4NilefxD4",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-18T17:29:57.310Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2965,66 +3025,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-YfbYkfPT5l0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "YfbYkfPT5l0",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "수능 대박 부적이 도착했습니다!💌 스트레이 키즈가 수험생 여러분을 응원합니다🍀 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay",
-      "description": "수능 대박 부적이 도착했습니다!💌 스트레이 키즈가 수험생 여러분을 응원합니다🍀 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\"",
-      "thumbnail": "https://i.ytimg.com/vi/YfbYkfPT5l0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/YfbYkfPT5l0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/YfbYkfPT5l0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/YfbYkfPT5l0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/YfbYkfPT5l0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/YfbYkfPT5l0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-18T09:30:04.000Z",
-      "url": "https://www.youtube.com/watch?v=YfbYkfPT5l0",
-      "fetchedAt": "2026-12-04T00:21:15.055Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T00:21:15.055Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]
