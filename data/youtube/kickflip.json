@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-19T04:27:06.770Z",
+  "fetchedAt": "2026-12-19T16:42:45.562Z",
   "items": [
+    {
+      "id": "yt-vmfIRgDF7Zo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "vmfIRgDF7Zo",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "가봅시도",
+      "description": "#KickFlip #킥플립\n#민제 #Minje",
+      "thumbnail": "https://i.ytimg.com/vi/vmfIRgDF7Zo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/vmfIRgDF7Zo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/vmfIRgDF7Zo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/vmfIRgDF7Zo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/vmfIRgDF7Zo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/vmfIRgDF7Zo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-19T08:00:31.000Z",
+      "url": "https://www.youtube.com/watch?v=vmfIRgDF7Zo",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-T1rfDoRwDlY",
       "source": {
@@ -1923,9 +1983,9 @@
       ],
       "publishedAt": "2026-12-04T12:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=dlXzHBPQf28",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1989,9 +2049,9 @@
       ],
       "publishedAt": "2026-12-04T11:00:29.000Z",
       "url": "https://www.youtube.com/watch?v=idE-Tau_12Q",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2050,9 +2110,9 @@
       ],
       "publishedAt": "2026-12-04T10:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=Lsvc9dw0T44",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2988,66 +3048,6 @@
       "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-vpxbZH2v-0g",
-      "source": {
-        "platform": "youtube",
-        "videoId": "vpxbZH2v-0g",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "We got that POWER ⚡️🎮 감사합니다 !!!!!",
-      "description": "#KickFlip #킥플립\n#찬열_선배님_감사합니다",
-      "thumbnail": "https://i.ytimg.com/vi/vpxbZH2v-0g/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/vpxbZH2v-0g/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/vpxbZH2v-0g/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/vpxbZH2v-0g/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/vpxbZH2v-0g/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/vpxbZH2v-0g/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-27T14:00:04.000Z",
-      "url": "https://www.youtube.com/watch?v=vpxbZH2v-0g",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-19T04:27:06.770Z",
+  "fetchedAt": "2026-12-19T16:42:45.562Z",
   "items": [
+    {
+      "id": "yt-KfnqqsACgEc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "KfnqqsACgEc",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "2026 Young K BDAY & WIN 🎂",
+      "description": "2026 Young K BDAY & WIN 🎂\n강영현 생일 기념 성취케이크\n\n#DAY6 #데이식스\n#YoungK #영케이",
+      "thumbnail": "https://i.ytimg.com/vi/KfnqqsACgEc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/KfnqqsACgEc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/KfnqqsACgEc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/KfnqqsACgEc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/KfnqqsACgEc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/KfnqqsACgEc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-19T13:11:15.000Z",
+      "url": "https://www.youtube.com/watch?v=KfnqqsACgEc",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-qu8LYvap3iM",
       "source": {
@@ -2969,67 +3029,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-PzPLQBnlTXw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "PzPLQBnlTXw",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[데식이들] Young K x 사운드 플래닛 페스티벌 2026 비하인드",
-      "description": "[데식이들] Young K x 사운드 플래닛 페스티벌 2026 비하인드\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6Offici",
-      "thumbnail": "https://i.ytimg.com/vi/PzPLQBnlTXw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/PzPLQBnlTXw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/PzPLQBnlTXw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/PzPLQBnlTXw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/PzPLQBnlTXw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/PzPLQBnlTXw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-09-29T09:00:06.000Z",
-      "url": "https://www.youtube.com/watch?v=PzPLQBnlTXw",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
       }
     }
   ]

@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-19T04:27:06.770Z",
+  "fetchedAt": "2026-12-19T16:42:45.562Z",
   "items": [
+    {
+      "id": "yt-yoGzowYb2Ag",
+      "source": {
+        "platform": "youtube",
+        "videoId": "yoGzowYb2Ag",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "#ITZY #리아 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @ITZY",
+      "description": "#ITZY #리아 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER  @ITZY \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: http://Stray-Kids",
+      "thumbnail": "https://i.ytimg.com/vi/yoGzowYb2Ag/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/yoGzowYb2Ag/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/yoGzowYb2Ag/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/yoGzowYb2Ag/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/yoGzowYb2Ag/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/yoGzowYb2Ag/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-19T11:00:07.000Z",
+      "url": "https://www.youtube.com/watch?v=yoGzowYb2Ag",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-eReFLWYCJr8",
       "source": {
@@ -1807,9 +1868,9 @@
       ],
       "publishedAt": "2026-12-04T11:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=vUqqozgpFf8",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -1868,9 +1929,9 @@
       ],
       "publishedAt": "2026-12-04T10:01:32.000Z",
       "url": "https://www.youtube.com/watch?v=9fPTQwvRnW0",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1928,9 +1989,9 @@
       ],
       "publishedAt": "2026-12-04T04:59:18.000Z",
       "url": "https://www.youtube.com/watch?v=sejLlGkhIXg",
-      "fetchedAt": "2026-12-04T13:51:49.974Z",
+      "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-04T13:51:49.974Z",
+      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2964,67 +3025,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-EK7sbGeBmJM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "EK7sbGeBmJM",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "I.N \"NO RETURN\" MAKING FILM",
-      "description": "아이엔(I.N) \"NO RETURN\" MAKING FILM \n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to",
-      "thumbnail": "https://i.ytimg.com/vi/EK7sbGeBmJM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/EK7sbGeBmJM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/EK7sbGeBmJM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/EK7sbGeBmJM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/EK7sbGeBmJM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/EK7sbGeBmJM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-19T11:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=EK7sbGeBmJM",
-      "fetchedAt": "2026-12-18T04:33:29.828Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T04:33:29.828Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
       }
     }
   ]
