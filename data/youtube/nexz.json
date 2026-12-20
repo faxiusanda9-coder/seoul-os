@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-20T04:10:04.578Z",
+  "fetchedAt": "2026-12-20T17:00:02.044Z",
   "items": [
+    {
+      "id": "yt-SJaNaLBygVs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "SJaNaLBygVs",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "내꺼하자 NEX2Y❤️‍🔥 | #NEXZ",
+      "description": "#NEXZ #NEX2Y\n#NEXZ_2ND_FANMEETING\n#MERRY_MERRY_NEX2Y\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/SJaNaLBygVs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/SJaNaLBygVs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/SJaNaLBygVs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/SJaNaLBygVs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/SJaNaLBygVs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/SJaNaLBygVs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-20T13:00:29.000Z",
+      "url": "https://www.youtube.com/watch?v=SJaNaLBygVs",
+      "fetchedAt": "2026-12-20T17:00:02.044Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-20T17:00:02.044Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-iLJ3SDAxuXk",
       "source": {
@@ -2952,66 +3012,6 @@
         "method": "rule",
         "confidence": 0.95,
         "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-AMiE0DrZ0Ws",
-      "source": {
-        "platform": "youtube",
-        "videoId": "AMiE0DrZ0Ws",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "이것저것 다 This & That | #NEXZ",
-      "description": "#NEXZ\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/AMiE0DrZ0Ws/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/AMiE0DrZ0Ws/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/AMiE0DrZ0Ws/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/AMiE0DrZ0Ws/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/AMiE0DrZ0Ws/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/AMiE0DrZ0Ws/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T09:00:30.000Z",
-      "url": "https://www.youtube.com/watch?v=AMiE0DrZ0Ws",
-      "fetchedAt": "2026-12-12T14:05:59.349Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]
