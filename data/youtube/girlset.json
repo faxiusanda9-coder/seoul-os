@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUSskmnvIhEy3nSZxxVKTeIg",
   "artistId": "girlset",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-21T04:41:21.344Z",
+  "fetchedAt": "2026-12-21T20:54:57.280Z",
   "items": [
+    {
+      "id": "yt-2VuvAeRDMH8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "2VuvAeRDMH8",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "Just hired this new backup dancer. Thoughts? #GIRLSET #Kendall #Lexi #younganddumb",
+      "description": "Listen to “young & dumb”: https://girlset.lnk.to/YoungAndDumb\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.co",
+      "thumbnail": "https://i.ytimg.com/vi/2VuvAeRDMH8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/2VuvAeRDMH8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/2VuvAeRDMH8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/2VuvAeRDMH8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/2VuvAeRDMH8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/2VuvAeRDMH8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-21T17:05:41.000Z",
+      "url": "https://www.youtube.com/watch?v=2VuvAeRDMH8",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-WqpVyZ1HUME",
       "source": {
@@ -1979,9 +2039,9 @@
       ],
       "publishedAt": "2026-11-05T18:13:21.000Z",
       "url": "https://www.youtube.com/watch?v=hBfOBe61ZPw",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3012,66 +3072,6 @@
       ],
       "publishedAt": "2026-10-24T03:40:59.000Z",
       "url": "https://www.youtube.com/watch?v=X4n9MYKmmRA",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-DFpz_DZlIVk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "DFpz_DZlIVk",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "“glown up” out now with our fave @kyliecantrall #GIRLSET #KylieCantrall #GlownUp",
-      "description": "Listen to “Glown Up”: http://GIRLSET.lnk.to/GlownUp\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.com/@GIRLSET",
-      "thumbnail": "https://i.ytimg.com/vi/DFpz_DZlIVk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/DFpz_DZlIVk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/DFpz_DZlIVk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/DFpz_DZlIVk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/DFpz_DZlIVk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/DFpz_DZlIVk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-23T17:01:36.000Z",
-      "url": "https://www.youtube.com/watch?v=DFpz_DZlIVk",
       "fetchedAt": "2026-12-08T15:15:52.190Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-08T15:15:52.190Z",

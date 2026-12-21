@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-21T04:41:21.344Z",
+  "fetchedAt": "2026-12-21T20:54:57.280Z",
   "items": [
+    {
+      "id": "yt-_LVq_eIWnyY",
+      "source": {
+        "platform": "youtube",
+        "videoId": "_LVq_eIWnyY",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "𝔻𝕠𝕟'𝕥 𝕊𝕥𝕠𝕡 ! #NMIXX #SULLYOON #KYUJIN",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/_LVq_eIWnyY/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/_LVq_eIWnyY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/_LVq_eIWnyY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/_LVq_eIWnyY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/_LVq_eIWnyY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/_LVq_eIWnyY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-21T11:00:15.000Z",
+      "url": "https://www.youtube.com/watch?v=_LVq_eIWnyY",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-r3zEzBNJNis",
       "source": {
@@ -1399,9 +1459,9 @@
       ],
       "publishedAt": "2026-12-06T16:45:29.000Z",
       "url": "https://www.youtube.com/watch?v=tduXcD9fXXI",
-      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2895,9 +2955,9 @@
       ],
       "publishedAt": "2026-11-06T09:00:23.000Z",
       "url": "https://www.youtube.com/watch?v=bpbnLI-wUXI",
-      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2956,9 +3016,9 @@
       ],
       "publishedAt": "2026-11-05T11:00:00.000Z",
       "url": "https://www.youtube.com/watch?v=ufuhu3hhOtA",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3016,69 +3076,9 @@
       ],
       "publishedAt": "2026-11-04T11:00:34.000Z",
       "url": "https://www.youtube.com/watch?v=CjV2LNNcWRc",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-5jkLt1qAuks",
-      "source": {
-        "platform": "youtube",
-        "videoId": "5jkLt1qAuks",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "#GirlsGeneration #HYO 위한 긴 소원을 빌게 ˛ε❤️з¸ #NMIXX #HAEWON #긴소원_BirthdayWish",
-      "description": "#GirlsGeneration #HYO 위한 긴 소원을 빌게 ˛ε❤️з¸ #NMIXX #HAEWON #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.i",
-      "thumbnail": "https://i.ytimg.com/vi/5jkLt1qAuks/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/5jkLt1qAuks/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/5jkLt1qAuks/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/5jkLt1qAuks/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/5jkLt1qAuks/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/5jkLt1qAuks/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-04T10:00:17.000Z",
-      "url": "https://www.youtube.com/watch?v=5jkLt1qAuks",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {

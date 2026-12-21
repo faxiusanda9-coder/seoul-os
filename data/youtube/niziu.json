@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-21T04:41:21.344Z",
+  "fetchedAt": "2026-12-21T20:54:57.280Z",
   "items": [
+    {
+      "id": "yt-JwxeXMpF1xk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "JwxeXMpF1xk",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "“Jolly Jolly”with #AKB48 #伊藤百花 さん 🎄🎀@akb48  #RIKU #NiziU #NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/JwxeXMpF1xk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/JwxeXMpF1xk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/JwxeXMpF1xk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/JwxeXMpF1xk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/JwxeXMpF1xk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/JwxeXMpF1xk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-21T11:00:32.000Z",
+      "url": "https://www.youtube.com/watch?v=JwxeXMpF1xk",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-lTaQnXDVn_o",
+      "source": {
+        "platform": "youtube",
+        "videoId": "lTaQnXDVn_o",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "【毎日30秒】Jolly Jollyで全身を温めよう🔥#AYAKA #MAYUKA#NiziU #WithU #NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/lTaQnXDVn_o/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/lTaQnXDVn_o/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/lTaQnXDVn_o/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/lTaQnXDVn_o/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/lTaQnXDVn_o/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/lTaQnXDVn_o/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-21T09:00:29.000Z",
+      "url": "https://www.youtube.com/watch?v=lTaQnXDVn_o",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-8TkoB9x13fM",
       "source": {
@@ -2036,9 +2156,9 @@
       ],
       "publishedAt": "2026-12-06T12:00:00.000Z",
       "url": "https://www.youtube.com/watch?v=9mFE9lEWxr8",
-      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2096,9 +2216,9 @@
       ],
       "publishedAt": "2026-12-06T11:00:32.000Z",
       "url": "https://www.youtube.com/watch?v=_yTZ0L1ks6Q",
-      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2156,9 +2276,9 @@
       ],
       "publishedAt": "2026-12-06T09:00:38.000Z",
       "url": "https://www.youtube.com/watch?v=7u87TYQmxV0",
-      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2216,9 +2336,9 @@
       ],
       "publishedAt": "2026-12-06T09:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=W0mjHmbGGow",
-      "fetchedAt": "2026-12-06T20:02:12.758Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T20:02:12.758Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2276,9 +2396,9 @@
       ],
       "publishedAt": "2026-12-06T03:00:33.000Z",
       "url": "https://www.youtube.com/watch?v=9ksk3eLCjRI",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2336,9 +2456,9 @@
       ],
       "publishedAt": "2026-12-06T01:00:14.000Z",
       "url": "https://www.youtube.com/watch?v=DpNA7HttP4s",
-      "fetchedAt": "2026-12-06T06:31:39.390Z",
+      "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-06T06:31:39.390Z",
+      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2876,126 +2996,6 @@
       ],
       "publishedAt": "2026-12-04T08:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=KVpqJysJeVw",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-y2wbpht3av8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "y2wbpht3av8",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "𝐻𝑒𝑦, ℎ𝑒𝑟𝑒 𝑐𝑜𝑚𝑒𝑠 𝐶ℎ𝑟𝑖𝑠𝑡𝑚𝑎𝑠 𝑐ℎ𝑒𝑒𝑟~~~#RIMA #NINA#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/y2wbpht3av8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/y2wbpht3av8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/y2wbpht3av8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/y2wbpht3av8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/y2wbpht3av8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/y2wbpht3av8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T04:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=y2wbpht3av8",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-x7KH8DuGw6w",
-      "source": {
-        "platform": "youtube",
-        "videoId": "x7KH8DuGw6w",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "🎅🚇🧑‍🎄🚇🤶#MAYUKA #MIIHI#NiziU #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/x7KH8DuGw6w/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/x7KH8DuGw6w/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/x7KH8DuGw6w/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/x7KH8DuGw6w/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/x7KH8DuGw6w/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/x7KH8DuGw6w/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T03:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=x7KH8DuGw6w",
       "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-19T16:42:45.562Z",
