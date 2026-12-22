@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-21T20:54:57.280Z",
+  "fetchedAt": "2026-12-22T05:57:36.759Z",
   "items": [
+    {
+      "id": "yt-Qq2jiWoH9bY",
+      "source": {
+        "platform": "youtube",
+        "videoId": "Qq2jiWoH9bY",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "“Thank? U!” FUKUOKA!! ❄︎꙳#NiziU #WithU#NiziU_tour #LivewithU2026_2027 #Who_U_NiziU_Fes",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/Qq2jiWoH9bY/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/Qq2jiWoH9bY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/Qq2jiWoH9bY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/Qq2jiWoH9bY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/Qq2jiWoH9bY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/Qq2jiWoH9bY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-22T03:00:27.000Z",
+      "url": "https://www.youtube.com/watch?v=Qq2jiWoH9bY",
+      "fetchedAt": "2026-12-22T05:57:36.759Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-22T05:57:36.759Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-JwxeXMpF1xk",
       "source": {
@@ -2939,66 +2999,6 @@
       "fetchedAt": "2026-12-20T17:00:02.044Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-20T17:00:02.044Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-KVpqJysJeVw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "KVpqJysJeVw",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "“Jolly Jolly”with #村方乃々佳 ちゃん🎄🎅@nonochannel555 #NiziU #니쥬 #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/KVpqJysJeVw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/KVpqJysJeVw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/KVpqJysJeVw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/KVpqJysJeVw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/KVpqJysJeVw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/KVpqJysJeVw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T08:00:17.000Z",
-      "url": "https://www.youtube.com/watch?v=KVpqJysJeVw",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-21T20:54:57.280Z",
+  "fetchedAt": "2026-12-22T05:57:36.759Z",
   "items": [
+    {
+      "id": "yt-1xtHpP-GVco",
+      "source": {
+        "platform": "youtube",
+        "videoId": "1xtHpP-GVco",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "#KISSOFLIFE #HANEUL 위한 긴 소원을 빌게 🦋༘⋆🐶 #NMIXX #JIWOO #긴소원_BirthdayWish",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/1xtHpP-GVco/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/1xtHpP-GVco/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/1xtHpP-GVco/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/1xtHpP-GVco/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/1xtHpP-GVco/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/1xtHpP-GVco/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-22T05:00:06.000Z",
+      "url": "https://www.youtube.com/watch?v=1xtHpP-GVco",
+      "fetchedAt": "2026-12-22T05:57:36.759Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-22T05:57:36.759Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-_LVq_eIWnyY",
       "source": {
@@ -3016,66 +3076,6 @@
       ],
       "publishedAt": "2026-11-05T11:00:00.000Z",
       "url": "https://www.youtube.com/watch?v=ufuhu3hhOtA",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-CjV2LNNcWRc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "CjV2LNNcWRc",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "𝑵𝑬𝑶𝑵 🐶〃🐱 #NMIXX #JIWOO #KYUJIN #긴소원_BirthdayWish",
-      "description": "𝑵𝑬𝑶𝑵 🐶〃🐱 #NMIXX #JIWOO #KYUJIN #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_",
-      "thumbnail": "https://i.ytimg.com/vi/CjV2LNNcWRc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/CjV2LNNcWRc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/CjV2LNNcWRc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/CjV2LNNcWRc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/CjV2LNNcWRc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/CjV2LNNcWRc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-04T11:00:34.000Z",
-      "url": "https://www.youtube.com/watch?v=CjV2LNNcWRc",
       "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-21T20:54:57.280Z",
