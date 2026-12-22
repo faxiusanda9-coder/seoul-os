@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-21T20:54:57.280Z",
+  "fetchedAt": "2026-12-22T18:55:48.738Z",
   "items": [
+    {
+      "id": "yt-39Z4sn2Kj4A",
+      "source": {
+        "platform": "youtube",
+        "videoId": "39Z4sn2Kj4A",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "เคมีเข้ากันสุด ๆ ! 🔥",
+      "description": "#KickFlip #킥플립 #BUSbecauseofyoushine",
+      "thumbnail": "https://i.ytimg.com/vi/39Z4sn2Kj4A/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/39Z4sn2Kj4A/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/39Z4sn2Kj4A/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/39Z4sn2Kj4A/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/39Z4sn2Kj4A/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/39Z4sn2Kj4A/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-22T09:00:38.000Z",
+      "url": "https://www.youtube.com/watch?v=39Z4sn2Kj4A",
+      "fetchedAt": "2026-12-22T18:55:48.738Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-22T18:55:48.738Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-Ankjn892qBg",
       "source": {
@@ -2976,73 +3036,6 @@
       ],
       "publishedAt": "2026-11-30T03:02:24.000Z",
       "url": "https://www.youtube.com/watch?v=hXbyAinDV5s",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-80FHyxlcO4g",
-      "source": {
-        "platform": "youtube",
-        "videoId": "80FHyxlcO4g",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "[KickFlip] 이 말도 통역 되나요? (Flip the Language) Ep.01",
-      "description": "#KickFlip #킥플립 #Spotify #스포티파이 #Flip_the_Language",
-      "thumbnail": "https://i.ytimg.com/vi/80FHyxlcO4g/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/80FHyxlcO4g/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/80FHyxlcO4g/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/80FHyxlcO4g/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/80FHyxlcO4g/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/80FHyxlcO4g/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/80FHyxlcO4g/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-30T03:00:08.000Z",
-      "url": "https://www.youtube.com/watch?v=80FHyxlcO4g",
       "fetchedAt": "2026-12-15T18:56:02.612Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-15T18:56:02.612Z",

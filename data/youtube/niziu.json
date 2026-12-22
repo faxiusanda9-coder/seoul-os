@@ -4,8 +4,134 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-22T05:57:36.759Z",
+  "fetchedAt": "2026-12-22T18:55:48.738Z",
   "items": [
+    {
+      "id": "yt-zrICgOyJraI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "zrICgOyJraI",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "\"愛を伝えたいだとか\" (あいみょん) Cover by MAYUKA",
+      "description": "\"愛を伝えたいだとか\" (あいみょん) Cover by MAYUKA\n\nNiziU Official Homepage: https://niziu.com/\nNiziU Official YouTube: https://www.youtube.com/@NiziUOfficial\nNiziU Official Facebook: https://www.facebook.com/NiziUinfoofficial/\nNiziU Official X(Twitter): https://twitter.com/NiziU__official\nNizi",
+      "thumbnail": "https://i.ytimg.com/vi/zrICgOyJraI/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/zrICgOyJraI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/zrICgOyJraI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/zrICgOyJraI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/zrICgOyJraI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/zrICgOyJraI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/zrICgOyJraI/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-22T11:00:38.000Z",
+      "url": "https://www.youtube.com/watch?v=zrICgOyJraI",
+      "fetchedAt": "2026-12-22T18:55:48.738Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-22T18:55:48.738Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-E3F7rAmb6xc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "E3F7rAmb6xc",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "“Jolly Jolly”with #BOYNEXTDOOR #SUNGHO さん #LEEHAN さん🎄@boynextdoor_official #NiziU #NiziU_JollyJolly",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/E3F7rAmb6xc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/E3F7rAmb6xc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/E3F7rAmb6xc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/E3F7rAmb6xc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/E3F7rAmb6xc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/E3F7rAmb6xc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-22T10:17:52.000Z",
+      "url": "https://www.youtube.com/watch?v=E3F7rAmb6xc",
+      "fetchedAt": "2026-12-22T18:55:48.738Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-22T18:55:48.738Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-Qq2jiWoH9bY",
       "source": {
@@ -2876,126 +3002,6 @@
       ],
       "publishedAt": "2026-12-05T03:00:32.000Z",
       "url": "https://www.youtube.com/watch?v=vjCsMQ3R6o8",
-      "fetchedAt": "2026-12-20T17:00:02.044Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-20T17:00:02.044Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-AlCwelDJLWs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "AlCwelDJLWs",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "🙂‍↔️🐥ぴよりんっ🐥🙂‍↕️#AYAKA #MAYUKA#NiziU#WithU#Who_U_NiziU_Fes",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/AlCwelDJLWs/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/AlCwelDJLWs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/AlCwelDJLWs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/AlCwelDJLWs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/AlCwelDJLWs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/AlCwelDJLWs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T14:32:49.000Z",
-      "url": "https://www.youtube.com/watch?v=AlCwelDJLWs",
-      "fetchedAt": "2026-12-20T17:00:02.044Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-20T17:00:02.044Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-_IsUExGL4KU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "_IsUExGL4KU",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "몰라 몰라 몰라 몰라😵‍💫💗#MAKO #MIIHI#NiziU #WithU#Who_U_NiziU_Fes",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/_IsUExGL4KU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/_IsUExGL4KU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/_IsUExGL4KU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/_IsUExGL4KU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/_IsUExGL4KU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/_IsUExGL4KU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T14:32:26.000Z",
-      "url": "https://www.youtube.com/watch?v=_IsUExGL4KU",
       "fetchedAt": "2026-12-20T17:00:02.044Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-20T17:00:02.044Z",

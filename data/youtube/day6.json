@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-22T05:57:36.759Z",
+  "fetchedAt": "2026-12-22T18:55:48.738Z",
   "items": [
+    {
+      "id": "yt-sIpbnHIk3Es",
+      "source": {
+        "platform": "youtube",
+        "videoId": "sIpbnHIk3Es",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "2026 DAY6(데이식스) Special Concert ‘The Present’ MD Shooting Sketch 📸",
+      "description": "2026 DAY6(데이식스) Special Concert ‘The Present’ MD Shooting Sketch 📸\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http:",
+      "thumbnail": "https://i.ytimg.com/vi/sIpbnHIk3Es/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/sIpbnHIk3Es/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/sIpbnHIk3Es/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/sIpbnHIk3Es/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/sIpbnHIk3Es/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/sIpbnHIk3Es/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/sIpbnHIk3Es/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-22T09:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=sIpbnHIk3Es",
+      "fetchedAt": "2026-12-22T18:55:48.738Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-22T18:55:48.738Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-KfnqqsACgEc",
       "source": {
@@ -2966,66 +3032,6 @@
       ],
       "publishedAt": "2026-09-29T10:00:14.000Z",
       "url": "https://www.youtube.com/watch?v=ATkX8a7Vq0g",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-V_mKqRmQZV8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "V_mKqRmQZV8",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[LIVE] Yonge St.｜Young K Solo Tour ＜YOUNGEST＞",
-      "description": "[LIVE] Yonge St.｜Young K Solo Tour ＜YOUNGEST＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6",
-      "thumbnail": "https://i.ytimg.com/vi/V_mKqRmQZV8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/V_mKqRmQZV8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/V_mKqRmQZV8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/V_mKqRmQZV8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/V_mKqRmQZV8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/V_mKqRmQZV8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-09-29T10:00:08.000Z",
-      "url": "https://www.youtube.com/watch?v=V_mKqRmQZV8",
       "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-14T13:06:57.799Z",

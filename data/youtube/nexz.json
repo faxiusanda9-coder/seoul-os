@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-21T20:54:57.280Z",
+  "fetchedAt": "2026-12-22T18:55:48.738Z",
   "items": [
+    {
+      "id": "yt-c5RPMGT9_Rw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "c5RPMGT9_Rw",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEXZ Archive 2026 | Behind the Scene |  Sean Lew Choreography | CHINEKE - Tobe Nwigwe, Busta Rhymes",
+      "description": "NEXZ Archive 2026 | Behind the Scene |  Sean Lew Choreography | CHINEKE - Tobe Nwigwe, Busta Rhymes\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official ",
+      "thumbnail": "https://i.ytimg.com/vi/c5RPMGT9_Rw/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/c5RPMGT9_Rw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/c5RPMGT9_Rw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/c5RPMGT9_Rw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/c5RPMGT9_Rw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/c5RPMGT9_Rw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/c5RPMGT9_Rw/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-22T11:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=c5RPMGT9_Rw",
+      "fetchedAt": "2026-12-22T18:55:48.738Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-22T18:55:48.738Z",
+      "type": "performance",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-H_Xdr7Hw_50",
       "source": {
@@ -2952,66 +3019,6 @@
       "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-LIwcfBuwpWg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "LIwcfBuwpWg",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "#ベストアーティスト2026 この後16時からスタート✨ NEX2Yのみなさん、準備はいいですか？！ | #NEXZ",
-      "description": "#NEXZ\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/LIwcfBuwpWg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/LIwcfBuwpWg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/LIwcfBuwpWg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/LIwcfBuwpWg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/LIwcfBuwpWg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/LIwcfBuwpWg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-28T05:00:16.000Z",
-      "url": "https://www.youtube.com/watch?v=LIwcfBuwpWg",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
       "type": "other",
       "category": "other",
       "classification": {
