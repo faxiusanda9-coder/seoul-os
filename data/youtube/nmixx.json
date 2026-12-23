@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-22T05:57:36.759Z",
+  "fetchedAt": "2026-12-23T18:48:50.723Z",
   "items": [
+    {
+      "id": "yt-NlorUSRz8qM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "NlorUSRz8qM",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "연습실부터 HOT합니다 | NMIXX 1ST WORLD TOUR FINALE Behind EP.01 | Day MIXX",
+      "description": "연습실부터 HOT합니다 | NMIXX 1ST WORLD TOUR FINALE Behind EP.01 | Day MIXX\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagra",
+      "thumbnail": "https://i.ytimg.com/vi/NlorUSRz8qM/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/NlorUSRz8qM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/NlorUSRz8qM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/NlorUSRz8qM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/NlorUSRz8qM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/NlorUSRz8qM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/NlorUSRz8qM/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-23T09:00:39.000Z",
+      "url": "https://www.youtube.com/watch?v=NlorUSRz8qM",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-1xtHpP-GVco",
       "source": {
@@ -1291,9 +1358,9 @@
       ],
       "publishedAt": "2026-12-08T12:30:18.000Z",
       "url": "https://www.youtube.com/watch?v=GPuDPE-sL-M",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1351,9 +1418,9 @@
       ],
       "publishedAt": "2026-12-08T12:00:37.000Z",
       "url": "https://www.youtube.com/watch?v=VPaWCwHskRQ",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1411,9 +1478,9 @@
       ],
       "publishedAt": "2026-12-08T11:30:30.000Z",
       "url": "https://www.youtube.com/watch?v=eiwmi7KmwHc",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1471,9 +1538,9 @@
       ],
       "publishedAt": "2026-12-08T11:00:24.000Z",
       "url": "https://www.youtube.com/watch?v=KUAytzNIIhg",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3025,66 +3092,6 @@
         "method": "rule",
         "confidence": 0.95,
         "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-ufuhu3hhOtA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ufuhu3hhOtA",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "𝗣𝗮𝘄 𝗣𝗮𝘄 x𐦯 🐾 #NMIXX #SULLYOON #JIWOO #KYUJIN #긴소원_BirthdayWish",
-      "description": "𝗣𝗮𝘄 𝗣𝗮𝘄 x𐦯 🐾 #NMIXX #SULLYOON #JIWOO #KYUJIN #긴소원_BirthdayWish \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.inst",
-      "thumbnail": "https://i.ytimg.com/vi/ufuhu3hhOtA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ufuhu3hhOtA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ufuhu3hhOtA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ufuhu3hhOtA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ufuhu3hhOtA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ufuhu3hhOtA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-05T11:00:00.000Z",
-      "url": "https://www.youtube.com/watch?v=ufuhu3hhOtA",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

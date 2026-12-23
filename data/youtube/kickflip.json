@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-23T05:18:15.446Z",
+  "fetchedAt": "2026-12-23T18:48:50.723Z",
   "items": [
+    {
+      "id": "yt-qZgN_InCTOE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "qZgN_InCTOE",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "All I Want for Christmas Is You 🎄",
+      "description": "#KickFlip #킥플립",
+      "thumbnail": "https://i.ytimg.com/vi/qZgN_InCTOE/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/qZgN_InCTOE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/qZgN_InCTOE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/qZgN_InCTOE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/qZgN_InCTOE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/qZgN_InCTOE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-23T11:00:27.000Z",
+      "url": "https://www.youtube.com/watch?v=qZgN_InCTOE",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-1iFR6NvDXeE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "1iFR6NvDXeE",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "ชาเลนจ์นี้สนุกกว่าที่คิด! 🤭",
+      "description": "#KickFlip #킥플립 #amnotlion\n\n@AMNOTLION",
+      "thumbnail": "https://i.ytimg.com/vi/1iFR6NvDXeE/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/1iFR6NvDXeE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/1iFR6NvDXeE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/1iFR6NvDXeE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/1iFR6NvDXeE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/1iFR6NvDXeE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-23T09:30:24.000Z",
+      "url": "https://www.youtube.com/watch?v=1iFR6NvDXeE",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-39Z4sn2Kj4A",
       "source": {
@@ -1741,9 +1861,9 @@
       ],
       "publishedAt": "2026-12-08T10:00:18.000Z",
       "url": "https://www.youtube.com/watch?v=fLhzuMUeeys",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1801,9 +1921,9 @@
       ],
       "publishedAt": "2026-12-08T08:00:21.000Z",
       "url": "https://www.youtube.com/watch?v=EsyukwJLlSI",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2902,140 +3022,6 @@
       ],
       "publishedAt": "2026-11-30T03:06:17.000Z",
       "url": "https://www.youtube.com/watch?v=HRMQwxpnyg0",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-C6xLe8xVNeY",
-      "source": {
-        "platform": "youtube",
-        "videoId": "C6xLe8xVNeY",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "[KickFlip] 이 말도 통역 되나요? (Flip the Language) Ep.03",
-      "description": "#KickFlip #킥플립 #Spotify #스포티파이 #Flip_the_Language",
-      "thumbnail": "https://i.ytimg.com/vi/C6xLe8xVNeY/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/C6xLe8xVNeY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/C6xLe8xVNeY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/C6xLe8xVNeY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/C6xLe8xVNeY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/C6xLe8xVNeY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/C6xLe8xVNeY/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-30T03:04:38.000Z",
-      "url": "https://www.youtube.com/watch?v=C6xLe8xVNeY",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-hXbyAinDV5s",
-      "source": {
-        "platform": "youtube",
-        "videoId": "hXbyAinDV5s",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "[KickFlip] 이 말도 통역 되나요? (Flip the Language) Ep.02",
-      "description": "#KickFlip #킥플립 #Spotify #스포티파이 #Flip_the_Language",
-      "thumbnail": "https://i.ytimg.com/vi/hXbyAinDV5s/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/hXbyAinDV5s/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/hXbyAinDV5s/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/hXbyAinDV5s/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/hXbyAinDV5s/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/hXbyAinDV5s/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/hXbyAinDV5s/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-30T03:02:24.000Z",
-      "url": "https://www.youtube.com/watch?v=hXbyAinDV5s",
       "fetchedAt": "2026-12-15T18:56:02.612Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-15T18:56:02.612Z",

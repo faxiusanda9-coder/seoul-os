@@ -4,8 +4,135 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-23T05:18:15.446Z",
+  "fetchedAt": "2026-12-23T18:48:50.723Z",
   "items": [
+    {
+      "id": "yt-0fnw8KSdB0k",
+      "source": {
+        "platform": "youtube",
+        "videoId": "0fnw8KSdB0k",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEXZ at MERRY MERRY NEX2Y🎄❤️ | #NEXZ",
+      "description": "#NEXZ #NEX2Y\n#NEXZ_2ND_FANMEETING\n#MERRY_MERRY_NEX2Y\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/0fnw8KSdB0k/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/0fnw8KSdB0k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/0fnw8KSdB0k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/0fnw8KSdB0k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/0fnw8KSdB0k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/0fnw8KSdB0k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-23T13:00:13.000Z",
+      "url": "https://www.youtube.com/watch?v=0fnw8KSdB0k",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-VODPBI7l45Q",
+      "source": {
+        "platform": "youtube",
+        "videoId": "VODPBI7l45Q",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "NEXZ(넥스지) 2ND FAN MEETING ＜MERRY MERRY NEX2Y＞ BRIDGE VCR",
+      "description": "NEXZ(넥스지) 2ND FAN MEETING ＜MERRY MERRY NEX2Y＞ BRIDGE VCR\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ O",
+      "thumbnail": "https://i.ytimg.com/vi/VODPBI7l45Q/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/VODPBI7l45Q/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/VODPBI7l45Q/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/VODPBI7l45Q/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/VODPBI7l45Q/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/VODPBI7l45Q/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/VODPBI7l45Q/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-23T11:00:06.000Z",
+      "url": "https://www.youtube.com/watch?v=VODPBI7l45Q",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
+      "type": "other",
+      "category": "fan",
+      "subcategory": "fan-content",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.86,
+        "ruleId": "fan-message"
+      }
+    },
     {
       "id": "yt-c5RPMGT9_Rw",
       "source": {
@@ -1450,9 +1577,9 @@
       ],
       "publishedAt": "2026-12-08T14:00:28.000Z",
       "url": "https://www.youtube.com/watch?v=ly88I6CBNrE",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1510,9 +1637,9 @@
       ],
       "publishedAt": "2026-12-08T13:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=LTPOVBQOf2w",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1570,9 +1697,9 @@
       ],
       "publishedAt": "2026-12-08T12:00:39.000Z",
       "url": "https://www.youtube.com/watch?v=TNpbMdyrr6Y",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1630,9 +1757,9 @@
       ],
       "publishedAt": "2026-12-08T09:20:03.000Z",
       "url": "https://www.youtube.com/watch?v=hQ6Ql3rVweI",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1690,9 +1817,9 @@
       ],
       "publishedAt": "2026-12-08T08:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=SDod0B9iB5Y",
-      "fetchedAt": "2026-12-08T15:15:52.190Z",
+      "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-08T15:15:52.190Z",
+      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2899,126 +3026,6 @@
       "fetchedAt": "2026-12-15T18:56:02.612Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-15T18:56:02.612Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-3WljcEit6iA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "3WljcEit6iA",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "2026 NEXZ 마지막 생일 주인공",
-      "description": "2026 NEXZ 마지막 생일 주인공\n\n#NEXZ #SEITA\n#Happy_SEITA_Day\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Offici",
-      "thumbnail": "https://i.ytimg.com/vi/3WljcEit6iA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/3WljcEit6iA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/3WljcEit6iA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/3WljcEit6iA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/3WljcEit6iA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/3WljcEit6iA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-28T13:59:42.000Z",
-      "url": "https://www.youtube.com/watch?v=3WljcEit6iA",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-cCjfsaTtk04",
-      "source": {
-        "platform": "youtube",
-        "videoId": "cCjfsaTtk04",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "2026 NEXZ 마지막 생일 주인공",
-      "description": "2026 NEXZ 마지막 생일 주인공\n\n#NEXZ #SEITA\n#Happy_SEITA_Day\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Offici",
-      "thumbnail": "https://i.ytimg.com/vi/cCjfsaTtk04/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/cCjfsaTtk04/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-28T12:28:46.000Z",
-      "url": "https://www.youtube.com/watch?v=cCjfsaTtk04",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
       "type": "other",
       "category": "other",
       "classification": {
