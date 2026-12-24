@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-23T18:48:50.723Z",
+  "fetchedAt": "2026-12-24T05:24:39.640Z",
   "items": [
+    {
+      "id": "yt-nyBl4D9guPc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "nyBl4D9guPc",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "Once bitten .˚❆ .˚ | #NEXZ",
+      "description": "#NEXZ #NEX2Y\n#NEXZ_2ND_FANMEETING\n#MERRY_MERRY_NEX2Y\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/nyBl4D9guPc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/nyBl4D9guPc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/nyBl4D9guPc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/nyBl4D9guPc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/nyBl4D9guPc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/nyBl4D9guPc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-24T05:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=nyBl4D9guPc",
+      "fetchedAt": "2026-12-24T05:24:39.640Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T05:24:39.640Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-0fnw8KSdB0k",
       "source": {
@@ -2963,66 +3023,6 @@
       ],
       "publishedAt": "2026-11-29T12:05:07.000Z",
       "url": "https://www.youtube.com/watch?v=bK0zD35h6Qk",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-QZIWhh2lGRw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "QZIWhh2lGRw",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "┏ 𝘏𝘜𝘚𝘚 𝘏𝘜𝘚𝘚 𝘏𝘜𝘚𝘚 ┛ | #TOMOYA #YU",
-      "description": "#NEXZ #TOMOYA #YU\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/QZIWhh2lGRw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/QZIWhh2lGRw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/QZIWhh2lGRw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/QZIWhh2lGRw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/QZIWhh2lGRw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/QZIWhh2lGRw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-29T09:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=QZIWhh2lGRw",
       "fetchedAt": "2026-12-15T18:56:02.612Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-15T18:56:02.612Z",

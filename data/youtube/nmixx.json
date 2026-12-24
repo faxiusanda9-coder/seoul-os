@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-23T18:48:50.723Z",
+  "fetchedAt": "2026-12-24T05:24:39.640Z",
   "items": [
+    {
+      "id": "yt-KxRif0HJ7FQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "KxRif0HJ7FQ",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "우리들의 조금 특별한 연말 파티🎁 | NMIXX’s Holiday Wish Teaser | PICK NMIXX",
+      "description": "우리들의 조금 특별한 연말 파티🎁 | NMIXX’s Holiday Wish Teaser | PICK NMIXX\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.co",
+      "thumbnail": "https://i.ytimg.com/vi/KxRif0HJ7FQ/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/KxRif0HJ7FQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/KxRif0HJ7FQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/KxRif0HJ7FQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/KxRif0HJ7FQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/KxRif0HJ7FQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/KxRif0HJ7FQ/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-24T03:00:10.000Z",
+      "url": "https://www.youtube.com/watch?v=KxRif0HJ7FQ",
+      "fetchedAt": "2026-12-24T05:24:39.640Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T05:24:39.640Z",
+      "type": "teaser",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-NlorUSRz8qM",
       "source": {
@@ -3025,73 +3091,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-bpbnLI-wUXI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "bpbnLI-wUXI",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "NMIXX(엔믹스) \"긴 소원 (Birthday Wish)\" Recording Behind | Recording MIXX",
-      "description": "NMIXX(엔믹스) \"긴 소원 (Birthday Wish)\" Recording Behind | Recording MIXX\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagr",
-      "thumbnail": "https://i.ytimg.com/vi/bpbnLI-wUXI/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/bpbnLI-wUXI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/bpbnLI-wUXI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/bpbnLI-wUXI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/bpbnLI-wUXI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/bpbnLI-wUXI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/bpbnLI-wUXI/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-06T09:00:23.000Z",
-      "url": "https://www.youtube.com/watch?v=bpbnLI-wUXI",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
       }
     }
   ]

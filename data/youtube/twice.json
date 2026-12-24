@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-23T18:48:50.723Z",
+  "fetchedAt": "2026-12-24T05:24:39.640Z",
   "items": [
+    {
+      "id": "yt-h-EY6-Sd4JA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "h-EY6-Sd4JA",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "WHEN MINA IS THE VILLAIN🐧 #TWICE #트와이스 #MINA #미나",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/h-EY6-Sd4JA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/h-EY6-Sd4JA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/h-EY6-Sd4JA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/h-EY6-Sd4JA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/h-EY6-Sd4JA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/h-EY6-Sd4JA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-24T05:00:40.000Z",
+      "url": "https://www.youtube.com/watch?v=h-EY6-Sd4JA",
+      "fetchedAt": "2026-12-24T05:24:39.640Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T05:24:39.640Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-qFOH5Y8kaJI",
       "source": {
@@ -2946,66 +3006,6 @@
       ],
       "publishedAt": "2026-11-24T07:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=BiWpVljSsL0",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-aQPb-CTuqA0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "aQPb-CTuqA0",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "FIT  CHECK! 🪄 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "FIT  CHECK! 🪄\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/aQPb-CTuqA0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/aQPb-CTuqA0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/aQPb-CTuqA0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/aQPb-CTuqA0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/aQPb-CTuqA0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/aQPb-CTuqA0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-24T06:02:29.000Z",
-      "url": "https://www.youtube.com/watch?v=aQPb-CTuqA0",
       "fetchedAt": "2026-12-09T10:22:11.721Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-09T10:22:11.721Z",
