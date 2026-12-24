@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-24T05:24:39.640Z",
+  "fetchedAt": "2026-12-24T18:27:33.755Z",
   "items": [
+    {
+      "id": "yt-zoDg2NYty44",
+      "source": {
+        "platform": "youtube",
+        "videoId": "zoDg2NYty44",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "쏘씬 쏘씬 🎅🏻💭 | #NEXZ",
+      "description": "#NEXZ #SAUCIN\n#SBS가요대전 #2026SBS가요대전\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/zoDg2NYty44/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/zoDg2NYty44/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/zoDg2NYty44/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/zoDg2NYty44/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/zoDg2NYty44/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/zoDg2NYty44/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-24T14:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=zoDg2NYty44",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-nyBl4D9guPc",
       "source": {
@@ -1577,9 +1637,9 @@
       ],
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "url": "https://www.youtube.com/watch?v=Jmplw511OjU",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2972,66 +3032,6 @@
         "method": "rule",
         "confidence": 0.95,
         "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-bK0zD35h6Qk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "bK0zD35h6Qk",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "✮⋆˙ SAUCIN' Premium Talk Event ˙⋆✮　NEXZからの愛嬌🤍 | #NEXZ",
-      "description": "#NEXZ #TOMOYA #YU #HARU \n#SOGEON #SEITA #HYUI #YUKI\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/bK0zD35h6Qk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/bK0zD35h6Qk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/bK0zD35h6Qk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/bK0zD35h6Qk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/bK0zD35h6Qk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/bK0zD35h6Qk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-29T12:05:07.000Z",
-      "url": "https://www.youtube.com/watch?v=bK0zD35h6Qk",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
       }
     }
   ]

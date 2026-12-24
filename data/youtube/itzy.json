@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-23T18:48:50.723Z",
+  "fetchedAt": "2026-12-24T18:27:33.755Z",
   "items": [
+    {
+      "id": "yt-kPbWv12vVSQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "kPbWv12vVSQ",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "ITZY \"IT’ZZZ\" Season 3",
+      "description": "ITZY \"IT’ZZZ\" Season 3 \n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.com/OfficialITZY\n▶ https",
+      "thumbnail": "https://i.ytimg.com/vi/kPbWv12vVSQ/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/kPbWv12vVSQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/kPbWv12vVSQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/kPbWv12vVSQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/kPbWv12vVSQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/kPbWv12vVSQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/kPbWv12vVSQ/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-24T09:00:25.000Z",
+      "url": "https://www.youtube.com/watch?v=kPbWv12vVSQ",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-N2Onh-3q8dQ",
       "source": {
@@ -669,9 +735,9 @@
       ],
       "publishedAt": "2026-12-09T08:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=58LdjNGJqvo",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1850,9 +1916,9 @@
       ],
       "publishedAt": "2026-11-24T08:59:56.000Z",
       "url": "https://www.youtube.com/watch?v=umm3FmL7wxQ",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -1911,9 +1977,9 @@
       ],
       "publishedAt": "2026-11-23T12:00:12.000Z",
       "url": "https://www.youtube.com/watch?v=hawmxnby8X4",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1971,9 +2037,9 @@
       ],
       "publishedAt": "2026-11-23T11:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=HNvcMt08l-g",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2031,9 +2097,9 @@
       ],
       "publishedAt": "2026-11-23T09:10:39.000Z",
       "url": "https://www.youtube.com/watch?v=S_rh9KQR4yg",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2097,9 +2163,9 @@
       ],
       "publishedAt": "2026-11-23T09:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=u3v-Jx_bNa4",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "performance",
       "category": "behind",
       "subcategory": "making",
@@ -2158,9 +2224,9 @@
       ],
       "publishedAt": "2026-11-23T07:00:27.000Z",
       "url": "https://www.youtube.com/watch?v=0KV1FMD0E5Y",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3005,66 +3071,6 @@
       ],
       "publishedAt": "2026-11-20T12:00:29.000Z",
       "url": "https://www.youtube.com/watch?v=Eb4Ce4yLhcU",
-      "fetchedAt": "2026-12-21T04:41:21.344Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T04:41:21.344Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-TfiT8p--XeI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "TfiT8p--XeI",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "#다혜 선배님과 #채령 의 #LovesickChallenge 가 좋더라 (•ᴗ-˶)✧₊♡ #ITZY #CHAERYEONG #BESTie #Dahye",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/TfiT8p--XeI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/TfiT8p--XeI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/TfiT8p--XeI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/TfiT8p--XeI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/TfiT8p--XeI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/TfiT8p--XeI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-20T11:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=TfiT8p--XeI",
       "fetchedAt": "2026-12-21T04:41:21.344Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-21T04:41:21.344Z",

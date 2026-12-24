@@ -4,8 +4,129 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-24T05:24:39.640Z",
+  "fetchedAt": "2026-12-24T18:27:33.755Z",
   "items": [
+    {
+      "id": "yt-cdR4MYwFXCs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "cdR4MYwFXCs",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #YouMakeStrayKidsStay",
+      "description": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #youmakestraykidsstay \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: ",
+      "thumbnail": "https://i.ytimg.com/vi/cdR4MYwFXCs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/cdR4MYwFXCs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/cdR4MYwFXCs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/cdR4MYwFXCs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/cdR4MYwFXCs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/cdR4MYwFXCs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-24T15:01:49.000Z",
+      "url": "https://www.youtube.com/watch?v=cdR4MYwFXCs",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-axfQY2L4cVA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "axfQY2L4cVA",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "크리스가 사라졌다 (Where is Chris) #2｜[SKZ CODE] Ep.109",
+      "description": "크리스가 사라졌다 (Where is Chris) #2｜[SKZ CODE] Ep.109\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://",
+      "thumbnail": "https://i.ytimg.com/vi/axfQY2L4cVA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/axfQY2L4cVA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/axfQY2L4cVA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/axfQY2L4cVA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/axfQY2L4cVA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/axfQY2L4cVA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-24T11:00:02.000Z",
+      "url": "https://www.youtube.com/watch?v=axfQY2L4cVA",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-vgUmUdnROls",
       "source": {
@@ -141,7 +262,7 @@
         "name": "Stray Kids"
       },
       "title": "크리스가 사라졌다 (Where is Chris) #1｜[SKZ CODE] Ep.108",
-      "description": "크리스가 사라졌다 (Where is Chris?) #1｜[SKZ CODE] Ep.108\n\n✨ English subtitles are available!\nJPN/CHN/SPN/IDN/TH will be added soon.\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-K",
+      "description": "크리스가 사라졌다 (Where is Chris?) #1｜[SKZ CODE] Ep.108\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http:/",
       "thumbnail": "https://i.ytimg.com/vi/rpxQdc8yzkg/maxresdefault.jpg",
       "thumbnails": [
         {
@@ -177,9 +298,9 @@
       ],
       "publishedAt": "2026-12-23T11:00:20.000Z",
       "url": "https://www.youtube.com/watch?v=rpxQdc8yzkg",
-      "fetchedAt": "2026-12-23T18:48:50.723Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2913,127 +3034,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-X04C_4GGErk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "X04C_4GGErk",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "냥생 노쪽이 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay",
-      "description": "냥생 노쪽이 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️",
-      "thumbnail": "https://i.ytimg.com/vi/X04C_4GGErk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/X04C_4GGErk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/X04C_4GGErk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/X04C_4GGErk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/X04C_4GGErk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/X04C_4GGErk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-29T05:00:03.000Z",
-      "url": "https://www.youtube.com/watch?v=X04C_4GGErk",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-vQ2JjevigHs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "vQ2JjevigHs",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "[kNOw맘대로(The kNOw Way)] Ep.12",
-      "description": "[kNOw맘대로(The kNOw Way)] Ep.12\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"Th",
-      "thumbnail": "https://i.ytimg.com/vi/vQ2JjevigHs/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/vQ2JjevigHs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/vQ2JjevigHs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/vQ2JjevigHs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/vQ2JjevigHs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/vQ2JjevigHs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-28T03:01:02.000Z",
-      "url": "https://www.youtube.com/watch?v=vQ2JjevigHs",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

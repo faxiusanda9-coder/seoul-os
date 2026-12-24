@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-22T18:55:48.738Z",
+  "fetchedAt": "2026-12-24T18:27:33.755Z",
   "items": [
+    {
+      "id": "yt-F2wauxjW8GE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "F2wauxjW8GE",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "Obsessed with Youth | Xdinary Heroes Concert 〈IMPULSE〉",
+      "description": "Obsessed with Youth | Xdinary Heroes Concert 〈IMPULSE〉\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.facebook.com/",
+      "thumbnail": "https://i.ytimg.com/vi/F2wauxjW8GE/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/F2wauxjW8GE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/F2wauxjW8GE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/F2wauxjW8GE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/F2wauxjW8GE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/F2wauxjW8GE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/F2wauxjW8GE/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-24T10:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=F2wauxjW8GE",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-UCE7kYr7YoI",
       "source": {
@@ -779,9 +845,9 @@
       ],
       "publishedAt": "2026-12-09T09:00:08.000Z",
       "url": "https://www.youtube.com/watch?v=ELAYOc4hjVE",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -1508,9 +1574,9 @@
       ],
       "publishedAt": "2026-11-24T08:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=orIokDPJ9es",
-      "fetchedAt": "2026-12-09T10:22:11.721Z",
+      "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-09T10:22:11.721Z",
+      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3025,67 +3091,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-U9MMcNR7N0w",
-      "source": {
-        "platform": "youtube",
-        "videoId": "U9MMcNR7N0w",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "Xdinary Heroes \"Breathe in, Breathe out\" LIVE CLIP",
-      "description": "Xdinary Heroes \"Breathe in, Breathe out\" LIVE CLIP\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.facebook.com/Xdin",
-      "thumbnail": "https://i.ytimg.com/vi/U9MMcNR7N0w/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/U9MMcNR7N0w/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/U9MMcNR7N0w/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/U9MMcNR7N0w/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/U9MMcNR7N0w/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/U9MMcNR7N0w/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-29T09:00:04.000Z",
-      "url": "https://www.youtube.com/watch?v=U9MMcNR7N0w",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "stage",
-      "subcategory": "live-stage",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.94,
-        "ruleId": "stage"
       }
     }
   ]
