@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-25T05:07:07.276Z",
+  "fetchedAt": "2026-12-25T18:29:24.190Z",
   "items": [
+    {
+      "id": "yt-SnEK43vcfQs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "SnEK43vcfQs",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "고양이 KNOW리 등장 ฅ^•ﻌ•^ฅ  #StrayKids #스트레이키즈 #리노 #LeeKnow #KNOW #You_or_Nothing #YouMakeStrayKidsStay",
+      "description": "고양이 KNOW리 등장 ฅ^•ﻌ•^ฅ  #StrayKids #스트레이키즈 #리노 #LeeKnow #KNOW #YouMakeStrayKidsStay \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \n",
+      "thumbnail": "https://i.ytimg.com/vi/SnEK43vcfQs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/SnEK43vcfQs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/SnEK43vcfQs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/SnEK43vcfQs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/SnEK43vcfQs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/SnEK43vcfQs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T07:58:44.000Z",
+      "url": "https://www.youtube.com/watch?v=SnEK43vcfQs",
+      "fetchedAt": "2026-12-25T18:29:24.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T18:29:24.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-PXWO27_vSd8",
       "source": {
@@ -2965,67 +3025,6 @@
       ],
       "publishedAt": "2026-12-03T11:30:54.000Z",
       "url": "https://www.youtube.com/watch?v=cWvjLjC_F1A",
-      "fetchedAt": "2026-12-19T04:27:06.770Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T04:27:06.770Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-m92-Fly4vMU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "m92-Fly4vMU",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE] Ep.107",
-      "description": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE(스키즈 코드)] Ep.107\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REM",
-      "thumbnail": "https://i.ytimg.com/vi/m92-Fly4vMU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/m92-Fly4vMU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-03T11:00:24.000Z",
-      "url": "https://www.youtube.com/watch?v=m92-Fly4vMU",
       "fetchedAt": "2026-12-19T04:27:06.770Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-19T04:27:06.770Z",

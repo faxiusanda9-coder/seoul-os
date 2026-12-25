@@ -4,8 +4,188 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-25T05:07:07.276Z",
+  "fetchedAt": "2026-12-25T18:29:24.190Z",
   "items": [
+    {
+      "id": "yt--VhYMDzn9zg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "-VhYMDzn9zg",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "all we got for christmas is....⁉️ #ITZY #SecretSanta #MerryChristmas",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/-VhYMDzn9zg/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/-VhYMDzn9zg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/-VhYMDzn9zg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/-VhYMDzn9zg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/-VhYMDzn9zg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/-VhYMDzn9zg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T14:51:51.000Z",
+      "url": "https://www.youtube.com/watch?v=-VhYMDzn9zg",
+      "fetchedAt": "2026-12-25T18:29:24.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T18:29:24.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-t-UlJMJJxVw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "t-UlJMJJxVw",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "👉👈🎅❤️‍🔥 #ITZY #LIA #YUNA #MERRYCHRISTMAS",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/t-UlJMJJxVw/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/t-UlJMJJxVw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/t-UlJMJJxVw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/t-UlJMJJxVw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/t-UlJMJJxVw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/t-UlJMJJxVw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T13:46:35.000Z",
+      "url": "https://www.youtube.com/watch?v=t-UlJMJJxVw",
+      "fetchedAt": "2026-12-25T18:29:24.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T18:29:24.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-cGXQDYZmlYQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "cGXQDYZmlYQ",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "Jingle Cats😽🎄💗 #ITZY #YEJI #RYUJIN #CHAERYEONG #MERRYCHRISTMAS",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/cGXQDYZmlYQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/cGXQDYZmlYQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/cGXQDYZmlYQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/cGXQDYZmlYQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/cGXQDYZmlYQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/cGXQDYZmlYQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T13:24:50.000Z",
+      "url": "https://www.youtube.com/watch?v=cGXQDYZmlYQ",
+      "fetchedAt": "2026-12-25T18:29:24.190Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T18:29:24.190Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-kPbWv12vVSQ",
       "source": {
@@ -2894,186 +3074,6 @@
       "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-FjrWFT5NsCE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "FjrWFT5NsCE",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "𝐀𝐋𝐋 𝐘𝐎𝐔 𝐍𝐄𝐄𝐃 𝐈𝐒 𝐀𝐇! 💫₊˚🎇🎉​#ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/FjrWFT5NsCE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/FjrWFT5NsCE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/FjrWFT5NsCE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/FjrWFT5NsCE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/FjrWFT5NsCE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/FjrWFT5NsCE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-21T03:00:11.000Z",
-      "url": "https://www.youtube.com/watch?v=FjrWFT5NsCE",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ug7nQ5Ye5Oo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ug7nQ5Ye5Oo",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "려우인 척 ^._.^ฅ ♡ #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #Shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/ug7nQ5Ye5Oo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ug7nQ5Ye5Oo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ug7nQ5Ye5Oo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ug7nQ5Ye5Oo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ug7nQ5Ye5Oo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ug7nQ5Ye5Oo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-20T13:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=ug7nQ5Ye5Oo",
-      "fetchedAt": "2026-12-21T04:41:21.344Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T04:41:21.344Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Eb4Ce4yLhcU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Eb4Ce4yLhcU",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "POV: Your favorite song hits but you stay cool-ryeong🎧#ITZY #채령 #Chaeryeong_Lovesick #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/Eb4Ce4yLhcU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Eb4Ce4yLhcU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Eb4Ce4yLhcU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Eb4Ce4yLhcU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Eb4Ce4yLhcU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Eb4Ce4yLhcU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-20T12:00:29.000Z",
-      "url": "https://www.youtube.com/watch?v=Eb4Ce4yLhcU",
-      "fetchedAt": "2026-12-21T04:41:21.344Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T04:41:21.344Z",
       "type": "other",
       "category": "other",
       "classification": {
