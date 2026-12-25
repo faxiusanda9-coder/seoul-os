@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-24T18:27:33.755Z",
+  "fetchedAt": "2026-12-25T05:07:07.276Z",
   "items": [
+    {
+      "id": "yt-iJFoNDxSeHA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "iJFoNDxSeHA",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Master NA👊🏻🩵 #TWICE #트와이스 #NAYEON #나연",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/iJFoNDxSeHA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/iJFoNDxSeHA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/iJFoNDxSeHA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/iJFoNDxSeHA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/iJFoNDxSeHA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/iJFoNDxSeHA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T03:30:27.000Z",
+      "url": "https://www.youtube.com/watch?v=iJFoNDxSeHA",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-11ilX_48SCo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "11ilX_48SCo",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Jingle Bell NA🪽❤️🎄️ #TWICE #트와이스 #NAYEON #나연",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/11ilX_48SCo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/11ilX_48SCo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/11ilX_48SCo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/11ilX_48SCo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/11ilX_48SCo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/11ilX_48SCo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T03:00:33.000Z",
+      "url": "https://www.youtube.com/watch?v=11ilX_48SCo",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-h-EY6-Sd4JA",
       "source": {
@@ -2889,126 +3009,6 @@
       "fetchedAt": "2026-12-10T19:21:39.604Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-10T19:21:39.604Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-z784zh5ZZfM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "z784zh5ZZfM",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "BABY ANGEL💜👸 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "BABY ANGEL💜👸\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/z784zh5ZZfM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/z784zh5ZZfM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/z784zh5ZZfM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/z784zh5ZZfM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/z784zh5ZZfM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/z784zh5ZZfM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-24T08:00:13.000Z",
-      "url": "https://www.youtube.com/watch?v=z784zh5ZZfM",
-      "fetchedAt": "2026-12-24T18:27:33.755Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-BiWpVljSsL0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "BiWpVljSsL0",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "Look like an Angel? #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "Look like an Angel?\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/BiWpVljSsL0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/BiWpVljSsL0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/BiWpVljSsL0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/BiWpVljSsL0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/BiWpVljSsL0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/BiWpVljSsL0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-24T07:00:06.000Z",
-      "url": "https://www.youtube.com/watch?v=BiWpVljSsL0",
-      "fetchedAt": "2026-12-24T18:27:33.755Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {

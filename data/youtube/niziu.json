@@ -4,8 +4,128 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-24T18:27:33.755Z",
+  "fetchedAt": "2026-12-25T05:07:07.276Z",
   "items": [
+    {
+      "id": "yt-X4BMXJa41D4",
+      "source": {
+        "platform": "youtube",
+        "videoId": "X4BMXJa41D4",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "ねぇ、行かないで クリスマス🥺♥️#MAKO #RIMA#NiziU #NiziU_JollyJolly#HappyHolidays_fromNiziU",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/X4BMXJa41D4/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/X4BMXJa41D4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/X4BMXJa41D4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/X4BMXJa41D4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/X4BMXJa41D4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/X4BMXJa41D4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T05:00:39.000Z",
+      "url": "https://www.youtube.com/watch?v=X4BMXJa41D4",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-ZLLsvkBnXm8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ZLLsvkBnXm8",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "ねぇ、行かないで クリスマス🥺♥️#MAYA #MIIHI#NiziU #NiziU_JollyJolly#HappyHolidays_fromNiziU",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ZLLsvkBnXm8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ZLLsvkBnXm8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ZLLsvkBnXm8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ZLLsvkBnXm8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ZLLsvkBnXm8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ZLLsvkBnXm8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T03:05:28.000Z",
+      "url": "https://www.youtube.com/watch?v=ZLLsvkBnXm8",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-iOzi8brK0rI",
       "source": {
@@ -2222,9 +2342,9 @@
       ],
       "publishedAt": "2026-12-09T11:14:25.000Z",
       "url": "https://www.youtube.com/watch?v=YvkDwLX-bv0",
-      "fetchedAt": "2026-12-10T02:37:53.878Z",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2882,126 +3002,6 @@
       ],
       "publishedAt": "2026-12-05T12:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=Zoohnx6Mw8M",
-      "fetchedAt": "2026-12-21T04:41:21.344Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T04:41:21.344Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-UhtBVg-VqN4",
-      "source": {
-        "platform": "youtube",
-        "videoId": "UhtBVg-VqN4",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "All I want is you#RIMA #NINA #NiziU #WithU#Who_U_NiziU_Fes",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/UhtBVg-VqN4/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/UhtBVg-VqN4/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/UhtBVg-VqN4/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/UhtBVg-VqN4/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/UhtBVg-VqN4/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/UhtBVg-VqN4/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-05T11:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=UhtBVg-VqN4",
-      "fetchedAt": "2026-12-21T04:41:21.344Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T04:41:21.344Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-YHSADWfMagQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "YHSADWfMagQ",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "“Jolly Jolly”with #NEXZ #YUKI さん🎄😉@NEXZ_official #MAKO #NiziU #NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/YHSADWfMagQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/YHSADWfMagQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/YHSADWfMagQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/YHSADWfMagQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/YHSADWfMagQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/YHSADWfMagQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-05T09:00:20.000Z",
-      "url": "https://www.youtube.com/watch?v=YHSADWfMagQ",
       "fetchedAt": "2026-12-21T04:41:21.344Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-21T04:41:21.344Z",

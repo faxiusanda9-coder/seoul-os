@@ -4,8 +4,134 @@
   "uploadsPlaylistId": "UUSskmnvIhEy3nSZxxVKTeIg",
   "artistId": "girlset",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-24T18:27:33.755Z",
+  "fetchedAt": "2026-12-25T05:07:07.276Z",
   "items": [
+    {
+      "id": "yt-c2v9HEWBOH8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "c2v9HEWBOH8",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "come christmas tree + decoration shopping with us 🎄 watch now on youtube #GIRLSET",
+      "description": "Listen to “young & dumb”: https://girlset.lnk.to/YoungAndDumb\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.co",
+      "thumbnail": "https://i.ytimg.com/vi/c2v9HEWBOH8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/c2v9HEWBOH8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/c2v9HEWBOH8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/c2v9HEWBOH8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/c2v9HEWBOH8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/c2v9HEWBOH8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-25T02:04:06.000Z",
+      "url": "https://www.youtube.com/watch?v=c2v9HEWBOH8",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-RBFK559FhFY",
+      "source": {
+        "platform": "youtube",
+        "videoId": "RBFK559FhFY",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "Christmas Tree + Decoration Shopping | GIRLSET’s 2026 Christmas",
+      "description": "Christmas Tree + Decoration Shopping | GIRLSET’s 2026 Christmas\n\nListen to \"young & dumb\" on Spotify: https://girlset.lnk.to/younganddumb/spotify\n\nGIRLSET Official Website: https://girlset.com\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://",
+      "thumbnail": "https://i.ytimg.com/vi/RBFK559FhFY/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/RBFK559FhFY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/RBFK559FhFY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/RBFK559FhFY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/RBFK559FhFY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/RBFK559FhFY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/RBFK559FhFY/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-25T01:59:51.000Z",
+      "url": "https://www.youtube.com/watch?v=RBFK559FhFY",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-2VuvAeRDMH8",
       "source": {
@@ -361,9 +487,9 @@
       ],
       "publishedAt": "2026-12-09T17:14:27.000Z",
       "url": "https://www.youtube.com/watch?v=-sT5nSO5-_0",
-      "fetchedAt": "2026-12-10T02:37:53.878Z",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1551,9 +1677,9 @@
       ],
       "publishedAt": "2026-11-09T05:05:31.000Z",
       "url": "https://www.youtube.com/watch?v=xMv28EDDRr4",
-      "fetchedAt": "2026-12-10T02:37:53.878Z",
+      "fetchedAt": "2026-12-25T05:07:07.276Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-10T02:37:53.878Z",
+      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2955,126 +3081,6 @@
       "fetchedAt": "2026-12-12T14:05:59.349Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-12T14:05:59.349Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-hq_TrJSqqek",
-      "source": {
-        "platform": "youtube",
-        "videoId": "hq_TrJSqqek",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "been feeling like the one @kyliecantrall #GIRLSET #KylieCantrall #GlownUp",
-      "description": "Listen to “Glown Up”: http://GIRLSET.lnk.to/GlownUp\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.com/@GIRLSET",
-      "thumbnail": "https://i.ytimg.com/vi/hq_TrJSqqek/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/hq_TrJSqqek/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/hq_TrJSqqek/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/hq_TrJSqqek/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/hq_TrJSqqek/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/hq_TrJSqqek/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-27T16:12:12.000Z",
-      "url": "https://www.youtube.com/watch?v=hq_TrJSqqek",
-      "fetchedAt": "2026-12-12T14:05:59.349Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-X4n9MYKmmRA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "X4n9MYKmmRA",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "that’s too bad 😛 #GIRLSET #Savanna #Lexi",
-      "description": "GIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.com/@GIRLSET\nGIRLSET Official Facebook: https://www.facebook.com/",
-      "thumbnail": "https://i.ytimg.com/vi/X4n9MYKmmRA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/X4n9MYKmmRA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/X4n9MYKmmRA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/X4n9MYKmmRA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/X4n9MYKmmRA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/X4n9MYKmmRA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-24T03:40:59.000Z",
-      "url": "https://www.youtube.com/watch?v=X4n9MYKmmRA",
-      "fetchedAt": "2026-12-23T18:48:50.723Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
       "type": "other",
       "category": "other",
       "classification": {
