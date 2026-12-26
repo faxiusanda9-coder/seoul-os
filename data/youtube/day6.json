@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-25T18:29:24.190Z",
+  "fetchedAt": "2026-12-26T05:05:15.829Z",
   "items": [
+    {
+      "id": "yt-94s08nZu_VM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "94s08nZu_VM",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "[데식이들] 원필 x AAA 2026 비하인드",
+      "description": "[데식이들] 원필 x AAA 2026 비하인드\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6Official\nDAY6 FANS A",
+      "thumbnail": "https://i.ytimg.com/vi/94s08nZu_VM/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/94s08nZu_VM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/94s08nZu_VM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/94s08nZu_VM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/94s08nZu_VM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/94s08nZu_VM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/94s08nZu_VM/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-26T03:00:11.000Z",
+      "url": "https://www.youtube.com/watch?v=94s08nZu_VM",
+      "fetchedAt": "2026-12-26T05:05:15.829Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-26T05:05:15.829Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-8L6dS-kEdNM",
       "source": {
@@ -2019,9 +2086,9 @@
       ],
       "publishedAt": "2026-10-25T13:30:14.000Z",
       "url": "https://www.youtube.com/watch?v=0nvRMDJ2wfo",
-      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "fetchedAt": "2026-12-26T05:05:15.829Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "lastValidatedAt": "2026-12-26T05:05:15.829Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2985,66 +3052,6 @@
       ],
       "publishedAt": "2026-10-01T10:00:07.000Z",
       "url": "https://www.youtube.com/watch?v=QUWoT4v0L6o",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-kSIRXDOddqE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "kSIRXDOddqE",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[LIVE] whatever｜Young K Solo Tour ＜YOUNGEST＞",
-      "description": "[LIVE] whatever｜Young K Solo Tour ＜YOUNGEST＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6O",
-      "thumbnail": "https://i.ytimg.com/vi/kSIRXDOddqE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/kSIRXDOddqE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/kSIRXDOddqE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/kSIRXDOddqE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/kSIRXDOddqE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/kSIRXDOddqE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-01T10:00:04.000Z",
-      "url": "https://www.youtube.com/watch?v=kSIRXDOddqE",
       "fetchedAt": "2026-12-14T13:06:57.799Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-14T13:06:57.799Z",

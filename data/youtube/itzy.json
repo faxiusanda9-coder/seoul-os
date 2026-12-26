@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-25T18:29:24.190Z",
+  "fetchedAt": "2026-12-26T05:05:15.829Z",
   "items": [
+    {
+      "id": "yt-FQN5TUg7eZk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "FQN5TUg7eZk",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "Dancing ☃️⛄️ #ITZY #RYUJIN #YUNA #류진 #유나",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/FQN5TUg7eZk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/FQN5TUg7eZk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/FQN5TUg7eZk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/FQN5TUg7eZk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/FQN5TUg7eZk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/FQN5TUg7eZk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-26T04:29:02.000Z",
+      "url": "https://www.youtube.com/watch?v=FQN5TUg7eZk",
+      "fetchedAt": "2026-12-26T05:05:15.829Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-26T05:05:15.829Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt--VhYMDzn9zg",
       "source": {
@@ -795,9 +855,9 @@
       ],
       "publishedAt": "2026-12-10T10:00:27.000Z",
       "url": "https://www.youtube.com/watch?v=SuzFD0p_AoE",
-      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "fetchedAt": "2026-12-26T05:05:15.829Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "lastValidatedAt": "2026-12-26T05:05:15.829Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -855,9 +915,9 @@
       ],
       "publishedAt": "2026-12-10T06:00:35.000Z",
       "url": "https://www.youtube.com/watch?v=9K421XwFpHU",
-      "fetchedAt": "2026-12-10T19:21:39.604Z",
+      "fetchedAt": "2026-12-26T05:05:15.829Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-10T19:21:39.604Z",
+      "lastValidatedAt": "2026-12-26T05:05:15.829Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3011,66 +3071,6 @@
       ],
       "publishedAt": "2026-11-21T10:00:15.000Z",
       "url": "https://www.youtube.com/watch?v=WtFEEBWjeNs",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-UbLhjKciZhA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "UbLhjKciZhA",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "령수종 령자님 복복복🫳💗 #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #Chaeryeong_MoonlitClub #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/UbLhjKciZhA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/UbLhjKciZhA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/UbLhjKciZhA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/UbLhjKciZhA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/UbLhjKciZhA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/UbLhjKciZhA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-21T05:00:17.000Z",
-      "url": "https://www.youtube.com/watch?v=UbLhjKciZhA",
       "fetchedAt": "2026-12-21T20:54:57.280Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-21T20:54:57.280Z",
