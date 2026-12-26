@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-26T05:05:15.829Z",
+  "fetchedAt": "2026-12-26T17:29:06.158Z",
   "items": [
+    {
+      "id": "yt-DYGUz4WPwnA",
+      "source": {
+        "platform": "youtube",
+        "videoId": "DYGUz4WPwnA",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "All I Want for Christmas Is You ♡",
+      "description": "#KickFlip #킥플립\n#Juwang #Minje",
+      "thumbnail": "https://i.ytimg.com/vi/DYGUz4WPwnA/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/DYGUz4WPwnA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/DYGUz4WPwnA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/DYGUz4WPwnA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/DYGUz4WPwnA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/DYGUz4WPwnA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-26T09:00:16.000Z",
+      "url": "https://www.youtube.com/watch?v=DYGUz4WPwnA",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-Srq_UMVyvlY",
       "source": {
@@ -2113,9 +2173,9 @@
       ],
       "publishedAt": "2026-12-11T11:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=mHmcoYyta0w",
-      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2173,9 +2233,9 @@
       ],
       "publishedAt": "2026-12-11T10:00:31.000Z",
       "url": "https://www.youtube.com/watch?v=FFBC8mgt_Eo",
-      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2958,66 +3018,6 @@
       "fetchedAt": "2026-12-21T04:41:21.344Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-21T04:41:21.344Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-dlXzHBPQf28",
-      "source": {
-        "platform": "youtube",
-        "videoId": "dlXzHBPQf28",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "계주왕은 위플립꺼😘",
-      "description": "#KickFlip #킥플립\n#Kyehoon #Juwang",
-      "thumbnail": "https://i.ytimg.com/vi/dlXzHBPQf28/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/dlXzHBPQf28/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T12:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=dlXzHBPQf28",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "other",
       "classification": {

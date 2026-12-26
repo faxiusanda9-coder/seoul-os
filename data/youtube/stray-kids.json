@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-26T05:05:15.829Z",
+  "fetchedAt": "2026-12-26T17:29:06.158Z",
   "items": [
+    {
+      "id": "yt-3pacgbHPLuI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "3pacgbHPLuI",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "Seungmin SONG by 2 S#3 - 일종의 고백",
+      "description": "승민(Seungmin) - 일종의 고백 (이영훈 Cover) | [SONG by 2(송 바이 2)] S#3 \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: http://Stray-",
+      "thumbnail": "https://i.ytimg.com/vi/3pacgbHPLuI/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/3pacgbHPLuI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/3pacgbHPLuI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/3pacgbHPLuI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/3pacgbHPLuI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/3pacgbHPLuI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/3pacgbHPLuI/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-26T10:59:57.000Z",
+      "url": "https://www.youtube.com/watch?v=3pacgbHPLuI",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-SnEK43vcfQs",
       "source": {
@@ -2118,9 +2184,9 @@
       ],
       "publishedAt": "2026-12-11T13:30:07.000Z",
       "url": "https://www.youtube.com/watch?v=ECe3jqOkbPo",
-      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2179,9 +2245,9 @@
       ],
       "publishedAt": "2026-12-11T11:00:32.000Z",
       "url": "https://www.youtube.com/watch?v=RvKLMaW1JcA",
-      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2360,9 +2426,9 @@
       ],
       "publishedAt": "2026-12-08T12:00:56.000Z",
       "url": "https://www.youtube.com/watch?v=tFXToIDslY8",
-      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2967,67 +3033,6 @@
       "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-cWvjLjC_F1A",
-      "source": {
-        "platform": "youtube",
-        "videoId": "cWvjLjC_F1A",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #YouMakeStrayKidsStay",
-      "description": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #youmakestraykidsstay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Str",
-      "thumbnail": "https://i.ytimg.com/vi/cWvjLjC_F1A/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/cWvjLjC_F1A/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-03T11:30:54.000Z",
-      "url": "https://www.youtube.com/watch?v=cWvjLjC_F1A",
-      "fetchedAt": "2026-12-19T04:27:06.770Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T04:27:06.770Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",

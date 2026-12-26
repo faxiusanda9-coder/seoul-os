@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-26T05:05:15.829Z",
+  "fetchedAt": "2026-12-26T17:29:06.158Z",
   "items": [
+    {
+      "id": "yt-d5I5p48vtUs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "d5I5p48vtUs",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "マコの特技は韓国語･中国語･ダジャレ📝마코의 특기는 한국어, 중국어, 말장난📝Mako的特长是韩语、中文和说双关语📝#MAKO#NiziU #ニジュー #니쥬 #WithU",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/d5I5p48vtUs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/d5I5p48vtUs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/d5I5p48vtUs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/d5I5p48vtUs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/d5I5p48vtUs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/d5I5p48vtUs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-26T12:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=d5I5p48vtUs",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-07hRdm_WN90",
       "source": {
@@ -2588,9 +2648,9 @@
       ],
       "publishedAt": "2026-12-11T11:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=fRZSy3_1_iE",
-      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "music-video",
       "category": "behind",
       "subcategory": "making",
@@ -2649,9 +2709,9 @@
       ],
       "publishedAt": "2026-12-11T09:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=TEzGS6mg1Kg",
-      "fetchedAt": "2026-12-11T14:11:44.441Z",
+      "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-11T14:11:44.441Z",
+      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2952,66 +3012,6 @@
       "fetchedAt": "2026-12-23T05:18:15.446Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-9mFE9lEWxr8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "9mFE9lEWxr8",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "Low Low Low#RIMA #NINA#NiziU #WithU#Who_U_NiziU_Fes",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/9mFE9lEWxr8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/9mFE9lEWxr8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-06T12:00:00.000Z",
-      "url": "https://www.youtube.com/watch?v=9mFE9lEWxr8",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {
