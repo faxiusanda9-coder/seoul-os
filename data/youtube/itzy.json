@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-26T17:29:06.158Z",
+  "fetchedAt": "2026-12-27T17:52:59.985Z",
   "items": [
+    {
+      "id": "yt-ToDtSuYZQzo",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ToDtSuYZQzo",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "Be my baby🦊💗 #ITZY #CHAERYEONG #채령 #Bemybaby",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ToDtSuYZQzo/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ToDtSuYZQzo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ToDtSuYZQzo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ToDtSuYZQzo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ToDtSuYZQzo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ToDtSuYZQzo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-27T11:49:42.000Z",
+      "url": "https://www.youtube.com/watch?v=ToDtSuYZQzo",
+      "fetchedAt": "2026-12-27T17:52:59.985Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-27T17:52:59.985Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-Ve3s84e3YwM",
       "source": {
@@ -1909,9 +1969,9 @@
       ],
       "publishedAt": "2026-11-26T10:00:00.000Z",
       "url": "https://www.youtube.com/watch?v=0o6xmNwixcY",
-      "fetchedAt": "2026-12-12T14:05:59.349Z",
+      "fetchedAt": "2026-12-27T17:52:59.985Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
+      "lastValidatedAt": "2026-12-27T17:52:59.985Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -1970,9 +2030,9 @@
       ],
       "publishedAt": "2026-11-26T09:00:10.000Z",
       "url": "https://www.youtube.com/watch?v=kvB2qsGAaKc",
-      "fetchedAt": "2026-12-12T14:05:59.349Z",
+      "fetchedAt": "2026-12-27T17:52:59.985Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-12T14:05:59.349Z",
+      "lastValidatedAt": "2026-12-27T17:52:59.985Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3014,66 +3074,6 @@
       "fetchedAt": "2026-12-22T18:55:48.738Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-22T18:55:48.738Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-AufBtQt3vLk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "AufBtQt3vLk",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "#씬롱 님과의 #LovesickChallenge Talk to me 🏎️ #ITZY #CHAERYEONG #채령 #ALPHADRIVEONE #XINLONG #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/AufBtQt3vLk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/AufBtQt3vLk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/AufBtQt3vLk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/AufBtQt3vLk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/AufBtQt3vLk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/AufBtQt3vLk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-21T12:30:37.000Z",
-      "url": "https://www.youtube.com/watch?v=AufBtQt3vLk",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
       "type": "other",
       "category": "other",
       "classification": {

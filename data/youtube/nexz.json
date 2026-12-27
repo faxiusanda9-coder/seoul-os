@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-26T17:29:06.158Z",
+  "fetchedAt": "2026-12-27T17:52:59.985Z",
   "items": [
+    {
+      "id": "yt-sqsid2ObSws",
+      "source": {
+        "platform": "youtube",
+        "videoId": "sqsid2ObSws",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "「雪の星 (Yuki no Hoshi)」  Short Film SEITA Ver. | #SEITA",
+      "description": "#NEXZ #SEITA\n#DoDoDo #NEXZ_DoDoDo\n#雪の星 #NEXZ_雪の星\n#NEXZ_YukinoHoshi\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/sqsid2ObSws/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/sqsid2ObSws/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/sqsid2ObSws/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/sqsid2ObSws/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/sqsid2ObSws/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/sqsid2ObSws/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-27T10:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=sqsid2ObSws",
+      "fetchedAt": "2026-12-27T17:52:59.985Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-27T17:52:59.985Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-5wVmqpbU_44",
       "source": {
@@ -2969,66 +3029,6 @@
       "fetchedAt": "2026-12-19T04:27:06.770Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-19T04:27:06.770Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Xy74Z4H3d-Y",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Xy74Z4H3d-Y",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "#NEXZArchive2026 | CHINEKE w/ Sean Lew | #NEXZ #HARU #SeanLew",
-      "description": "#NEXZ #HARU\n#SeanLew @SeanLew\n#NEXZArchive #넥스지아카이브\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/Xy74Z4H3d-Y/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Xy74Z4H3d-Y/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Xy74Z4H3d-Y/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Xy74Z4H3d-Y/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Xy74Z4H3d-Y/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Xy74Z4H3d-Y/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-02T13:33:08.000Z",
-      "url": "https://www.youtube.com/watch?v=Xy74Z4H3d-Y",
-      "fetchedAt": "2026-12-18T04:33:29.828Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T04:33:29.828Z",
       "type": "other",
       "category": "other",
       "classification": {

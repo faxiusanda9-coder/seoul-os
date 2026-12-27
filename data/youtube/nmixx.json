@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-26T17:29:06.158Z",
+  "fetchedAt": "2026-12-27T17:52:59.985Z",
   "items": [
+    {
+      "id": "yt-YL5A5aVhqpc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "YL5A5aVhqpc",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "수배라 #17 엔써가 함께해 줘야만 보낼 수 있는 해피배이데이",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/YL5A5aVhqpc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/YL5A5aVhqpc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/YL5A5aVhqpc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/YL5A5aVhqpc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/YL5A5aVhqpc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/YL5A5aVhqpc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-27T16:23:46.000Z",
+      "url": "https://www.youtube.com/watch?v=YL5A5aVhqpc",
+      "fetchedAt": "2026-12-27T17:52:59.985Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-27T17:52:59.985Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-KaUZrgtaj5o",
       "source": {
@@ -3025,72 +3085,6 @@
       "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-JxhdoBX3qNU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "JxhdoBX3qNU",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "수타면 시켰는데 엔믹스가 같이 왔어요🥢 | NMIXX 하이디라오 방문기",
-      "description": "수타면 시켰는데 엔믹스가 같이 왔어요🥢 | NMIXX 하이디라오 방문기\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_official/ \nNMI",
-      "thumbnail": "https://i.ytimg.com/vi/JxhdoBX3qNU/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/JxhdoBX3qNU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/JxhdoBX3qNU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/JxhdoBX3qNU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/JxhdoBX3qNU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/JxhdoBX3qNU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/JxhdoBX3qNU/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-11-13T09:00:37.000Z",
-      "url": "https://www.youtube.com/watch?v=JxhdoBX3qNU",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
       "type": "other",
       "category": "other",
       "classification": {
