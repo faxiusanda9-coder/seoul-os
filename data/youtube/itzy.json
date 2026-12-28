@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-27T17:52:59.985Z",
+  "fetchedAt": "2026-12-28T05:21:11.856Z",
   "items": [
+    {
+      "id": "yt-c4fkX-laAZU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "c4fkX-laAZU",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "ITZY 3RD WORLD TOUR 'TUNNEL VISION' in SEOUL DVD & BLU-RAY PREVIEW",
+      "description": "ITZY 3RD WORLD TOUR 'TUNNEL VISION' in SEOUL DVD & BLU-RAY PREVIEW\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ h",
+      "thumbnail": "https://i.ytimg.com/vi/c4fkX-laAZU/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/c4fkX-laAZU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/c4fkX-laAZU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/c4fkX-laAZU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/c4fkX-laAZU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/c4fkX-laAZU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/c4fkX-laAZU/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-28T04:29:51.000Z",
+      "url": "https://www.youtube.com/watch?v=c4fkX-laAZU",
+      "fetchedAt": "2026-12-28T05:21:11.856Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T05:21:11.856Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-ToDtSuYZQzo",
       "source": {
@@ -3011,66 +3077,6 @@
       ],
       "publishedAt": "2026-11-22T05:00:28.000Z",
       "url": "https://www.youtube.com/watch?v=H95SQqf3IaA",
-      "fetchedAt": "2026-12-22T18:55:48.738Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-22T18:55:48.738Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-B8pRd5xZEPI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "B8pRd5xZEPI",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "🅨🅞🅤 💚 #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/B8pRd5xZEPI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/B8pRd5xZEPI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/B8pRd5xZEPI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/B8pRd5xZEPI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/B8pRd5xZEPI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/B8pRd5xZEPI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-22T03:00:22.000Z",
-      "url": "https://www.youtube.com/watch?v=B8pRd5xZEPI",
       "fetchedAt": "2026-12-22T18:55:48.738Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-22T18:55:48.738Z",
