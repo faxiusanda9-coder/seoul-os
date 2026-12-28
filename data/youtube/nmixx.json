@@ -4,8 +4,195 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-27T17:52:59.985Z",
+  "fetchedAt": "2026-12-28T22:08:10.205Z",
   "items": [
+    {
+      "id": "yt-iDKXjlii-8U",
+      "source": {
+        "platform": "youtube",
+        "videoId": "iDKXjlii-8U",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "ᴮᵒᵒᵐ ᶜˡᵃᵖ 🐣 ୭ ˚.⁺⊹ .ᐟֶָ#NMIXX #배이 #첫마주침봐_배이의_벌스데이 #BAEst_Of_Me",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/iDKXjlii-8U/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/iDKXjlii-8U/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/iDKXjlii-8U/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/iDKXjlii-8U/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/iDKXjlii-8U/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/iDKXjlii-8U/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T14:30:13.000Z",
+      "url": "https://www.youtube.com/watch?v=iDKXjlii-8U",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-7_g4ndJOVuU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "7_g4ndJOVuU",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "[🐥] HAPPY BAE DAY",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/7_g4ndJOVuU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/7_g4ndJOVuU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/7_g4ndJOVuU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/7_g4ndJOVuU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/7_g4ndJOVuU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/7_g4ndJOVuU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T10:52:32.000Z",
+      "url": "https://www.youtube.com/watch?v=7_g4ndJOVuU",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-mrVxkhrmkyg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "mrVxkhrmkyg",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "NMIXX 2026 하드털이 비하인드 #1 | 웨이취안 드래곤스 시구&2026 TIMA | Day MIXX",
+      "description": "NMIXX 2026 하드털이 비하인드 #1 | 웨이취안 드래곤스 시구& 2026 TIMA | Day MIXX\n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial \nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/",
+      "thumbnail": "https://i.ytimg.com/vi/mrVxkhrmkyg/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/mrVxkhrmkyg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/mrVxkhrmkyg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/mrVxkhrmkyg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/mrVxkhrmkyg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/mrVxkhrmkyg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/mrVxkhrmkyg/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-28T09:00:06.000Z",
+      "url": "https://www.youtube.com/watch?v=mrVxkhrmkyg",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-YL5A5aVhqpc",
       "source": {
@@ -2454,9 +2641,9 @@
       ],
       "publishedAt": "2026-11-27T09:00:38.000Z",
       "url": "https://www.youtube.com/watch?v=eEhPJafbXqw",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2905,186 +3092,6 @@
       "fetchedAt": "2026-12-17T05:06:46.202Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-17T05:06:46.202Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-rBJkaUoTT1k",
-      "source": {
-        "platform": "youtube",
-        "videoId": "rBJkaUoTT1k",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "너 책임ℎ𝑎𝑝𝑝𝑦하는 거 도덕적ℎ𝑒𝑦라고 생각해 #NMIXX #엔믹스 #릴리 #LILY",
-      "description": "너 책임ℎ𝑎𝑝𝑝𝑦하는 거 도덕적ℎ𝑒𝑦라고 생각해 #NMIXX #엔믹스 #릴리 #LILY \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_",
-      "thumbnail": "https://i.ytimg.com/vi/rBJkaUoTT1k/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/rBJkaUoTT1k/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/rBJkaUoTT1k/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/rBJkaUoTT1k/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/rBJkaUoTT1k/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/rBJkaUoTT1k/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-16T11:00:22.000Z",
-      "url": "https://www.youtube.com/watch?v=rBJkaUoTT1k",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-Ifjygocx-S4",
-      "source": {
-        "platform": "youtube",
-        "videoId": "Ifjygocx-S4",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "올해가 가기 전 돌아온 차개듀",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/Ifjygocx-S4/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/Ifjygocx-S4/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/Ifjygocx-S4/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/Ifjygocx-S4/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/Ifjygocx-S4/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/Ifjygocx-S4/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-15T09:01:02.000Z",
-      "url": "https://www.youtube.com/watch?v=Ifjygocx-S4",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-S0rbwhCQUZ0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "S0rbwhCQUZ0",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "˚.✦🐶 ⵢ₊˚. #NMIXX #엔믹스 #지우 #JIWOO",
-      "description": "˚.✦🐶 ⵢ₊˚. #NMIXX #엔믹스 #지우 #JIWOO \n\nNMIXX Official YouTube ▶ https://www.youtube.com/c/NMIXXOfficial\nNMIXX Official X ▶ https://x.com/NMIXX_official\nNMIXX Official X(Members) ▶ https://x.com/WE_NMIXX\nNMIXX Official Instagram ▶ https://www.instagram.com/nmixx_official/\nNMIXX Offic",
-      "thumbnail": "https://i.ytimg.com/vi/S0rbwhCQUZ0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/S0rbwhCQUZ0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/S0rbwhCQUZ0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/S0rbwhCQUZ0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/S0rbwhCQUZ0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/S0rbwhCQUZ0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-13T11:00:15.000Z",
-      "url": "https://www.youtube.com/watch?v=S0rbwhCQUZ0",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,248 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-27T17:52:59.985Z",
+  "fetchedAt": "2026-12-28T22:08:10.205Z",
   "items": [
+    {
+      "id": "yt-1sZSzY7zbXg",
+      "source": {
+        "platform": "youtube",
+        "videoId": "1sZSzY7zbXg",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "나랑 놀 사람",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/1sZSzY7zbXg/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/1sZSzY7zbXg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/1sZSzY7zbXg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/1sZSzY7zbXg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/1sZSzY7zbXg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/1sZSzY7zbXg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T10:30:06.000Z",
+      "url": "https://www.youtube.com/watch?v=1sZSzY7zbXg",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-r7BLKu1wCSM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "r7BLKu1wCSM",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "Let’s go!",
+      "description": "#KickFlip #킥플립\n#동화 #Donghwa",
+      "thumbnail": "https://i.ytimg.com/vi/r7BLKu1wCSM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/r7BLKu1wCSM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/r7BLKu1wCSM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/r7BLKu1wCSM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/r7BLKu1wCSM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/r7BLKu1wCSM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T10:00:33.000Z",
+      "url": "https://www.youtube.com/watch?v=r7BLKu1wCSM",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-fNfJoljrwBk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "fNfJoljrwBk",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "ᴅᴏ ʏᴏᴜ ʟᴏᴠᴇ ᴍᴇ?",
+      "description": "#KickFlip #킥플립\n#Minje #Keiju",
+      "thumbnail": "https://i.ytimg.com/vi/fNfJoljrwBk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/fNfJoljrwBk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/fNfJoljrwBk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/fNfJoljrwBk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/fNfJoljrwBk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/fNfJoljrwBk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T09:00:06.000Z",
+      "url": "https://www.youtube.com/watch?v=fNfJoljrwBk",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-LbPlETIN7N8",
+      "source": {
+        "platform": "youtube",
+        "videoId": "LbPlETIN7N8",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "Merry Christmas with KickFlip 🔔🎅",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/LbPlETIN7N8/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/LbPlETIN7N8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/LbPlETIN7N8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/LbPlETIN7N8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/LbPlETIN7N8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/LbPlETIN7N8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T08:00:13.000Z",
+      "url": "https://www.youtube.com/watch?v=LbPlETIN7N8",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-92mav_e7ym8",
       "source": {
@@ -2047,9 +2287,9 @@
       ],
       "publishedAt": "2026-12-12T14:30:22.000Z",
       "url": "https://www.youtube.com/watch?v=DyIOzigrAeA",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2776,248 +3016,6 @@
       "fetchedAt": "2026-12-23T05:18:15.446Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-2CjG50CEJ6k",
-      "source": {
-        "platform": "youtube",
-        "videoId": "2CjG50CEJ6k",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "KickFlip(킥플립) “Kick Off The Wall (Twilight Glitch Remix)” @2026 AAA Dance Practice",
-      "description": "#KickFlip #킥플립\n#KickOffTheWall",
-      "thumbnail": "https://i.ytimg.com/vi/2CjG50CEJ6k/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/2CjG50CEJ6k/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-07T09:00:03.000Z",
-      "url": "https://www.youtube.com/watch?v=2CjG50CEJ6k",
-      "fetchedAt": "2026-12-18T17:29:57.310Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T17:29:57.310Z",
-      "type": "performance",
-      "category": "music",
-      "subcategory": "performance-video",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.91,
-        "ruleId": "music-performance"
-      }
-    },
-    {
-      "id": "yt-EbOFduBMM90",
-      "source": {
-        "platform": "youtube",
-        "videoId": "EbOFduBMM90",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "AAA 2026 🏆🌙✨",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/EbOFduBMM90/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/EbOFduBMM90/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/EbOFduBMM90/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/EbOFduBMM90/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/EbOFduBMM90/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/EbOFduBMM90/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-06T12:30:01.000Z",
-      "url": "https://www.youtube.com/watch?v=EbOFduBMM90",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-P9u4bVt9Mi4",
-      "source": {
-        "platform": "youtube",
-        "videoId": "P9u4bVt9Mi4",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "상 받으러 올라가서 상 주는 아이돌 실존 | 2026 KGMA Behind | B-roll",
-      "description": "#KickFlip #킥플립 #2026KGMA",
-      "thumbnail": "https://i.ytimg.com/vi/P9u4bVt9Mi4/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/P9u4bVt9Mi4/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/P9u4bVt9Mi4/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/P9u4bVt9Mi4/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/P9u4bVt9Mi4/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/P9u4bVt9Mi4/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-06T11:00:13.000Z",
-      "url": "https://www.youtube.com/watch?v=P9u4bVt9Mi4",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
-      }
-    },
-    {
-      "id": "yt-TuQgfCU-yI0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "TuQgfCU-yI0",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "Iconic한 순간을 선물해 주셔서 감사합니다 🏆✨",
-      "description": "#KickFlip #킥플립",
-      "thumbnail": "https://i.ytimg.com/vi/TuQgfCU-yI0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/TuQgfCU-yI0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/TuQgfCU-yI0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/TuQgfCU-yI0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/TuQgfCU-yI0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/TuQgfCU-yI0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-05T13:30:12.000Z",
-      "url": "https://www.youtube.com/watch?v=TuQgfCU-yI0",
-      "fetchedAt": "2026-12-21T04:41:21.344Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T04:41:21.344Z",
       "type": "other",
       "category": "other",
       "classification": {

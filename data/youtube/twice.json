@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-27T17:52:59.985Z",
+  "fetchedAt": "2026-12-28T22:08:10.205Z",
   "items": [
+    {
+      "id": "yt-g7gH6MhEDjQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "g7gH6MhEDjQ",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "하얀 눈이 내려☃️🩵🩷 #TWICE #트와이스#NAYEON #나연 #MOMO #모모",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/g7gH6MhEDjQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/g7gH6MhEDjQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/g7gH6MhEDjQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/g7gH6MhEDjQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/g7gH6MhEDjQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/g7gH6MhEDjQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T09:00:26.000Z",
+      "url": "https://www.youtube.com/watch?v=g7gH6MhEDjQ",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-iJFoNDxSeHA",
       "source": {
@@ -483,9 +543,9 @@
       ],
       "publishedAt": "2026-12-12T14:30:29.000Z",
       "url": "https://www.youtube.com/watch?v=PeDt6zFRGVk",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2106,9 +2166,9 @@
       ],
       "publishedAt": "2026-11-28T06:00:30.000Z",
       "url": "https://www.youtube.com/watch?v=MF54zGKLkdo",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2166,9 +2226,9 @@
       ],
       "publishedAt": "2026-11-28T05:00:31.000Z",
       "url": "https://www.youtube.com/watch?v=VUE6TecrscU",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "performance",
       "category": "other",
       "classification": {
@@ -2226,9 +2286,9 @@
       ],
       "publishedAt": "2026-11-28T04:00:07.000Z",
       "url": "https://www.youtube.com/watch?v=XdUPSYwed4w",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2286,9 +2346,9 @@
       ],
       "publishedAt": "2026-11-28T03:00:20.000Z",
       "url": "https://www.youtube.com/watch?v=GDeLJP4e-UI",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2346,9 +2406,9 @@
       ],
       "publishedAt": "2026-11-27T12:00:39.000Z",
       "url": "https://www.youtube.com/watch?v=FJYniENKZvY",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2406,9 +2466,9 @@
       ],
       "publishedAt": "2026-11-27T09:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=CLQ8pHtsp6M",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2946,66 +3006,6 @@
       ],
       "publishedAt": "2026-11-25T07:02:06.000Z",
       "url": "https://www.youtube.com/watch?v=LiQ0jW4EC5k",
-      "fetchedAt": "2026-12-26T05:05:15.829Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T05:05:15.829Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-KMxyZyBwehw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "KMxyZyBwehw",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "With BABY ANGEL #WONHEE 👼🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #ILLIT",
-      "description": "With BABY ANGEL #WONHEE 👼🪽\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL #ILLIT",
-      "thumbnail": "https://i.ytimg.com/vi/KMxyZyBwehw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/KMxyZyBwehw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/KMxyZyBwehw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/KMxyZyBwehw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/KMxyZyBwehw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/KMxyZyBwehw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-25T06:00:11.000Z",
-      "url": "https://www.youtube.com/watch?v=KMxyZyBwehw",
       "fetchedAt": "2026-12-26T05:05:15.829Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-26T05:05:15.829Z",

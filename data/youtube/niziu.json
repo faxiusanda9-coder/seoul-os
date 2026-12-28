@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-27T17:52:59.985Z",
+  "fetchedAt": "2026-12-28T22:08:10.205Z",
   "items": [
+    {
+      "id": "yt-mnmLNHRc4zk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "mnmLNHRc4zk",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "u ready? #MAYUKA #NiziU#ANNASUI #ANNASUICOSMETICS#アナスイコスメティックス",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/mnmLNHRc4zk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/mnmLNHRc4zk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/mnmLNHRc4zk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/mnmLNHRc4zk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/mnmLNHRc4zk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/mnmLNHRc4zk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-28T13:00:22.000Z",
+      "url": "https://www.youtube.com/watch?v=mnmLNHRc4zk",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-d5I5p48vtUs",
       "source": {
@@ -2348,9 +2408,9 @@
       ],
       "publishedAt": "2026-12-12T15:26:19.000Z",
       "url": "https://www.youtube.com/watch?v=xFTW-IMUHm4",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2408,9 +2468,9 @@
       ],
       "publishedAt": "2026-12-12T15:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=_5sels_cAIo",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2468,9 +2528,9 @@
       ],
       "publishedAt": "2026-12-12T14:52:19.000Z",
       "url": "https://www.youtube.com/watch?v=84XXD6tnQNk",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2528,9 +2588,9 @@
       ],
       "publishedAt": "2026-12-12T14:52:09.000Z",
       "url": "https://www.youtube.com/watch?v=YslTxN2qTQM",
-      "fetchedAt": "2026-12-13T12:21:52.898Z",
+      "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-13T12:21:52.898Z",
+      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2949,66 +3009,6 @@
       ],
       "publishedAt": "2026-12-07T11:00:22.000Z",
       "url": "https://www.youtube.com/watch?v=byZLbbidFQc",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-8PDqZDKk5b0",
-      "source": {
-        "platform": "youtube",
-        "videoId": "8PDqZDKk5b0",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "\"Jolly Jolly\" Winter Outfit🧣#NiziU #ニジュー #니쥬 #WithU#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/8PDqZDKk5b0/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/8PDqZDKk5b0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-07T09:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=8PDqZDKk5b0",
       "fetchedAt": "2026-12-23T05:18:15.446Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-23T05:18:15.446Z",
