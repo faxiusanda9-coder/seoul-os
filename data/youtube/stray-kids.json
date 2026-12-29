@@ -4,8 +4,129 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-28T22:08:10.205Z",
+  "fetchedAt": "2026-12-29T06:25:47.510Z",
   "items": [
+    {
+      "id": "yt-5MigXpFAEyU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "5MigXpFAEyU",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "거북이 왈 토끼 왈 #StrayKids #스트레이키즈 #리노 #LeeKnow #아이엔 #I_N #YouMakeStrayKidsStay",
+      "description": "거북이 왈 토끼 왈 #StrayKids #스트레이키즈 #리노 #LeeKnow #아이엔 #I_N #YouMakeStrayKidsStay \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify",
+      "thumbnail": "https://i.ytimg.com/vi/5MigXpFAEyU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/5MigXpFAEyU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/5MigXpFAEyU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/5MigXpFAEyU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/5MigXpFAEyU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/5MigXpFAEyU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-29T06:00:37.000Z",
+      "url": "https://www.youtube.com/watch?v=5MigXpFAEyU",
+      "fetchedAt": "2026-12-29T06:25:47.510Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T06:25:47.510Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-aSYoEuWTqqc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "aSYoEuWTqqc",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "#한로로 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @hanroro6055",
+      "description": "#한로로 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @hanroro6055 \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: http://Stray-Kid",
+      "thumbnail": "https://i.ytimg.com/vi/aSYoEuWTqqc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/aSYoEuWTqqc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/aSYoEuWTqqc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/aSYoEuWTqqc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/aSYoEuWTqqc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/aSYoEuWTqqc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-29T04:00:13.000Z",
+      "url": "https://www.youtube.com/watch?v=aSYoEuWTqqc",
+      "fetchedAt": "2026-12-29T06:25:47.510Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T06:25:47.510Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt--Wg3bwAnhwE",
       "source": {
@@ -2926,127 +3047,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-LC0HiXPBf8c",
-      "source": {
-        "platform": "youtube",
-        "videoId": "LC0HiXPBf8c",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "#RUN_IT_HONGKONG Recap🏁 #StrayKids #스트레이키즈 #RUN_IT #YouMakeStrayKidsStay",
-      "description": "#RUN_IT_HONGKONG Recap🏁 #StrayKids #스트레이키즈 #RUN_IT #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps:",
-      "thumbnail": "https://i.ytimg.com/vi/LC0HiXPBf8c/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/LC0HiXPBf8c/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/LC0HiXPBf8c/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/LC0HiXPBf8c/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/LC0HiXPBf8c/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/LC0HiXPBf8c/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-07T11:59:32.000Z",
-      "url": "https://www.youtube.com/watch?v=LC0HiXPBf8c",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-1bFycSttG8M",
-      "source": {
-        "platform": "youtube",
-        "videoId": "1bFycSttG8M",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "[♥ Kids Room(하트키즈룸) Returns] Ep.01 HAN",
-      "description": "[♥ Kids Room(하트키즈룸) Returns] Ep.01 한(HAN)\n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nL",
-      "thumbnail": "https://i.ytimg.com/vi/1bFycSttG8M/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/1bFycSttG8M/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/1bFycSttG8M/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/1bFycSttG8M/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/1bFycSttG8M/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/1bFycSttG8M/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-07T11:00:03.000Z",
-      "url": "https://www.youtube.com/watch?v=1bFycSttG8M",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]
