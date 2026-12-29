@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-28T22:08:10.205Z",
+  "fetchedAt": "2026-12-29T19:44:07.480Z",
   "items": [
+    {
+      "id": "yt-GQM5BlTPjU0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "GQM5BlTPjU0",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "「雪の星 (Yuki no Hoshi)」 Short Film TOMOYA Ver. | #TOMOYA",
+      "description": "#NEXZ #TOMOYA\n#DoDoDo #NEXZ_DoDoDo\n#雪の星 #NEXZ_雪の星\n#NEXZ_YukinoHoshi\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/GQM5BlTPjU0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/GQM5BlTPjU0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/GQM5BlTPjU0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/GQM5BlTPjU0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/GQM5BlTPjU0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/GQM5BlTPjU0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-29T10:00:07.000Z",
+      "url": "https://www.youtube.com/watch?v=GQM5BlTPjU0",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt--oqVVgYLRgs",
       "source": {
@@ -1943,9 +2003,9 @@
       ],
       "publishedAt": "2026-12-14T09:00:18.000Z",
       "url": "https://www.youtube.com/watch?v=328jcch6-GY",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2974,67 +3034,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-V9eG59Pl9Dw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "V9eG59Pl9Dw",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "Hellmate Challenge 🎀 with #YUKI さん (#KO1KEYZ) | #YUKI",
-      "description": "#NEXZ #YUKI\n#Hellmate #NEXZ_Hellmate\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/V9eG59Pl9Dw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/V9eG59Pl9Dw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/V9eG59Pl9Dw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/V9eG59Pl9Dw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/V9eG59Pl9Dw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/V9eG59Pl9Dw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T08:30:15.000Z",
-      "url": "https://www.youtube.com/watch?v=V9eG59Pl9Dw",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

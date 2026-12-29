@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-28T22:08:10.205Z",
+  "fetchedAt": "2026-12-29T19:44:07.480Z",
   "items": [
+    {
+      "id": "yt-yB9sQZpsq0w",
+      "source": {
+        "platform": "youtube",
+        "videoId": "yB9sQZpsq0w",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "Young K Solo Tour ＜YOUNGEST＞ in TAIPEI Behind",
+      "description": "Young K Solo Tour ＜YOUNGEST＞ in TAIPEI Behind\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6",
+      "thumbnail": "https://i.ytimg.com/vi/yB9sQZpsq0w/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/yB9sQZpsq0w/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/yB9sQZpsq0w/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/yB9sQZpsq0w/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/yB9sQZpsq0w/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/yB9sQZpsq0w/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/yB9sQZpsq0w/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-29T09:00:07.000Z",
+      "url": "https://www.youtube.com/watch?v=yB9sQZpsq0w",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-94s08nZu_VM",
       "source": {
@@ -748,9 +815,9 @@
       ],
       "publishedAt": "2026-11-28T10:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=MkdI765Od-k",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "fan",
       "subcategory": "fan-content",
@@ -1540,9 +1607,9 @@
       ],
       "publishedAt": "2026-10-29T17:02:11.000Z",
       "url": "https://www.youtube.com/watch?v=gW0lpmd5N-c",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "fan",
       "subcategory": "fan-content",
@@ -1601,9 +1668,9 @@
       ],
       "publishedAt": "2026-10-29T09:00:13.000Z",
       "url": "https://www.youtube.com/watch?v=zIoF4uWNeI4",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2388,9 +2455,9 @@
       ],
       "publishedAt": "2026-10-14T09:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=MHEGF8qRy1o",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -2449,9 +2516,9 @@
       ],
       "publishedAt": "2026-10-14T03:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=uzNhTg7Wugw",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2509,9 +2576,9 @@
       ],
       "publishedAt": "2026-10-12T04:00:09.000Z",
       "url": "https://www.youtube.com/watch?v=4d5fhILeRMQ",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2569,9 +2636,9 @@
       ],
       "publishedAt": "2026-10-12T04:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=WmmNsDYaeZE",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2629,9 +2696,9 @@
       ],
       "publishedAt": "2026-10-12T04:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=BkPpRMInypM",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2689,9 +2756,9 @@
       ],
       "publishedAt": "2026-10-09T09:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=0nug-6yKCR8",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2750,9 +2817,9 @@
       ],
       "publishedAt": "2026-10-08T11:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=NULtQbxwmWA",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2811,9 +2878,9 @@
       ],
       "publishedAt": "2026-10-05T05:00:18.000Z",
       "url": "https://www.youtube.com/watch?v=nU_Ld_7wE14",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2871,9 +2938,9 @@
       ],
       "publishedAt": "2026-10-02T09:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=aRzAH24Dky8",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2932,9 +2999,9 @@
       ],
       "publishedAt": "2026-10-01T10:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=MNWcaKQEu64",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2992,69 +3059,9 @@
       ],
       "publishedAt": "2026-10-01T10:00:13.000Z",
       "url": "https://www.youtube.com/watch?v=iqpvTEd6flI",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-QUWoT4v0L6o",
-      "source": {
-        "platform": "youtube",
-        "videoId": "QUWoT4v0L6o",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[LIVE] STRANGE + SPIKE｜Young K Solo Tour ＜YOUNGEST＞",
-      "description": "[LIVE] STRANGE + SPIKE｜Young K Solo Tour ＜YOUNGEST＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.co",
-      "thumbnail": "https://i.ytimg.com/vi/QUWoT4v0L6o/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/QUWoT4v0L6o/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/QUWoT4v0L6o/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/QUWoT4v0L6o/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/QUWoT4v0L6o/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/QUWoT4v0L6o/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-01T10:00:07.000Z",
-      "url": "https://www.youtube.com/watch?v=QUWoT4v0L6o",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {

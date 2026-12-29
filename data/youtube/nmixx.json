@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUnUAyD4t2LkvW68YrDh7fDg",
   "artistId": "nmixx",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-28T22:08:10.205Z",
+  "fetchedAt": "2026-12-29T19:44:07.480Z",
   "items": [
+    {
+      "id": "yt-97-HCjt9e2I",
+      "source": {
+        "platform": "youtube",
+        "videoId": "97-HCjt9e2I",
+        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nmixx",
+        "name": "NMIXX"
+      },
+      "title": "𝐖𝐚𝐬𝐭𝐞 𝐌𝐲 𝐓𝐢𝐦𝐞 𝐛𝐲 𝐋𝐈𝐋𝐘 #NMIXX #엔믹스 #릴리 #LILY",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/97-HCjt9e2I/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/97-HCjt9e2I/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/97-HCjt9e2I/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/97-HCjt9e2I/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/97-HCjt9e2I/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/97-HCjt9e2I/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-29T09:00:28.000Z",
+      "url": "https://www.youtube.com/watch?v=97-HCjt9e2I",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-iDKXjlii-8U",
       "source": {
@@ -1544,9 +1604,9 @@
       ],
       "publishedAt": "2026-12-14T11:00:31.000Z",
       "url": "https://www.youtube.com/watch?v=SSQr8WeamR4",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1610,9 +1670,9 @@
       ],
       "publishedAt": "2026-12-14T09:00:36.000Z",
       "url": "https://www.youtube.com/watch?v=QVldsym826E",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "stage",
       "subcategory": "live-stage",
@@ -3032,66 +3092,6 @@
       "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-M928XTcAiUs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "M928XTcAiUs",
-        "channelId": "UCnUAyD4t2LkvW68YrDh7fDg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nmixx",
-        "name": "NMIXX"
-      },
-      "title": "릴리리야 릴리딩 LILY’s Lost The Plot #29 𝑭𝒓𝒂𝒏𝒌𝒆𝒏𝒔𝒕𝒆𝒊𝒏 (SPOILERS) 🧟",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/M928XTcAiUs/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/M928XTcAiUs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/M928XTcAiUs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/M928XTcAiUs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/M928XTcAiUs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/M928XTcAiUs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-16T13:58:02.000Z",
-      "url": "https://www.youtube.com/watch?v=M928XTcAiUs",
-      "fetchedAt": "2026-12-17T05:06:46.202Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T05:06:46.202Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-28T22:08:10.205Z",
+  "fetchedAt": "2026-12-29T19:44:07.480Z",
   "items": [
+    {
+      "id": "yt-72cWfQ3aJLs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "72cWfQ3aJLs",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "Money On My Mind + Rise High Rise | Xdinary Heroes Concert 〈IMPULSE〉",
+      "description": "Money On My Mind + Rise High Rise | Xdinary Heroes Concert 〈IMPULSE〉\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www",
+      "thumbnail": "https://i.ytimg.com/vi/72cWfQ3aJLs/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/72cWfQ3aJLs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/72cWfQ3aJLs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/72cWfQ3aJLs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/72cWfQ3aJLs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/72cWfQ3aJLs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/72cWfQ3aJLs/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-29T10:00:02.000Z",
+      "url": "https://www.youtube.com/watch?v=72cWfQ3aJLs",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-B2FT0ZBzvPk",
       "source": {
@@ -2009,9 +2075,9 @@
       ],
       "publishedAt": "2026-11-14T03:10:31.000Z",
       "url": "https://www.youtube.com/watch?v=lbzB8tiWxlE",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3044,67 +3110,6 @@
         "method": "rule",
         "confidence": 0.9,
         "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-FhI5nmxBHUM",
-      "source": {
-        "platform": "youtube",
-        "videoId": "FhI5nmxBHUM",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "[Xdinary Heroes : Xtra Files] Ep.99 〈XMF 2026〉 Behind",
-      "description": "[Xdinary Heroes : Xtra Files] Ep.99 〈XMF 2026〉 Behind\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.facebook.com/X",
-      "thumbnail": "https://i.ytimg.com/vi/FhI5nmxBHUM/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/FhI5nmxBHUM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/FhI5nmxBHUM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/FhI5nmxBHUM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/FhI5nmxBHUM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/FhI5nmxBHUM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-30T09:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=FhI5nmxBHUM",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
-      "type": "other",
-      "category": "behind",
-      "subcategory": "making",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.95,
-        "ruleId": "making"
       }
     }
   ]

@@ -4,8 +4,195 @@
   "uploadsPlaylistId": "UUDhM2k2Cua-JdobAh5moMFg",
   "artistId": "itzy",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-28T22:08:10.205Z",
+  "fetchedAt": "2026-12-29T19:44:07.480Z",
   "items": [
+    {
+      "id": "yt-s3pQZ-eElkM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "s3pQZ-eElkM",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "본편보다 더 환장하는 있지네 NG컷 모음.zip #ITZY #MIDZY #shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/s3pQZ-eElkM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/s3pQZ-eElkM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/s3pQZ-eElkM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/s3pQZ-eElkM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/s3pQZ-eElkM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/s3pQZ-eElkM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-29T10:45:03.000Z",
+      "url": "https://www.youtube.com/watch?v=s3pQZ-eElkM",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-tZcwR1jzPSw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "tZcwR1jzPSw",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "아무튼 환장의 호흡 “옞트와 랴트” #ITZY #YEJI #예지 #LIA #리아 #MIDZY #shorts",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/tZcwR1jzPSw/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/tZcwR1jzPSw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/tZcwR1jzPSw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/tZcwR1jzPSw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/tZcwR1jzPSw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/tZcwR1jzPSw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-29T10:30:23.000Z",
+      "url": "https://www.youtube.com/watch?v=tZcwR1jzPSw",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-rtYj6cZE6ww",
+      "source": {
+        "platform": "youtube",
+        "videoId": "rtYj6cZE6ww",
+        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "itzy",
+        "name": "ITZY"
+      },
+      "title": "[ITZY? ITZY!] EP 282 | 2027 Season’s Greetings",
+      "description": "[ITZY? ITZY!] EP 282 | 2027 Season’s Greetings\n\nITZY 'Motto'\nhttps://itzy.lnk.to/Motto\n\n[ITZY Official]\n▶ https://www.youtube.com/c/ITZY\n▶ https://www.instagram.com/itzy.all.in.us\n▶ https://www.tiktok.com/@itzyofficial\n▶ http://www.twitter.com/ITZYOfficial\n▶ http://www.facebook.c",
+      "thumbnail": "https://i.ytimg.com/vi/rtYj6cZE6ww/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/rtYj6cZE6ww/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/rtYj6cZE6ww/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/rtYj6cZE6ww/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/rtYj6cZE6ww/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/rtYj6cZE6ww/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/rtYj6cZE6ww/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-29T08:59:57.000Z",
+      "url": "https://www.youtube.com/watch?v=rtYj6cZE6ww",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-Fc0t8Hx8vf4",
       "source": {
@@ -1041,9 +1228,9 @@
       ],
       "publishedAt": "2026-12-14T10:30:31.000Z",
       "url": "https://www.youtube.com/watch?v=WbSnfkIB1qE",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1101,9 +1288,9 @@
       ],
       "publishedAt": "2026-12-14T07:40:33.000Z",
       "url": "https://www.youtube.com/watch?v=gIoQZARXFCI",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1161,9 +1348,9 @@
       ],
       "publishedAt": "2026-12-13T13:15:25.000Z",
       "url": "https://www.youtube.com/watch?v=f4ihnT0NhME",
-      "fetchedAt": "2026-12-14T13:06:57.799Z",
+      "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-14T13:06:57.799Z",
+      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2893,186 +3080,6 @@
       "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-23T18:48:50.723Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-vWc7WcUBwiU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "vWc7WcUBwiU",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "#미아 님과 #LovesickChallenge R-R-R-R Replay🔄 #ITZY #CHAERYEONG #BabyDONTCry #Mia #Chaeryeong_Lovesick",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/vWc7WcUBwiU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/vWc7WcUBwiU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/vWc7WcUBwiU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/vWc7WcUBwiU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/vWc7WcUBwiU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/vWc7WcUBwiU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-22T12:30:14.000Z",
-      "url": "https://www.youtube.com/watch?v=vWc7WcUBwiU",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-CtBOsOVHcGo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "CtBOsOVHcGo",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "기대해 🌹𓂃 𓈒𓏸⋆꙳ #ITZY #CHAERYEONG #채령 #기대해",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/CtBOsOVHcGo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/CtBOsOVHcGo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/CtBOsOVHcGo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/CtBOsOVHcGo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/CtBOsOVHcGo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/CtBOsOVHcGo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-22T11:08:49.000Z",
-      "url": "https://www.youtube.com/watch?v=CtBOsOVHcGo",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-u-5wcOZkgS4",
-      "source": {
-        "platform": "youtube",
-        "videoId": "u-5wcOZkgS4",
-        "channelId": "UCDhM2k2Cua-JdobAh5moMFg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "itzy",
-        "name": "ITZY"
-      },
-      "title": "☃︎⋆˚ Winter #LovesickChallenge 에 𝐅𝐑𝐄𝐄𝐙𝐄! ❄️ #ITZY #CHAERYEONG #채령 #Chaeryeong_Lovesick #shorts",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/u-5wcOZkgS4/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/u-5wcOZkgS4/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/u-5wcOZkgS4/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/u-5wcOZkgS4/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/u-5wcOZkgS4/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/u-5wcOZkgS4/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-22T09:15:35.000Z",
-      "url": "https://www.youtube.com/watch?v=u-5wcOZkgS4",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
       "type": "other",
       "category": "other",
       "classification": {
