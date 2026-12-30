@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-29T19:44:07.480Z",
+  "fetchedAt": "2026-12-30T05:31:12.126Z",
   "items": [
+    {
+      "id": "yt-D34yBtm7Uo0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "D34yBtm7Uo0",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "Merry you?😆 Marry you?💍 | #SOGEON #SEITA #YUKI",
+      "description": "#NEXZ #SOGEON #SEITA #YUKI\n#DoDoDo #NEXZ_DoDoDo\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/D34yBtm7Uo0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/D34yBtm7Uo0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/D34yBtm7Uo0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/D34yBtm7Uo0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/D34yBtm7Uo0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/D34yBtm7Uo0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-30T04:00:22.000Z",
+      "url": "https://www.youtube.com/watch?v=D34yBtm7Uo0",
+      "fetchedAt": "2026-12-30T05:31:12.126Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T05:31:12.126Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-GQM5BlTPjU0",
       "source": {
@@ -2965,66 +3025,6 @@
       ],
       "publishedAt": "2026-12-04T10:00:24.000Z",
       "url": "https://www.youtube.com/watch?v=OC3UyQIdZc8",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-7dkjLOxqIfk",
-      "source": {
-        "platform": "youtube",
-        "videoId": "7dkjLOxqIfk",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "한중일 대통합 사자성어 퀴즈 | #TOMOYA #YU",
-      "description": "#NEXZ #TOMOYA #YU\n#AND2BLE #ZHANGHAO\n@AND2BLE \n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/7dkjLOxqIfk/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/7dkjLOxqIfk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/7dkjLOxqIfk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/7dkjLOxqIfk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/7dkjLOxqIfk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/7dkjLOxqIfk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T09:34:47.000Z",
-      "url": "https://www.youtube.com/watch?v=7dkjLOxqIfk",
       "fetchedAt": "2026-12-19T16:42:45.562Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-19T16:42:45.562Z",
