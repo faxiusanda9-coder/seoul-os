@@ -4,8 +4,69 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-29T19:44:07.480Z",
+  "fetchedAt": "2026-12-30T19:11:46.278Z",
   "items": [
+    {
+      "id": "yt-aWOuOKtAIvk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "aWOuOKtAIvk",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "#LE_SSERAFIM #KIMCHAEWON 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @LESSERAFIM_official",
+      "description": "#LE_SSERAFIM #KIMCHAEWON 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @LESSERAFIM_official \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusi",
+      "thumbnail": "https://i.ytimg.com/vi/aWOuOKtAIvk/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/aWOuOKtAIvk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/aWOuOKtAIvk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/aWOuOKtAIvk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/aWOuOKtAIvk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/aWOuOKtAIvk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-30T09:29:34.000Z",
+      "url": "https://www.youtube.com/watch?v=aWOuOKtAIvk",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-Po_BRA4pJFY",
       "source": {
@@ -2136,9 +2197,9 @@
       ],
       "publishedAt": "2026-12-15T13:00:38.000Z",
       "url": "https://www.youtube.com/watch?v=Q0FMMsBZeRA",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2197,9 +2258,9 @@
       ],
       "publishedAt": "2026-12-15T11:00:04.000Z",
       "url": "https://www.youtube.com/watch?v=tT-khGd37Oo",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2992,67 +3053,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-tFXToIDslY8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "tFXToIDslY8",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "SKZ 승민의 #FOR_EVER Challenge #승민 #SKZ_PLAYER",
-      "description": "SKZ 승민의 #FOR_EVER Challenge #승민 #SKZ_PLAYER\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.lnk.to/THAT_REMIXE",
-      "thumbnail": "https://i.ytimg.com/vi/tFXToIDslY8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/tFXToIDslY8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/tFXToIDslY8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/tFXToIDslY8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/tFXToIDslY8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/tFXToIDslY8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-08T12:00:56.000Z",
-      "url": "https://www.youtube.com/watch?v=tFXToIDslY8",
-      "fetchedAt": "2026-12-26T17:29:06.158Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

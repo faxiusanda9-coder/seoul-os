@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-29T19:44:07.480Z",
+  "fetchedAt": "2026-12-30T19:11:46.278Z",
   "items": [
+    {
+      "id": "yt-ZTFgKNEu8aI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ZTFgKNEu8aI",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "MISAMO \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal (Identity + Confetti)",
+      "description": "MISAMO \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal (Identity + Confetti) \n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter)",
+      "thumbnail": "https://i.ytimg.com/vi/ZTFgKNEu8aI/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ZTFgKNEu8aI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ZTFgKNEu8aI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ZTFgKNEu8aI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ZTFgKNEu8aI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ZTFgKNEu8aI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/ZTFgKNEu8aI/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-30T09:00:10.000Z",
+      "url": "https://www.youtube.com/watch?v=ZTFgKNEu8aI",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-swCmJHXvLio",
       "source": {
@@ -548,9 +614,9 @@
       ],
       "publishedAt": "2026-12-15T09:00:35.000Z",
       "url": "https://www.youtube.com/watch?v=eTAsw863bwE",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -2111,9 +2177,9 @@
       ],
       "publishedAt": "2026-11-30T04:30:12.000Z",
       "url": "https://www.youtube.com/watch?v=XDytP-FWWQ4",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2952,66 +3018,6 @@
       ],
       "publishedAt": "2026-11-26T06:00:32.000Z",
       "url": "https://www.youtube.com/watch?v=0soazIuTNwg",
-      "fetchedAt": "2026-12-26T17:29:06.158Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-_SKdGfLjVnw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "_SKdGfLjVnw",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "Who’s good at ANGEL HANDS? 👼 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "Who’s good at ANGEL HANDS? 👼\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/_SKdGfLjVnw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/_SKdGfLjVnw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/_SKdGfLjVnw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/_SKdGfLjVnw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/_SKdGfLjVnw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/_SKdGfLjVnw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T05:00:11.000Z",
-      "url": "https://www.youtube.com/watch?v=_SKdGfLjVnw",
       "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-26T17:29:06.158Z",

@@ -4,8 +4,315 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-30T05:31:12.126Z",
+  "fetchedAt": "2026-12-30T19:11:46.278Z",
   "items": [
+    {
+      "id": "yt-kRwtDTvn2YI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "kRwtDTvn2YI",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "이 순간을 꽉 잡아 | #NEXZ",
+      "description": "#NEXZ\n#NEXZ_20NOW\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/kRwtDTvn2YI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/kRwtDTvn2YI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/kRwtDTvn2YI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/kRwtDTvn2YI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/kRwtDTvn2YI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/kRwtDTvn2YI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-30T15:00:07.000Z",
+      "url": "https://www.youtube.com/watch?v=kRwtDTvn2YI",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-lhAWtRig59M",
+      "source": {
+        "platform": "youtube",
+        "videoId": "lhAWtRig59M",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "[NEX.Zip] #65 AAA 2026 비하인드",
+      "description": "[NEX.Zip] #65 AAA 2026 비하인드\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagram: https://ww",
+      "thumbnail": "https://i.ytimg.com/vi/lhAWtRig59M/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/lhAWtRig59M/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/lhAWtRig59M/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/lhAWtRig59M/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/lhAWtRig59M/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/lhAWtRig59M/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/lhAWtRig59M/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-30T11:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=lhAWtRig59M",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
+    {
+      "id": "yt-8E8kwUiIOyM",
+      "source": {
+        "platform": "youtube",
+        "videoId": "8E8kwUiIOyM",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "「雪の星 (Yuki no Hoshi)」 Short Film YU Ver. | #YU",
+      "description": "#NEXZ #YU\n#DoDoDo #NEXZ_DoDoDo\n#雪の星 #NEXZ_雪の星\n#NEXZ_YukinoHoshi\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/8E8kwUiIOyM/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/8E8kwUiIOyM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/8E8kwUiIOyM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/8E8kwUiIOyM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/8E8kwUiIOyM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/8E8kwUiIOyM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-30T10:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=8E8kwUiIOyM",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-NA7hjFoeRhc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "NA7hjFoeRhc",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "@IDID_starship #IDID #박성현 #백준혁 님과 쏘씬 쏘씬 🥫 | #TOMOYA #HYUI",
+      "description": "#NEXZ #TOMOYA #HYUI\n#SAUCIN #NEXZ_SAUCIN\n#SAUCIN_Challenge\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/NA7hjFoeRhc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/NA7hjFoeRhc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/NA7hjFoeRhc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/NA7hjFoeRhc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/NA7hjFoeRhc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/NA7hjFoeRhc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-30T09:00:10.000Z",
+      "url": "https://www.youtube.com/watch?v=NA7hjFoeRhc",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-GxcoqPWn2Gs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "GxcoqPWn2Gs",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "저기... | #SEITA #HYUI",
+      "description": "#NEXZ #SEITA #HYUI\n#DoDoDo #NEXZ_DoDoDo\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/GxcoqPWn2Gs/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/GxcoqPWn2Gs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/GxcoqPWn2Gs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/GxcoqPWn2Gs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/GxcoqPWn2Gs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/GxcoqPWn2Gs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-30T06:00:25.000Z",
+      "url": "https://www.youtube.com/watch?v=GxcoqPWn2Gs",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-D34yBtm7Uo0",
       "source": {
@@ -1943,9 +2250,9 @@
       ],
       "publishedAt": "2026-12-15T10:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=zulnN1jEL2U",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2003,9 +2310,9 @@
       ],
       "publishedAt": "2026-12-15T09:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=1ZjAjy7thWw",
-      "fetchedAt": "2026-12-15T18:56:02.612Z",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-15T18:56:02.612Z",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2727,307 +3034,6 @@
       "fetchedAt": "2026-12-23T18:48:50.723Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-23T18:48:50.723Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-SDod0B9iB5Y",
-      "source": {
-        "platform": "youtube",
-        "videoId": "SDod0B9iB5Y",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "NEXZ(넥스지) 1ST ASIA TOUR “SAUCIN’ THE WORLD” | SPOT VIDEO",
-      "description": "NEXZ(넥스지) 1ST ASIA TOUR “SAUCIN’ THE WORLD” | SPOT VIDEO\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ O",
-      "thumbnail": "https://i.ytimg.com/vi/SDod0B9iB5Y/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/SDod0B9iB5Y/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/SDod0B9iB5Y/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/SDod0B9iB5Y/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/SDod0B9iB5Y/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/SDod0B9iB5Y/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-08T08:00:01.000Z",
-      "url": "https://www.youtube.com/watch?v=SDod0B9iB5Y",
-      "fetchedAt": "2026-12-23T18:48:50.723Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T18:48:50.723Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-f2RM5s19Nbw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "f2RM5s19Nbw",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "ソーラン節 Challenge🤍 with #タカシ さん (#超特急) | #TOMOYA #YU",
-      "description": "#NEXZ #TOMOYA #YU\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/f2RM5s19Nbw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/f2RM5s19Nbw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/f2RM5s19Nbw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/f2RM5s19Nbw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/f2RM5s19Nbw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/f2RM5s19Nbw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-07T11:00:13.000Z",
-      "url": "https://www.youtube.com/watch?v=f2RM5s19Nbw",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-SFneF2WMHdc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "SFneF2WMHdc",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "넥스티! 우리 AAA 상 받았어~🏆🏆🏆",
-      "description": "넥스티! 우리 AAA 상 받았어~🏆🏆🏆\n\nNEXZ Official Website: https://nexz.jype.com\nNEXZ Official YouTube: https://www.youtube.com/@NEXZ_official\nNEXZ Official Facebook: https://www.facebook.com/realnexz\nNEXZ Official X: https://twitter.com/NEXZ_official\nNEXZ Official Instagram: https://www.i",
-      "thumbnail": "https://i.ytimg.com/vi/SFneF2WMHdc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/SFneF2WMHdc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-06T15:11:56.000Z",
-      "url": "https://www.youtube.com/watch?v=SFneF2WMHdc",
-      "fetchedAt": "2026-12-21T20:54:57.280Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-21T20:54:57.280Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-GaI2_4Z8fWc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "GaI2_4Z8fWc",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "🥊🐧🥊 | #TOMOYA",
-      "description": "#NEXZ #TOMOYA\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/GaI2_4Z8fWc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/GaI2_4Z8fWc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/GaI2_4Z8fWc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/GaI2_4Z8fWc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/GaI2_4Z8fWc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/GaI2_4Z8fWc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T11:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=GaI2_4Z8fWc",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-OC3UyQIdZc8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "OC3UyQIdZc8",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "スペシャルゲストあり🤫 | #YU #HARU",
-      "description": "#NEXZ #YU #HARU \n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/OC3UyQIdZc8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/OC3UyQIdZc8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/OC3UyQIdZc8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/OC3UyQIdZc8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/OC3UyQIdZc8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/OC3UyQIdZc8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-04T10:00:24.000Z",
-      "url": "https://www.youtube.com/watch?v=OC3UyQIdZc8",
-      "fetchedAt": "2026-12-19T16:42:45.562Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-19T16:42:45.562Z",
       "type": "other",
       "category": "other",
       "classification": {

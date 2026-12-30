@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUJzd6hPg7Iz35SkBNzAjjWQ",
   "artistId": "jy-park",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-29T19:44:07.480Z",
+  "fetchedAt": "2026-12-30T19:11:46.278Z",
   "items": [
+    {
+      "id": "yt-mwU5jkWwcgE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "mwU5jkWwcgE",
+        "channelId": "UCJzd6hPg7Iz35SkBNzAjjWQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "jy-park",
+        "name": "J.Y. Park"
+      },
+      "title": "2026 박진영 콘서트 ＜WET＞",
+      "description": "공연에 와 주셔서 가수 수명을 또 1년 연장시켜 주셔서 정말 감사드립니다!\n여러분께도 잊지 못할 아름다운 해변의 WET한 하룻밤이 되었길 바랍니다...♡",
+      "thumbnail": "https://i.ytimg.com/vi/mwU5jkWwcgE/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/mwU5jkWwcgE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/mwU5jkWwcgE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/mwU5jkWwcgE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/mwU5jkWwcgE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/mwU5jkWwcgE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-30T09:05:13.000Z",
+      "url": "https://www.youtube.com/watch?v=mwU5jkWwcgE",
+      "fetchedAt": "2026-12-30T19:11:46.278Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-30T19:11:46.278Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-9lNZ9CyhM88",
       "source": {
@@ -2978,67 +3038,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-KIk48Kh9MZQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "KIk48Kh9MZQ",
-        "channelId": "UCJzd6hPg7Iz35SkBNzAjjWQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "jy-park",
-        "name": "J.Y. Park"
-      },
-      "title": "박진영 (J.Y. Park) \"Easy Lover (아니라고 말해줘)\" Song Challenge by Sweet Sorrow",
-      "description": "박진영 (J.Y. Park) \"Easy Lover (아니라고 말해줘)\" Song Challenge by Sweet Sorrow\n\n#JYPark #박진영\n#SweetSorrow #스윗소로우 #인호진 #송우진 #김영우\n#EasyLover #아니라고말해줘\n\nJ.Y. Park Official YouTube : www.youtube.com/c/JYPark\nJ.Y. Park Official Instagram : http://www.instagram.com/asiansoul_jyp/\nJ.Y. Park Offi",
-      "thumbnail": "https://i.ytimg.com/vi/KIk48Kh9MZQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/KIk48Kh9MZQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/KIk48Kh9MZQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/KIk48Kh9MZQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/KIk48Kh9MZQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/KIk48Kh9MZQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2024-11-09T05:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=KIk48Kh9MZQ",
-      "fetchedAt": "2026-12-29T19:44:07.480Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]
