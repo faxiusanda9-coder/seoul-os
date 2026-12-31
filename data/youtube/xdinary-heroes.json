@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-30T19:11:46.278Z",
+  "fetchedAt": "2026-12-31T05:33:40.018Z",
   "items": [
+    {
+      "id": "yt-gSDuYd0LHQc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "gSDuYd0LHQc",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "Xdinary Heroes PICK 새해 첫 곡은?˚ ༘",
+      "description": "Xdinary Heroes PICK 새해 첫 곡은?˚ ༘\n\n#XdinaryHeroes #엑스디너리히어로즈\n#WE_ARE_ALL_HEROES",
+      "thumbnail": "https://i.ytimg.com/vi/gSDuYd0LHQc/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/gSDuYd0LHQc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/gSDuYd0LHQc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/gSDuYd0LHQc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/gSDuYd0LHQc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/gSDuYd0LHQc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-31T03:00:25.000Z",
+      "url": "https://www.youtube.com/watch?v=gSDuYd0LHQc",
+      "fetchedAt": "2026-12-31T05:33:40.018Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T05:33:40.018Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-dXkX_HCgtE0",
       "source": {
@@ -3050,66 +3110,6 @@
       "fetchedAt": "2026-12-17T05:06:46.202Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-17T05:06:46.202Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-gTr6p-Wc6JU",
-      "source": {
-        "platform": "youtube",
-        "videoId": "gTr6p-Wc6JU",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "교복엔 #으르렁",
-      "description": "교복엔 #으르렁\n\n#XdinaryHeroes #엑스디너리히어로즈\n#Ode #오드\n#WE_ARE_ALL_HEROES",
-      "thumbnail": "https://i.ytimg.com/vi/gTr6p-Wc6JU/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/gTr6p-Wc6JU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/gTr6p-Wc6JU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/gTr6p-Wc6JU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/gTr6p-Wc6JU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/gTr6p-Wc6JU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-31T09:00:12.000Z",
-      "url": "https://www.youtube.com/watch?v=gTr6p-Wc6JU",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
       "type": "other",
       "category": "other",
       "classification": {

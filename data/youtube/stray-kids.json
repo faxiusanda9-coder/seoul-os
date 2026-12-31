@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-30T19:11:46.278Z",
+  "fetchedAt": "2026-12-31T05:33:40.018Z",
   "items": [
+    {
+      "id": "yt-G_ywbkH2NUY",
+      "source": {
+        "platform": "youtube",
+        "videoId": "G_ywbkH2NUY",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "RUN IT SEOUL SPECIAL D-1 #StrayKids #스트레이키즈 #RUN_IT #RUN_IT_SEOUL_SPECIAL #YouMakeStrayKidsStay",
+      "description": "RUN IT SEOUL SPECIAL D-1 #StrayKids #스트레이키즈 #RUN_IT #RUN_IT_SEOUL_SPECIAL #YouMakeStrayKidsStay \n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt",
+      "thumbnail": "https://i.ytimg.com/vi/G_ywbkH2NUY/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/G_ywbkH2NUY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/G_ywbkH2NUY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/G_ywbkH2NUY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/G_ywbkH2NUY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/G_ywbkH2NUY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-31T00:58:08.000Z",
+      "url": "https://www.youtube.com/watch?v=G_ywbkH2NUY",
+      "fetchedAt": "2026-12-31T05:33:40.018Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T05:33:40.018Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-aWOuOKtAIvk",
       "source": {
@@ -2987,66 +3047,6 @@
       "fetchedAt": "2026-12-26T05:05:15.829Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-26T05:05:15.829Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-DC5CtlMhktw",
-      "source": {
-        "platform": "youtube",
-        "videoId": "DC5CtlMhktw",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay",
-      "description": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay \n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" no",
-      "thumbnail": "https://i.ytimg.com/vi/DC5CtlMhktw/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/DC5CtlMhktw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-09T10:59:44.000Z",
-      "url": "https://www.youtube.com/watch?v=DC5CtlMhktw",
-      "fetchedAt": "2026-12-25T05:07:07.276Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
       "type": "other",
       "category": "other",
       "classification": {
