@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUSskmnvIhEy3nSZxxVKTeIg",
   "artistId": "girlset",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-30T19:11:46.278Z",
+  "fetchedAt": "2026-12-31T19:39:07.096Z",
   "items": [
+    {
+      "id": "yt-ITQnQj7lBS0",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ITQnQj7lBS0",
+        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "girlset",
+        "name": "GIRLSET"
+      },
+      "title": "one take wonders #GIRLSET #Savanna #Camila #younganddumb",
+      "description": "Listen to “young & dumb”: https://girlset.lnk.to/YoungAndDumb\n\nGIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.co",
+      "thumbnail": "https://i.ytimg.com/vi/ITQnQj7lBS0/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ITQnQj7lBS0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ITQnQj7lBS0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ITQnQj7lBS0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ITQnQj7lBS0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ITQnQj7lBS0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2026-12-31T17:06:14.000Z",
+      "url": "https://www.youtube.com/watch?v=ITQnQj7lBS0",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-U3Fx91Kh7jU",
       "source": {
@@ -3015,66 +3075,6 @@
       "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-29T19:44:07.480Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-T8klDdXK-aI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "T8klDdXK-aI",
-        "channelId": "UCSskmnvIhEy3nSZxxVKTeIg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "girlset",
-        "name": "GIRLSET"
-      },
-      "title": "on wednesdays, we turn into mean girls💋📓our special mean girls halloween video is out now #GIRLSET",
-      "description": "GIRLSET Official YouTube: https://www.youtube.com/@GIRLSET\nGIRLSET Official X: https://x.com/GIRLSETofficial\nGIRLSET Official Instagram: https://www.instagram.com/GIRLSET\nGIRLSET Official TikTok: https://www.tiktok.com/@GIRLSET\nGIRLSET Official Facebook: https://www.facebook.com/",
-      "thumbnail": "https://i.ytimg.com/vi/T8klDdXK-aI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/T8klDdXK-aI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/T8klDdXK-aI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/T8klDdXK-aI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/T8klDdXK-aI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/T8klDdXK-aI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-29T00:08:35.000Z",
-      "url": "https://www.youtube.com/watch?v=T8klDdXK-aI",
-      "fetchedAt": "2026-12-28T22:08:10.205Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
       "type": "other",
       "category": "other",
       "classification": {

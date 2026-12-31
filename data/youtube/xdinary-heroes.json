@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-31T05:33:40.018Z",
+  "fetchedAt": "2026-12-31T19:39:07.096Z",
   "items": [
+    {
+      "id": "yt-E8QwXYpm4fc",
+      "source": {
+        "platform": "youtube",
+        "videoId": "E8QwXYpm4fc",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "Xdinary Heroes “u and me in arguments” Video (Live & Backstage from 〈IMPULSE〉 Concert)",
+      "description": "Xdinary Heroes “u and me in arguments” Video (Live & Backstage from 〈IMPULSE〉 Concert)\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Fac",
+      "thumbnail": "https://i.ytimg.com/vi/E8QwXYpm4fc/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/E8QwXYpm4fc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/E8QwXYpm4fc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/E8QwXYpm4fc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/E8QwXYpm4fc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/E8QwXYpm4fc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/E8QwXYpm4fc/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-31T09:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=E8QwXYpm4fc",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
+      "type": "performance",
+      "category": "behind",
+      "subcategory": "tour-log",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.84,
+        "ruleId": "tour-log"
+      }
+    },
     {
       "id": "yt-gSDuYd0LHQc",
       "source": {
@@ -2142,9 +2209,9 @@
       ],
       "publishedAt": "2026-11-15T11:21:06.000Z",
       "url": "https://www.youtube.com/watch?v=-9kCLXBHJZI",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3047,66 +3114,6 @@
       ],
       "publishedAt": "2026-11-01T09:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=cbZNgG4MKOo",
-      "fetchedAt": "2026-12-17T05:06:46.202Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T05:06:46.202Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-DF-Z0nMPLSA",
-      "source": {
-        "platform": "youtube",
-        "videoId": "DF-Z0nMPLSA",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "빌런즈🫵 #체포하겠어🚨",
-      "description": "빌런즈🫵 #체포하겠어🚨\n\n#XdinaryHeroes #엑스디너리히어로즈\n#Ode #오드\n#JunHan #준한\n#ILLIT",
-      "thumbnail": "https://i.ytimg.com/vi/DF-Z0nMPLSA/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/DF-Z0nMPLSA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/DF-Z0nMPLSA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/DF-Z0nMPLSA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/DF-Z0nMPLSA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/DF-Z0nMPLSA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-01T03:00:18.000Z",
-      "url": "https://www.youtube.com/watch?v=DF-Z0nMPLSA",
       "fetchedAt": "2026-12-17T05:06:46.202Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-17T05:06:46.202Z",

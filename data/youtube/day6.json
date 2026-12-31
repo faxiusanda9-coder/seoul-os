@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-30T19:11:46.278Z",
+  "fetchedAt": "2026-12-31T19:39:07.096Z",
   "items": [
+    {
+      "id": "yt-9keE6HVjgTs",
+      "source": {
+        "platform": "youtube",
+        "videoId": "9keE6HVjgTs",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "[WONPIL's vlog : ePILog] #12",
+      "description": "[WONPIL's vlog : ePILog] #12\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6Official\nDAY6 FAN",
+      "thumbnail": "https://i.ytimg.com/vi/9keE6HVjgTs/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/9keE6HVjgTs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/9keE6HVjgTs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/9keE6HVjgTs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/9keE6HVjgTs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/9keE6HVjgTs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/9keE6HVjgTs/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-31T09:00:04.000Z",
+      "url": "https://www.youtube.com/watch?v=9keE6HVjgTs",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-yB9sQZpsq0w",
       "source": {
@@ -2999,66 +3066,6 @@
       ],
       "publishedAt": "2026-10-01T10:00:17.000Z",
       "url": "https://www.youtube.com/watch?v=MNWcaKQEu64",
-      "fetchedAt": "2026-12-29T19:44:07.480Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-iqpvTEd6flI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "iqpvTEd6flI",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[LIVE] Shut The Door｜Young K Solo Tour ＜YOUNGEST＞",
-      "description": "[LIVE] Shut The Door｜Young K Solo Tour ＜YOUNGEST＞\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/",
-      "thumbnail": "https://i.ytimg.com/vi/iqpvTEd6flI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/iqpvTEd6flI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/iqpvTEd6flI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/iqpvTEd6flI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/iqpvTEd6flI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/iqpvTEd6flI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-01T10:00:13.000Z",
-      "url": "https://www.youtube.com/watch?v=iqpvTEd6flI",
       "fetchedAt": "2026-12-29T19:44:07.480Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-29T19:44:07.480Z",

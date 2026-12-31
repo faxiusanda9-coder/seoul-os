@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-30T19:11:46.278Z",
+  "fetchedAt": "2026-12-31T19:39:07.096Z",
   "items": [
+    {
+      "id": "yt-FVvxPXcweno",
+      "source": {
+        "platform": "youtube",
+        "videoId": "FVvxPXcweno",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "NiziU 2026 YEAR-END",
+      "description": "NiziU 2026 YEAR-END\n\nNiziU Official Homepage: https://niziu.com/\nNiziU Official YouTube: https://www.youtube.com/@NiziUOfficial\nNiziU Official Facebook: https://www.facebook.com/NiziUinfoofficial/\nNiziU Official X(Twitter): https://twitter.com/NiziU__official\nNiziU Official Insta",
+      "thumbnail": "https://i.ytimg.com/vi/FVvxPXcweno/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/FVvxPXcweno/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/FVvxPXcweno/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/FVvxPXcweno/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/FVvxPXcweno/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/FVvxPXcweno/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/FVvxPXcweno/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-31T11:00:38.000Z",
+      "url": "https://www.youtube.com/watch?v=FVvxPXcweno",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-mnmLNHRc4zk",
       "source": {
@@ -1748,9 +1814,9 @@
       ],
       "publishedAt": "2026-12-16T10:00:27.000Z",
       "url": "https://www.youtube.com/watch?v=gJDP-sjMH2M",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1808,9 +1874,9 @@
       ],
       "publishedAt": "2026-12-16T09:00:28.000Z",
       "url": "https://www.youtube.com/watch?v=UNuAjaoE5qM",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1868,9 +1934,9 @@
       ],
       "publishedAt": "2026-12-16T03:10:50.000Z",
       "url": "https://www.youtube.com/watch?v=KHFMp3jznIY",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -1928,9 +1994,9 @@
       ],
       "publishedAt": "2026-12-15T11:00:35.000Z",
       "url": "https://www.youtube.com/watch?v=6KYSvwWSnls",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2952,66 +3018,6 @@
       "fetchedAt": "2026-12-24T18:27:33.755Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-24T18:27:33.755Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-byZLbbidFQc",
-      "source": {
-        "platform": "youtube",
-        "videoId": "byZLbbidFQc",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "“Jolly Jolly”with #ハリセンボン #近藤春菜 さん🎄😆 #RIKU #NINA #NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/byZLbbidFQc/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/byZLbbidFQc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/byZLbbidFQc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/byZLbbidFQc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/byZLbbidFQc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/byZLbbidFQc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-07T11:00:22.000Z",
-      "url": "https://www.youtube.com/watch?v=byZLbbidFQc",
-      "fetchedAt": "2026-12-23T05:18:15.446Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-23T05:18:15.446Z",
       "type": "other",
       "category": "other",
       "classification": {

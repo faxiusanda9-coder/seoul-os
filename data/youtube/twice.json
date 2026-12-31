@@ -4,8 +4,141 @@
   "uploadsPlaylistId": "UUzgxx_DM2Dcb9Y1spb9mUJA",
   "artistId": "twice",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-30T19:11:46.278Z",
+  "fetchedAt": "2026-12-31T19:39:07.096Z",
   "items": [
+    {
+      "id": "yt-pRkhZiQ93KI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "pRkhZiQ93KI",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "Happy 2027, ONCE!",
+      "description": "Happy 2027, ONCE!\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter): http://www.twitter.com/JYPETWICE \nTWICE Official TikTok : https://www.tik",
+      "thumbnail": "https://i.ytimg.com/vi/pRkhZiQ93KI/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/pRkhZiQ93KI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/pRkhZiQ93KI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/pRkhZiQ93KI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/pRkhZiQ93KI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/pRkhZiQ93KI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/pRkhZiQ93KI/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-31T15:00:21.000Z",
+      "url": "https://www.youtube.com/watch?v=pRkhZiQ93KI",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-hhR98z3jwQw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "hhR98z3jwQw",
+        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "twice",
+        "name": "TWICE"
+      },
+      "title": "2026 TWICE MOMO [MOMOheji] Behind",
+      "description": "2026 TWICE MOMO [MOMOheji] Behind\n\nTWICE Official Shop: https://TWICE.lnk.to/Shop\nTWICE Official YouTube: http://www.youtube.com/c/TWICE\nTWICE Official Facebook: http://www.facebook.com/JYPETWICE\nTWICE Official X(Twitter): http://www.twitter.com/JYPETWICE \nTWICE Official TikTok :",
+      "thumbnail": "https://i.ytimg.com/vi/hhR98z3jwQw/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/hhR98z3jwQw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/hhR98z3jwQw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/hhR98z3jwQw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/hhR98z3jwQw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/hhR98z3jwQw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/hhR98z3jwQw/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2026-12-31T09:00:01.000Z",
+      "url": "https://www.youtube.com/watch?v=hhR98z3jwQw",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-ZTFgKNEu8aI",
       "source": {
@@ -2057,9 +2190,9 @@
       ],
       "publishedAt": "2026-11-30T11:01:33.000Z",
       "url": "https://www.youtube.com/watch?v=qnec25dmIf4",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2117,9 +2250,9 @@
       ],
       "publishedAt": "2026-11-30T09:00:12.000Z",
       "url": "https://www.youtube.com/watch?v=nkZYnPZXy8E",
-      "fetchedAt": "2026-12-16T11:22:21.986Z",
+      "fetchedAt": "2026-12-31T19:39:07.096Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T11:22:21.986Z",
+      "lastValidatedAt": "2026-12-31T19:39:07.096Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2901,126 +3034,6 @@
       "fetchedAt": "2026-12-27T17:52:59.985Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-27T17:52:59.985Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-tIqz9hywVjE",
-      "source": {
-        "platform": "youtube",
-        "videoId": "tIqz9hywVjE",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "조금만 자르랬자나 조금만! #TWICE #NAYEON #나연 #NA_sty #BABY_ANGEL",
-      "description": "조금만 자르랬자나 조금만!\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #NAYEON #나연 \n#NA_sty #BABY_ANGEL",
-      "thumbnail": "https://i.ytimg.com/vi/tIqz9hywVjE/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/tIqz9hywVjE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/tIqz9hywVjE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/tIqz9hywVjE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/tIqz9hywVjE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/tIqz9hywVjE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T07:00:11.000Z",
-      "url": "https://www.youtube.com/watch?v=tIqz9hywVjE",
-      "fetchedAt": "2026-12-26T17:29:06.158Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-0soazIuTNwg",
-      "source": {
-        "platform": "youtube",
-        "videoId": "0soazIuTNwg",
-        "channelId": "UCzgxx_DM2Dcb9Y1spb9mUJA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "twice",
-        "name": "TWICE"
-      },
-      "title": "With BABY ANGEL #CHAERYEONG 👼🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #ITZY",
-      "description": "With BABY ANGEL #CHAERYEONG 👼🪽\n\n🖥️Listen NA-sty🖥️\nNAYEON.lnk.to/NAsty \n\n#TWICE #트와이스 #NAYEON #나연 \n#NA_sty #BABY_ANGEL #ITZY",
-      "thumbnail": "https://i.ytimg.com/vi/0soazIuTNwg/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/0soazIuTNwg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/0soazIuTNwg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/0soazIuTNwg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/0soazIuTNwg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/0soazIuTNwg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-26T06:00:32.000Z",
-      "url": "https://www.youtube.com/watch?v=0soazIuTNwg",
-      "fetchedAt": "2026-12-26T17:29:06.158Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "other",
       "classification": {
