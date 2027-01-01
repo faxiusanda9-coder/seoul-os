@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2027-01-01T05:54:12.010Z",
+  "fetchedAt": "2027-01-01T19:35:12.053Z",
   "items": [
+    {
+      "id": "yt-FxiJwNM6h0w",
+      "source": {
+        "platform": "youtube",
+        "videoId": "FxiJwNM6h0w",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "날 떠나지마 〰️",
+      "description": "#NEXZ\n#KickFlip #킥플립\n#2026MBC가요대제전",
+      "thumbnail": "https://i.ytimg.com/vi/FxiJwNM6h0w/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/FxiJwNM6h0w/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/FxiJwNM6h0w/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/FxiJwNM6h0w/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/FxiJwNM6h0w/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/FxiJwNM6h0w/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T09:00:13.000Z",
+      "url": "https://www.youtube.com/watch?v=FxiJwNM6h0w",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-k6HuwIKK3Es",
       "source": {
@@ -2201,9 +2261,9 @@
       ],
       "publishedAt": "2026-12-17T12:00:02.000Z",
       "url": "https://www.youtube.com/watch?v=zHz1pqETO0g",
-      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2261,9 +2321,9 @@
       ],
       "publishedAt": "2026-12-17T09:00:29.000Z",
       "url": "https://www.youtube.com/watch?v=crgEqDt9RCE",
-      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2984,72 +3044,6 @@
       "fetchedAt": "2026-12-27T17:52:59.985Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-27T17:52:59.985Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-mHmcoYyta0w",
-      "source": {
-        "platform": "youtube",
-        "videoId": "mHmcoYyta0w",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "이왕 온 김에 다 먹어 봤습니다 (ft. 개구리 뒷다리, 돼지 뇌) | 하이디라오 가기 전 필수 영상 | KickFlip(킥플립)",
-      "description": "#KickFlip #킥플립",
-      "thumbnail": "https://i.ytimg.com/vi/mHmcoYyta0w/fhddefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/mHmcoYyta0w/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/mHmcoYyta0w/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/mHmcoYyta0w/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/mHmcoYyta0w/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/mHmcoYyta0w/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        {
-          "quality": "fhd",
-          "url": "https://i.ytimg.com/vi/mHmcoYyta0w/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      ],
-      "publishedAt": "2026-12-11T11:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=mHmcoYyta0w",
-      "fetchedAt": "2026-12-26T17:29:06.158Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "other",
       "classification": {

@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2027-01-01T05:54:12.010Z",
+  "fetchedAt": "2027-01-01T19:35:12.053Z",
   "items": [
+    {
+      "id": "yt-X3UWc7AxONk",
+      "source": {
+        "platform": "youtube",
+        "videoId": "X3UWc7AxONk",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "[XH’s Rock The World 4] Ep. 3 내 X-LIFE를 소개합니다 ⏳ 눈 깜박하면 전생 체험 속 코끼리가 될 거예요",
+      "description": "[XH’s Rock The World 4] Ep. 3 내 X-LIFE를 소개합니다 ⏳ 눈 깜박하면 전생 체험 속 코끼리가 될 거예요\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https:",
+      "thumbnail": "https://i.ytimg.com/vi/X3UWc7AxONk/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/X3UWc7AxONk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/X3UWc7AxONk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/X3UWc7AxONk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/X3UWc7AxONk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/X3UWc7AxONk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/X3UWc7AxONk/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2027-01-01T10:00:15.000Z",
+      "url": "https://www.youtube.com/watch?v=X3UWc7AxONk",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "variety",
+      "subcategory": "series",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.9,
+        "ruleId": "variety-series"
+      }
+    },
     {
       "id": "yt-J0qp_yuVME4",
       "source": {
@@ -3060,66 +3127,6 @@
       ],
       "publishedAt": "2026-11-02T07:00:30.000Z",
       "url": "https://www.youtube.com/watch?v=7ZMeOZ6XjOo",
-      "fetchedAt": "2026-12-18T04:33:29.828Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T04:33:29.828Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-kg_CS7t1TVI",
-      "source": {
-        "platform": "youtube",
-        "videoId": "kg_CS7t1TVI",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "POV. ME when \"OwY\" comes on right after \"Breathe in, Breathe out\"",
-      "description": "POV. ME when \"OwY\" comes on right after \"Breathe in, Breathe out\"\n\n#XdinaryHeroes #엑스디너리히어로즈\n#가온 #Gaon\n#Obsessed_with_Youth",
-      "thumbnail": "https://i.ytimg.com/vi/kg_CS7t1TVI/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/kg_CS7t1TVI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/kg_CS7t1TVI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/kg_CS7t1TVI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/kg_CS7t1TVI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/kg_CS7t1TVI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-02T04:00:25.000Z",
-      "url": "https://www.youtube.com/watch?v=kg_CS7t1TVI",
       "fetchedAt": "2026-12-18T04:33:29.828Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-18T04:33:29.828Z",

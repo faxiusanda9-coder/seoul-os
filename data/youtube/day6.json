@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUp-pqXsizklX3ZHvLxXyhxw",
   "artistId": "day6",
   "syncStatus": "ok",
-  "fetchedAt": "2027-01-01T05:54:12.010Z",
+  "fetchedAt": "2027-01-01T19:35:12.053Z",
   "items": [
+    {
+      "id": "yt-pQi49r50VKQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "pQi49r50VKQ",
+        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "day6",
+        "name": "DAY6"
+      },
+      "title": "DAY6(데이식스) 2027 Season’s Greetings [DAYS LIKE THIS] 🩵 Shooting Sketch",
+      "description": "DAY6(데이식스) 2027 Season’s Greetings [DAYS LIKE THIS] 🩵 Shooting Sketch\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: ht",
+      "thumbnail": "https://i.ytimg.com/vi/pQi49r50VKQ/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/pQi49r50VKQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/pQi49r50VKQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/pQi49r50VKQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/pQi49r50VKQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/pQi49r50VKQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/pQi49r50VKQ/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2027-01-01T09:00:03.000Z",
+      "url": "https://www.youtube.com/watch?v=pQi49r50VKQ",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt--cJJelaa73o",
       "source": {
@@ -3020,67 +3086,6 @@
         "method": "fallback",
         "confidence": 0,
         "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-aRzAH24Dky8",
-      "source": {
-        "platform": "youtube",
-        "videoId": "aRzAH24Dky8",
-        "channelId": "UCp-pqXsizklX3ZHvLxXyhxw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "day6",
-        "name": "DAY6"
-      },
-      "title": "[DAY6 무리회] EP2. 난 이미 이걸 좋아해",
-      "description": "[DAY6 무리회] EP2. 난 이미 이걸 좋아해\n\nListen to Young K \"YOUNGEST\"\nhttps://youngk.lnk.to/YOUNGEST\n\nDAY6 Official YouTube: http://www.youtube.com/c/DAY6Official\nDAY6 Official Facebook: http://www.facebook.com/DAY6Official\nDAY6 Official Twitter: http://www.twitter.com/DAY6Official\nDAY6 FANS",
-      "thumbnail": "https://i.ytimg.com/vi/aRzAH24Dky8/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/aRzAH24Dky8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/aRzAH24Dky8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/aRzAH24Dky8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/aRzAH24Dky8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/aRzAH24Dky8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-10-02T09:00:05.000Z",
-      "url": "https://www.youtube.com/watch?v=aRzAH24Dky8",
-      "fetchedAt": "2026-12-29T19:44:07.480Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-29T19:44:07.480Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
       }
     }
   ]

@@ -4,8 +4,308 @@
   "uploadsPlaylistId": "UU9rMiEjNaCSsebs31MRDCRA",
   "artistId": "stray-kids",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-31T19:39:07.096Z",
+  "fetchedAt": "2027-01-01T19:35:12.053Z",
   "items": [
+    {
+      "id": "yt-VqoJa-fLlyw",
+      "source": {
+        "platform": "youtube",
+        "videoId": "VqoJa-fLlyw",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+      "description": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ DAY1\nSTAY와 함께해서 더 특별한 오늘🥰\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: ht",
+      "thumbnail": "https://i.ytimg.com/vi/VqoJa-fLlyw/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/VqoJa-fLlyw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/VqoJa-fLlyw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/VqoJa-fLlyw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/VqoJa-fLlyw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/VqoJa-fLlyw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T15:16:46.000Z",
+      "url": "https://www.youtube.com/watch?v=VqoJa-fLlyw",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-B09eOmdBs0Q",
+      "source": {
+        "platform": "youtube",
+        "videoId": "B09eOmdBs0Q",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+      "description": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ DAY1\nSTAY와 함께해서 더 특별한 오늘🥰\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: ht",
+      "thumbnail": "https://i.ytimg.com/vi/B09eOmdBs0Q/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/B09eOmdBs0Q/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/B09eOmdBs0Q/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/B09eOmdBs0Q/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/B09eOmdBs0Q/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/B09eOmdBs0Q/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T15:16:17.000Z",
+      "url": "https://www.youtube.com/watch?v=B09eOmdBs0Q",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-W_DLr6rO8WI",
+      "source": {
+        "platform": "youtube",
+        "videoId": "W_DLr6rO8WI",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+      "description": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ DAY1\nSTAY와 함께해서 더 특별한 오늘🥰\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: ht",
+      "thumbnail": "https://i.ytimg.com/vi/W_DLr6rO8WI/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/W_DLr6rO8WI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/W_DLr6rO8WI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/W_DLr6rO8WI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/W_DLr6rO8WI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/W_DLr6rO8WI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T15:14:34.000Z",
+      "url": "https://www.youtube.com/watch?v=W_DLr6rO8WI",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-RriYb0RAhfU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "RriYb0RAhfU",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+      "description": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ DAY1\nSTAY와 함께해서 더 특별한 오늘🥰\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids \"SKZ-REPLAY 2026 Pt.2\"\niTunes & Apple Music: http://Stray-Kids.lnk.to/SKZ-REPLAY2026Pt2/AppleMusic \nSpotify: ht",
+      "thumbnail": "https://i.ytimg.com/vi/RriYb0RAhfU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/RriYb0RAhfU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/RriYb0RAhfU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/RriYb0RAhfU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/RriYb0RAhfU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/RriYb0RAhfU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T15:13:51.000Z",
+      "url": "https://www.youtube.com/watch?v=RriYb0RAhfU",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
+    {
+      "id": "yt-zhd-slRP4PU",
+      "source": {
+        "platform": "youtube",
+        "videoId": "zhd-slRP4PU",
+        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "stray-kids",
+        "name": "Stray Kids"
+      },
+      "title": "새ㅎH부터 스테ㅇl 목소ㄹl 듣고 싶㉢r… #StrayKids #스트레이키즈 #리노 #LeeKnow #KNOW #You_or_Nothing #YouMakeStrayKidsStay",
+      "description": "새ㅎH부터 스테ㅇl 목소ㄹl 듣고 싶㉢r… #StrayKids #스트레이키즈 #리노 #LeeKnow #KNOW #You_or_Nothing #YouMakeStrayKidsStay \n\n✨ English, Japanese, Chinese, Spanish, Indonesian & Thai subtitles are available!\n\nListen to \"SKZ-REPLAY 2026 Pt.2\" NOW!💽\nhttp://stray-kids.lnk.to/SKZ-REPLAY2026Pt2 \n\nStray Kids",
+      "thumbnail": "https://i.ytimg.com/vi/zhd-slRP4PU/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/zhd-slRP4PU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/zhd-slRP4PU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/zhd-slRP4PU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/zhd-slRP4PU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/zhd-slRP4PU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T13:25:47.000Z",
+      "url": "https://www.youtube.com/watch?v=zhd-slRP4PU",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-At47fE_R3jY",
       "source": {
@@ -2142,9 +2442,9 @@
       ],
       "publishedAt": "2026-12-17T09:00:40.000Z",
       "url": "https://www.youtube.com/watch?v=ec53wGo-N-w",
-      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2202,9 +2502,9 @@
       ],
       "publishedAt": "2026-12-17T05:32:01.000Z",
       "url": "https://www.youtube.com/watch?v=7G-h8jEkRwY",
-      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2750,307 +3050,6 @@
       "fetchedAt": "2026-12-28T22:08:10.205Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-28T22:08:10.205Z",
-      "type": "other",
-      "category": "variety",
-      "subcategory": "series",
-      "classification": {
-        "method": "rule",
-        "confidence": 0.9,
-        "ruleId": "variety-series"
-      }
-    },
-    {
-      "id": "yt-C0vx2Bv1YeY",
-      "source": {
-        "platform": "youtube",
-        "videoId": "C0vx2Bv1YeY",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
-      "description": "Stray Kids World Tour ＜RUN IT TAIPEI＞\nSTAY 真的很謝謝你們！💓\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.lnk.to/T",
-      "thumbnail": "https://i.ytimg.com/vi/C0vx2Bv1YeY/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/C0vx2Bv1YeY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/C0vx2Bv1YeY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/C0vx2Bv1YeY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/C0vx2Bv1YeY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/C0vx2Bv1YeY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-12T15:20:40.000Z",
-      "url": "https://www.youtube.com/watch?v=C0vx2Bv1YeY",
-      "fetchedAt": "2026-12-28T22:08:10.205Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-CDmVbtvaQ-Y",
-      "source": {
-        "platform": "youtube",
-        "videoId": "CDmVbtvaQ-Y",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
-      "description": "Stray Kids World Tour ＜RUN IT TAIPEI＞\nSTAY 真的很謝謝你們！💓\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.lnk.to/T",
-      "thumbnail": "https://i.ytimg.com/vi/CDmVbtvaQ-Y/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/CDmVbtvaQ-Y/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/CDmVbtvaQ-Y/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/CDmVbtvaQ-Y/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/CDmVbtvaQ-Y/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/CDmVbtvaQ-Y/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-12T15:20:20.000Z",
-      "url": "https://www.youtube.com/watch?v=CDmVbtvaQ-Y",
-      "fetchedAt": "2026-12-28T22:08:10.205Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-WEeV1kGuAOs",
-      "source": {
-        "platform": "youtube",
-        "videoId": "WEeV1kGuAOs",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
-      "description": "Stray Kids World Tour ＜RUN IT TAIPEI＞\nSTAY 真的很謝謝你們！💓\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.lnk.to/T",
-      "thumbnail": "https://i.ytimg.com/vi/WEeV1kGuAOs/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/WEeV1kGuAOs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/WEeV1kGuAOs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/WEeV1kGuAOs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/WEeV1kGuAOs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/WEeV1kGuAOs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-12T15:19:59.000Z",
-      "url": "https://www.youtube.com/watch?v=WEeV1kGuAOs",
-      "fetchedAt": "2026-12-28T22:08:10.205Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-buNBGFQN8BQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "buNBGFQN8BQ",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "Stray Kids World Tour ＜RUN IT TAIPEI＞",
-      "description": "Stray Kids World Tour ＜RUN IT TAIPEI＞\nSTAY 真的很謝謝你們！💓\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.lnk.to/T",
-      "thumbnail": "https://i.ytimg.com/vi/buNBGFQN8BQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/buNBGFQN8BQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/buNBGFQN8BQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/buNBGFQN8BQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/buNBGFQN8BQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/buNBGFQN8BQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-12T15:19:36.000Z",
-      "url": "https://www.youtube.com/watch?v=buNBGFQN8BQ",
-      "fetchedAt": "2026-12-28T22:08:10.205Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-28T22:08:10.205Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ECe3jqOkbPo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ECe3jqOkbPo",
-        "channelId": "UC9rMiEjNaCSsebs31MRDCRA",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "stray-kids",
-        "name": "Stray Kids"
-      },
-      "title": "#최유리 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @choiyureee",
-      "description": "#최유리 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER  @choiyureee  ​\n\nListen to \"THIS & THAT\" now🚚\nhttp://stray-kids.lnk.to/THISANDTHAT\n\nListen to \"This & That (This Remixes)\" now⬅️\nhttps://stray-kids.lnk.to/THIS_REMIXES\n\nListen to \"This & That (That Remixes)\" now➡️\nhttps://Stray-Kids.ln",
-      "thumbnail": "https://i.ytimg.com/vi/ECe3jqOkbPo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ECe3jqOkbPo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ECe3jqOkbPo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ECe3jqOkbPo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ECe3jqOkbPo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ECe3jqOkbPo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-11T13:30:07.000Z",
-      "url": "https://www.youtube.com/watch?v=ECe3jqOkbPo",
-      "fetchedAt": "2026-12-26T17:29:06.158Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",

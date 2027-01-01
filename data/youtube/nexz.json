@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UU-o9yrZxu5Ru-DVGhnmeTug",
   "artistId": "nexz",
   "syncStatus": "ok",
-  "fetchedAt": "2027-01-01T05:54:12.010Z",
+  "fetchedAt": "2027-01-01T19:35:12.053Z",
   "items": [
+    {
+      "id": "yt-ALpRe-p4NDQ",
+      "source": {
+        "platform": "youtube",
+        "videoId": "ALpRe-p4NDQ",
+        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "nexz",
+        "name": "NEXZ"
+      },
+      "title": "멍멍즈 ♡ 동듀 | #NEXZ #KickFlip",
+      "description": "#NEXZ #KickFlip\n#2026MBC가요대제전\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
+      "thumbnail": "https://i.ytimg.com/vi/ALpRe-p4NDQ/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/ALpRe-p4NDQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/ALpRe-p4NDQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/ALpRe-p4NDQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/ALpRe-p4NDQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/ALpRe-p4NDQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T11:00:39.000Z",
+      "url": "https://www.youtube.com/watch?v=ALpRe-p4NDQ",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-GolFHl9jiP8",
       "source": {
@@ -2376,9 +2436,9 @@
       ],
       "publishedAt": "2026-12-17T13:00:20.000Z",
       "url": "https://www.youtube.com/watch?v=80CiCk4oHBI",
-      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2436,9 +2496,9 @@
       ],
       "publishedAt": "2026-12-17T09:00:21.000Z",
       "url": "https://www.youtube.com/watch?v=Z6jRKtGKi8U",
-      "fetchedAt": "2026-12-17T17:46:33.636Z",
+      "fetchedAt": "2027-01-01T19:35:12.053Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T17:46:33.636Z",
+      "lastValidatedAt": "2027-01-01T19:35:12.053Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2980,66 +3040,6 @@
       "fetchedAt": "2026-12-26T05:05:15.829Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-26T05:05:15.829Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-gVb6lOZEdIQ",
-      "source": {
-        "platform": "youtube",
-        "videoId": "gVb6lOZEdIQ",
-        "channelId": "UC-o9yrZxu5Ru-DVGhnmeTug",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "nexz",
-        "name": "NEXZ"
-      },
-      "title": "Ｃｉｒｏ Ｃｉｒｏ | #HARU #SEITA",
-      "description": "#NEXZ #HARU #SEITA\n\nCopyrights 2026 ⓒJYP Entertainment／Sony Music Labels Inc.",
-      "thumbnail": "https://i.ytimg.com/vi/gVb6lOZEdIQ/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/gVb6lOZEdIQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-09T13:00:16.000Z",
-      "url": "https://www.youtube.com/watch?v=gVb6lOZEdIQ",
-      "fetchedAt": "2026-12-25T05:07:07.276Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-25T05:07:07.276Z",
       "type": "other",
       "category": "other",
       "classification": {
