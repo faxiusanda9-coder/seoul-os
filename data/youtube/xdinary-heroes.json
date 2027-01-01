@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-31T19:39:07.096Z",
+  "fetchedAt": "2027-01-01T05:54:12.010Z",
   "items": [
+    {
+      "id": "yt-J0qp_yuVME4",
+      "source": {
+        "platform": "youtube",
+        "videoId": "J0qp_yuVME4",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "2027 New Years Greetings from Xdinary Heroes",
+      "description": "2027 New Years Greetings from Xdinary Heroes\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.facebook.com/XdinaryHer",
+      "thumbnail": "https://i.ytimg.com/vi/J0qp_yuVME4/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/J0qp_yuVME4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/J0qp_yuVME4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/J0qp_yuVME4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/J0qp_yuVME4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/J0qp_yuVME4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/J0qp_yuVME4/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2027-01-01T02:00:05.000Z",
+      "url": "https://www.youtube.com/watch?v=J0qp_yuVME4",
+      "fetchedAt": "2027-01-01T05:54:12.010Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T05:54:12.010Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-E8QwXYpm4fc",
       "source": {
@@ -2149,9 +2215,9 @@
       ],
       "publishedAt": "2026-11-16T09:00:06.000Z",
       "url": "https://www.youtube.com/watch?v=ylijY5cq5MM",
-      "fetchedAt": "2026-12-17T05:06:46.202Z",
+      "fetchedAt": "2027-01-01T05:54:12.010Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T05:06:46.202Z",
+      "lastValidatedAt": "2027-01-01T05:54:12.010Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -3057,66 +3123,6 @@
       "fetchedAt": "2026-12-18T04:33:29.828Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-18T04:33:29.828Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-cbZNgG4MKOo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "cbZNgG4MKOo",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "Xdinary Heroes \"You Right There\" Band Practice Video",
-      "description": "Xdinary Heroes \"You Right There\" Band Practice Video\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.facebook.com/Xd",
-      "thumbnail": "https://i.ytimg.com/vi/cbZNgG4MKOo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/cbZNgG4MKOo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/cbZNgG4MKOo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/cbZNgG4MKOo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/cbZNgG4MKOo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/cbZNgG4MKOo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-01T09:00:02.000Z",
-      "url": "https://www.youtube.com/watch?v=cbZNgG4MKOo",
-      "fetchedAt": "2026-12-17T05:06:46.202Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T05:06:46.202Z",
       "type": "other",
       "category": "other",
       "classification": {

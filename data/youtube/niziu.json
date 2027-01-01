@@ -4,8 +4,68 @@
   "uploadsPlaylistId": "UUHp2q2i85qt_9nn2H7AvGOw",
   "artistId": "niziu",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-31T19:39:07.096Z",
+  "fetchedAt": "2027-01-01T05:54:12.010Z",
   "items": [
+    {
+      "id": "yt-HxzkX8zDF1w",
+      "source": {
+        "platform": "youtube",
+        "videoId": "HxzkX8zDF1w",
+        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "niziu",
+        "name": "NiziU"
+      },
+      "title": "NiziUより新年のご挨拶🗣️🙌‎⁦‪#NiziU‬⁩ ⁦‪#ニジュー‬⁩ ⁦‪#니쥬‬⁩ ⁦‪#WithU‬⁩‎⁦‪#WithU_Happynewyear‬⁩",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/HxzkX8zDF1w/maxresdefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/HxzkX8zDF1w/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/HxzkX8zDF1w/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/HxzkX8zDF1w/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/HxzkX8zDF1w/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/HxzkX8zDF1w/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "publishedAt": "2027-01-01T01:00:19.000Z",
+      "url": "https://www.youtube.com/watch?v=HxzkX8zDF1w",
+      "fetchedAt": "2027-01-01T05:54:12.010Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T05:54:12.010Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-FVvxPXcweno",
       "source": {
@@ -1754,9 +1814,9 @@
       ],
       "publishedAt": "2026-12-17T04:00:38.000Z",
       "url": "https://www.youtube.com/watch?v=W6Q2o9fUrkI",
-      "fetchedAt": "2026-12-17T05:06:46.202Z",
+      "fetchedAt": "2027-01-01T05:54:12.010Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-17T05:06:46.202Z",
+      "lastValidatedAt": "2027-01-01T05:54:12.010Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2958,66 +3018,6 @@
       "fetchedAt": "2026-12-25T05:07:07.276Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-25T05:07:07.276Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-ip1EL9WwC7o",
-      "source": {
-        "platform": "youtube",
-        "videoId": "ip1EL9WwC7o",
-        "channelId": "UCHp2q2i85qt_9nn2H7AvGOw",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "niziu",
-        "name": "NiziU"
-      },
-      "title": "NiziUのChristmas Magicにかかってみて♥️#MAKO #AYAKA #RIMA #MIIHI#NiziU_JollyJolly",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/ip1EL9WwC7o/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/ip1EL9WwC7o/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/ip1EL9WwC7o/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/ip1EL9WwC7o/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/ip1EL9WwC7o/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/ip1EL9WwC7o/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-09T09:00:30.000Z",
-      "url": "https://www.youtube.com/watch?v=ip1EL9WwC7o",
-      "fetchedAt": "2026-12-24T18:27:33.755Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-24T18:27:33.755Z",
       "type": "other",
       "category": "other",
       "classification": {

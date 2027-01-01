@@ -4,8 +4,74 @@
   "uploadsPlaylistId": "UUmq9jjpHA69PwAwlA0DwOsg",
   "artistId": "kickflip",
   "syncStatus": "ok",
-  "fetchedAt": "2026-12-31T19:39:07.096Z",
+  "fetchedAt": "2027-01-01T05:54:12.010Z",
   "items": [
+    {
+      "id": "yt-k6HuwIKK3Es",
+      "source": {
+        "platform": "youtube",
+        "videoId": "k6HuwIKK3Es",
+        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "kickflip",
+        "name": "KickFlip"
+      },
+      "title": "𝗞𝗶𝗰𝗸 𝟮𝟬𝟮𝟲, 𝗙𝗹𝗶𝗽 𝟮𝟬𝟮𝟳! 𝗟𝗲𝘁’𝘀 𝗚𝗿𝗼𝗼𝘃𝗲!KickFlip이 전하는 2027 새해 첫 인사 ✨",
+      "description": "#KickFlip #킥플립",
+      "thumbnail": "https://i.ytimg.com/vi/k6HuwIKK3Es/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/k6HuwIKK3Es/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/k6HuwIKK3Es/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/k6HuwIKK3Es/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/k6HuwIKK3Es/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/k6HuwIKK3Es/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/k6HuwIKK3Es/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2027-01-01T05:30:13.000Z",
+      "url": "https://www.youtube.com/watch?v=k6HuwIKK3Es",
+      "fetchedAt": "2027-01-01T05:54:12.010Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-01T05:54:12.010Z",
+      "type": "other",
+      "category": "other",
+      "classification": {
+        "method": "fallback",
+        "confidence": 0,
+        "ruleId": "insufficient-evidence"
+      }
+    },
     {
       "id": "yt-etH2Mgbg0HY",
       "source": {
@@ -2255,9 +2321,9 @@
       ],
       "publishedAt": "2026-12-16T14:00:21.000Z",
       "url": "https://www.youtube.com/watch?v=hOonubMSZR0",
-      "fetchedAt": "2026-12-16T20:53:59.543Z",
+      "fetchedAt": "2027-01-01T05:54:12.010Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-16T20:53:59.543Z",
+      "lastValidatedAt": "2027-01-01T05:54:12.010Z",
       "type": "other",
       "category": "other",
       "classification": {
@@ -2981,66 +3047,6 @@
       ],
       "publishedAt": "2026-12-11T11:00:05.000Z",
       "url": "https://www.youtube.com/watch?v=mHmcoYyta0w",
-      "fetchedAt": "2026-12-26T17:29:06.158Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-26T17:29:06.158Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-FFBC8mgt_Eo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "FFBC8mgt_Eo",
-        "channelId": "UCmq9jjpHA69PwAwlA0DwOsg",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "kickflip",
-        "name": "KickFlip"
-      },
-      "title": "꿍싯꿍싯 〰️",
-      "description": "#KickFlip #킥플립\n#Juwang #Minje #Donghyeon",
-      "thumbnail": "https://i.ytimg.com/vi/FFBC8mgt_Eo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/FFBC8mgt_Eo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/FFBC8mgt_Eo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/FFBC8mgt_Eo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/FFBC8mgt_Eo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/FFBC8mgt_Eo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-12-11T10:00:31.000Z",
-      "url": "https://www.youtube.com/watch?v=FFBC8mgt_Eo",
       "fetchedAt": "2026-12-26T17:29:06.158Z",
       "availabilityStatus": "public",
       "lastValidatedAt": "2026-12-26T17:29:06.158Z",
