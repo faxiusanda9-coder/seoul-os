@@ -4,8 +4,75 @@
   "uploadsPlaylistId": "UUO9GhtdQcCRf67GIdSQ0HNQ",
   "artistId": "xdinary-heroes",
   "syncStatus": "ok",
-  "fetchedAt": "2027-01-01T19:35:12.053Z",
+  "fetchedAt": "2027-01-02T05:22:50.973Z",
   "items": [
+    {
+      "id": "yt-OHQ1wzXLzEE",
+      "source": {
+        "platform": "youtube",
+        "videoId": "OHQ1wzXLzEE",
+        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
+        "verification": "official-channel"
+      },
+      "artist": {
+        "id": "xdinary-heroes",
+        "name": "Xdinary Heroes"
+      },
+      "title": "Xdinary Heroes 2027 Season's Greetings [SPIKE THE X] Making Film",
+      "description": "Xdinary Heroes 2027 Season's Greetings [SPIKE THE X] Making Film\n\nListen to Xdinary Heroes \"Obsessed with Youth\"\nhttp://Xdinaryheroes.lnk.to/IMPULSE\n\nXdinary Heroes Official YouTube: https://www.youtube.com/c/xdinaryheroesofficial\nXdinary Heroes Official Facebook: https://www.fac",
+      "thumbnail": "https://i.ytimg.com/vi/OHQ1wzXLzEE/fhddefault.jpg",
+      "thumbnails": [
+        {
+          "quality": "default",
+          "url": "https://i.ytimg.com/vi/OHQ1wzXLzEE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        {
+          "quality": "medium",
+          "url": "https://i.ytimg.com/vi/OHQ1wzXLzEE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        {
+          "quality": "high",
+          "url": "https://i.ytimg.com/vi/OHQ1wzXLzEE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "quality": "standard",
+          "url": "https://i.ytimg.com/vi/OHQ1wzXLzEE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "quality": "maxres",
+          "url": "https://i.ytimg.com/vi/OHQ1wzXLzEE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "quality": "fhd",
+          "url": "https://i.ytimg.com/vi/OHQ1wzXLzEE/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "publishedAt": "2027-01-02T03:00:06.000Z",
+      "url": "https://www.youtube.com/watch?v=OHQ1wzXLzEE",
+      "fetchedAt": "2027-01-02T05:22:50.973Z",
+      "availabilityStatus": "public",
+      "lastValidatedAt": "2027-01-02T05:22:50.973Z",
+      "type": "other",
+      "category": "behind",
+      "subcategory": "making",
+      "classification": {
+        "method": "rule",
+        "confidence": 0.95,
+        "ruleId": "making"
+      }
+    },
     {
       "id": "yt-X3UWc7AxONk",
       "source": {
@@ -2945,9 +3012,9 @@
       ],
       "publishedAt": "2026-11-02T09:00:01.000Z",
       "url": "https://www.youtube.com/watch?v=CicCvu_vIjU",
-      "fetchedAt": "2026-12-18T04:33:29.828Z",
+      "fetchedAt": "2027-01-02T05:22:50.973Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T04:33:29.828Z",
+      "lastValidatedAt": "2027-01-02T05:22:50.973Z",
       "type": "other",
       "category": "variety",
       "subcategory": "series",
@@ -3006,9 +3073,9 @@
       ],
       "publishedAt": "2026-11-02T08:00:03.000Z",
       "url": "https://www.youtube.com/watch?v=RnKdE9YKVms",
-      "fetchedAt": "2026-12-18T04:33:29.828Z",
+      "fetchedAt": "2027-01-02T05:22:50.973Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T04:33:29.828Z",
+      "lastValidatedAt": "2027-01-02T05:22:50.973Z",
       "type": "other",
       "category": "behind",
       "subcategory": "making",
@@ -3067,69 +3134,9 @@
       ],
       "publishedAt": "2026-11-02T07:30:00.000Z",
       "url": "https://www.youtube.com/watch?v=xadE-jVTDMs",
-      "fetchedAt": "2026-12-18T04:33:29.828Z",
+      "fetchedAt": "2027-01-02T05:22:50.973Z",
       "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T04:33:29.828Z",
-      "type": "other",
-      "category": "other",
-      "classification": {
-        "method": "fallback",
-        "confidence": 0,
-        "ruleId": "insufficient-evidence"
-      }
-    },
-    {
-      "id": "yt-7ZMeOZ6XjOo",
-      "source": {
-        "platform": "youtube",
-        "videoId": "7ZMeOZ6XjOo",
-        "channelId": "UCO9GhtdQcCRf67GIdSQ0HNQ",
-        "verification": "official-channel"
-      },
-      "artist": {
-        "id": "xdinary-heroes",
-        "name": "Xdinary Heroes"
-      },
-      "title": "POV. ME when \"OwY\" comes on right after \"Slashhh!\"",
-      "description": "POV. ME when \"OwY\" comes on right after \"Slashhh!\"\n\n#XdinaryHeroes #엑스디너리히어로즈\n#주연 #Jooyeon\n#Obsessed_with_Youth",
-      "thumbnail": "https://i.ytimg.com/vi/7ZMeOZ6XjOo/maxresdefault.jpg",
-      "thumbnails": [
-        {
-          "quality": "default",
-          "url": "https://i.ytimg.com/vi/7ZMeOZ6XjOo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        {
-          "quality": "medium",
-          "url": "https://i.ytimg.com/vi/7ZMeOZ6XjOo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        {
-          "quality": "high",
-          "url": "https://i.ytimg.com/vi/7ZMeOZ6XjOo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        {
-          "quality": "standard",
-          "url": "https://i.ytimg.com/vi/7ZMeOZ6XjOo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "quality": "maxres",
-          "url": "https://i.ytimg.com/vi/7ZMeOZ6XjOo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "publishedAt": "2026-11-02T07:00:30.000Z",
-      "url": "https://www.youtube.com/watch?v=7ZMeOZ6XjOo",
-      "fetchedAt": "2026-12-18T04:33:29.828Z",
-      "availabilityStatus": "public",
-      "lastValidatedAt": "2026-12-18T04:33:29.828Z",
+      "lastValidatedAt": "2027-01-02T05:22:50.973Z",
       "type": "other",
       "category": "other",
       "classification": {
